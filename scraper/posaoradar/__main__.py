@@ -1,0 +1,148 @@
+"""``python -m posaoradar run --data-dir data``: one scheduled run."""
+
+from __future__ import annotations
+
+import argparse
+import logging
+import os
+import sys
+from collections.abc import Sequence
+from datetime import datetime
+from pathlib import Path
+
+import httpx
+
+from posaoradar import __version__
+from posaoradar.config import AppConfig, load_config
+from posaoradar.http import Fetcher, PoliteClient, build_user_agent
+from posaoradar.models import utc_now
+from posaoradar.notify import DisabledNotifier, Notifier, NtfyNotifier, RecordingNotifier
+from posaoradar.offline import FixtureFetcher
+from posaoradar.pipeline import RunReport, run_pipeline
+from posaoradar.sources import REGISTRY
+from posaoradar.sources.base import SourceAdapter
+from posaoradar.store import (
+    build_feed,
+    build_meta,
+    load_state,
+    run_url_from_env,
+    save_all,
+)
+
+log = logging.getLogger("posaoradar")
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog="posaoradar", description="PosaoRadar backend")
+    parser.add_argument("--version", action="version", version=__version__)
+    commands = parser.add_subparsers(dest="command", required=True)
+    run = commands.add_parser("run", help="run all due sources once")
+    run.add_argument("--data-dir", type=Path, required=True, help="folder holding state.json etc.")
+    run.add_argument("--config-dir", type=Path, default=Path("config"))
+    run.add_argument(
+        "--dry-run", action="store_true", help="classify and print; write and send nothing"
+    )
+    run.add_argument(
+        "--fixtures", type=Path, help="answer all requests from saved fixtures (no network)"
+    )
+    run.add_argument("--only", help="comma-separated source names")
+    run.add_argument("--force", action="store_true", help="ignore the per-source intervals")
+    run.add_argument("--now", help="pretend it is this ISO time (testing)")
+    run.add_argument("-v", "--verbose", action="store_true")
+    return parser
+
+
+def _make_notifier(config: AppConfig, client: httpx.Client | None, dry_run: bool) -> Notifier:
+    if dry_run:
+        return RecordingNotifier()
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic or client is None:
+        log.warning("NTFY_TOPIC is not set: alerts are not sent")
+        return DisabledNotifier()
+    window = config.filters.push.normal_priority_window
+    return NtfyNotifier(
+        client,
+        base_url=config.runtime.notify.ntfy_url,
+        topic=topic,
+        night_start=window.from_,
+        night_end=window.to,
+        tz_name=window.tz,
+    )
+
+
+def _print_report(report: RunReport, dry_run: bool) -> None:
+    for src in report.sources:
+        if src.status == "skipped":
+            print(f"  {src.name:<12} skipped (not due)")
+        elif src.status == "failed":
+            print(f"  {src.name:<12} FAILED: {src.error}")
+        else:
+            extra = " first run: recorded, no alerts" if src.first_run else ""
+            extra += " FLOOD GUARD" if src.flood else ""
+            print(
+                f"  {src.name:<12} {src.items} listed, {src.dropped} dropped, "
+                f"{src.created} new, {src.merged} merged, {src.alertable} to alert{extra}"
+            )
+    verb = "would push" if dry_run else "pushed"
+    print(f"{verb} {len(report.pushed)} alert(s); {len(report.closed)} job(s) closed")
+    for message in report.system_messages:
+        print(f"  system: {message}")
+
+
+def run_command(args: argparse.Namespace) -> int:
+    logging.basicConfig(
+        level=logging.DEBUG if args.verbose else logging.INFO, format="%(levelname)s %(message)s"
+    )
+    config = load_config(args.config_dir)
+    now: datetime = datetime.fromisoformat(args.now) if args.now else utc_now()
+    if now.tzinfo is None:
+        print("--now needs a time zone, e.g. 2026-12-11T12:00:00+01:00", file=sys.stderr)
+        return 2
+    only = {n.strip() for n in args.only.split(",")} if args.only else None
+
+    fetcher: Fetcher
+    http_client: PoliteClient | None = None
+    notify_client: httpx.Client | None = None
+    if args.fixtures:
+        fetcher = FixtureFetcher(args.fixtures)
+    else:
+        http_client = PoliteClient(config.runtime.http)
+        fetcher = http_client
+        notify_client = httpx.Client(headers={"User-Agent": build_user_agent(config.runtime.http)})
+
+    adapters: dict[str, SourceAdapter] = {
+        name: cls(fetcher, config.sources[name].options)
+        for name, cls in REGISTRY.items()
+        if name in config.sources
+    }
+    notifier = _make_notifier(config, notify_client, args.dry_run or bool(args.fixtures))
+    state = load_state(args.data_dir)
+    try:
+        report = run_pipeline(config, adapters, state, notifier, now, force=args.force, only=only)
+    finally:
+        if http_client is not None:
+            http_client.close()
+        if notify_client is not None:
+            notify_client.close()
+
+    print(f"PosaoRadar {__version__} run at {now.isoformat()}")
+    _print_report(report, args.dry_run)
+    if args.dry_run:
+        print("dry run: nothing written")
+        return 0
+    feed = build_feed(state, now, config.runtime.run.closed_feed_days)
+    meta = build_meta(state, now, run_url_from_env())
+    save_all(args.data_dir, state, feed, meta)
+    print(f"wrote {len(feed.jobs)} job(s) to {args.data_dir}")
+    return 0
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    args = build_parser().parse_args(argv)
+    if args.command == "run":
+        return run_command(args)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
