@@ -102,9 +102,7 @@ class SukAdapter(SourceAdapter):
             # No "filters[active]": the M0 spike used it, but on 2026-12-11 the same request
             # answered 0 contests, while the unfiltered list shows the open ones among the newest
             # rows. So scan the newest pages and keep the rows marked as open (parse_rows).
-            body = self.fetcher.post_form(
-                url, {"pageSize": str(size), "pageNumber": str(number)}
-            )
+            body = self.fetcher.post_form(url, {"pageSize": str(size), "pageNumber": str(number)})
             total, rows_html = parse_response(body)
             for job in parse_rows(rows_html, base):
                 by_id.setdefault(job.source_id, job)

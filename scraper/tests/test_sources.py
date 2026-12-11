@@ -306,8 +306,14 @@ def test_suk_adapter_scans_the_newest_pages_and_keeps_open_rows(fixtures_dir: Pa
             body = bodies.get(data["pageNumber"], "")
             return json.dumps([{"recordsCount": 4332}, {"html": body}])
 
-    adapter = suk.SukAdapter(Scripted(), {"base_url": "https://x.invalid", "page_size": 10, "max_pages": 3})
+    adapter = suk.SukAdapter(
+        Scripted(), {"base_url": "https://x.invalid", "page_size": 10, "max_pages": 3}
+    )
     jobs = adapter.fetch()
     assert len(jobs) == 8  # the two closed rows are skipped
-    assert [p["pageNumber"] for p in posted] == ["1", "2", "3"]  # stops at max_pages or an empty page
+    assert [p["pageNumber"] for p in posted] == [
+        "1",
+        "2",
+        "3",
+    ]  # stops at max_pages or an empty page
     assert all("filters[active]" not in p for p in posted)
