@@ -61,20 +61,23 @@ categories:
             react, angular, =vue, node, java, python, .net, asp.net, "c#", "c++", =php, golang,
             kotlin, swift, embedded, firmware, data engineer, ml engineer, machine learning,
             data scientist, web developer, razvoj aplikacija, razvoj informacionih sistema,
-            projektovanje informacionih sistema]
+            projektovanje informacionih sistema,
+            # M1: architect roles (always senior, so List only, but still IT jobs)
+            data architect, software architect, solution architect, solutions architect]
   qa:
     title: [=qa, quality assurance, tester, testiranj, test engineer, test automation,
             automation engineer, =sdet, test developer]
   ops:
     title: [system administrator, sistem administrator, sysadmin, devops, =sre,
             cloud engineer, network engineer, mrezni administrator, administrator mreze,
-            it support, it podrska, helpdesk, help desk, service desk, informaticar,
+            it support, it podrsk, helpdesk, help desk, service desk, informaticar,
             informatick, informacionih tehnologija, informacione tehnologije, =ikt,
             administrator informacionog sistema, administrator baze podataka, =dba,
             security engineer, bezbednost informacionih,
             # M1: support wording seen in the fixtures (NSZ "tehnicke podrske", Yettel)
-            tehnicka podrska, tehnicke podrske, technical support, application support,
-            it administrator, system engineer, sistem inzenjer]
+            tehnicka podrsk, tehnicke podrsk, tehnicku podrsk, technical support,
+            application support, it administrator, system engineer, sistem inzenjer,
+            dev ops, network monitoring, network operations]
   teaching:                             # primary and secondary schools only (Q7)
     title: [nastavnik racunarstva i informatike, nastavnik informatike,
             racunarstva i informatike, informatike i racunarstva,
