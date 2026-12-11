@@ -1,0 +1,9 @@
+# Programme pages to watch (FR-6). The page-watch adapter arrives in M2; the file is validated by CI now.
+- name: ITE internships (stale since 2024-12)
+  url: https://karijera.ite.gov.rs/
+- name: Moja prva plata positions   # any result means a cycle is open
+  url: https://mojaprvaplata.euprava.gov.rs/pozicije
+- name: Moja prva plata programme
+  url: https://mojaprvaplata.euprava.gov.rs/o-programu
+- name: NSZ public calls (measures)
+  url: https://www.nsz.gov.rs/sadrzaji/nzs-konkursi/10

@@ -1,0 +1,48 @@
+# Sources and their minimum intervals (FR-2). "options" is read by the adapter itself.
+# P0 sources are built in M1. The rest are M2 and stay disabled until their adapters exist.
+helloworld:
+  enabled: true
+  every: 30m
+  options:
+    base_url: https://www.helloworld.rs
+    # Paths are relative to base_url. Only "programiranje" and "prakse" are confirmed by the M0
+    # spike; check the other slugs with scripts/smoke.py before going live.
+    categories:
+      - {label: programiranje, path: /oglasi-za-posao/programiranje}
+      - {label: sistemska-administracija, path: /oglasi-za-posao/sistemska-administracija}
+      - {label: podrska, path: /oglasi-za-posao/podrska}
+      - {label: qa, path: /oglasi-za-posao/qa}
+      - {label: prakse, path: /prakse}
+    max_pages: 6
+infostud:
+  enabled: true
+  every: 30m
+  options:
+    base_url: https://poslovi.infostud.com
+    pages: [/oglasi-za-posao-it, /oglasi-za-posao-it-praktikant]
+    max_pages: 6
+nsz_search:
+  enabled: true
+  every: 60m
+  options:
+    base_url: https://nsz.gov.rs
+    max_pages: 30
+suk:
+  enabled: true
+  every: 60m
+  options:
+    base_url: https://www.suk.gov.rs
+    page_size: 10
+    max_pages: 5      # newest 50 contests; open ones are mixed in with closed ones
+grad_sabac:      {enabled: false, every: 60m}   # M2
+grad_novi_sad:   {enabled: false, every: 60m}   # M2
+grad_beograd:    {enabled: false, every: 60m}   # M2
+grad_loznica:    {enabled: false, every: 60m}   # M2
+ats_companies:   {enabled: false, every: 60m}   # M2
+nsz_poslovi_pdf: {enabled: false, every: 2h}    # M2
+ite:             {enabled: false, every: 6h}    # M2
+moja_prva_plata: {enabled: false, every: 6h}    # M2
+nsz_programmes:  {enabled: false, every: 6h}    # M2
+page_watch:      {enabled: false, every: 6h}    # M2: pages in config/watch.yaml
+startit:         {enabled: false, every: 30m}   # M2
+joberty:         {enabled: false, every: 30m}   # P2, after v1

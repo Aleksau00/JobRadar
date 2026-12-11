@@ -1,0 +1,5 @@
+# Career pages read through ATS feeds (FR-5). The adapter arrives in M2; the file is validated by CI now.
+- name: Symphony
+  ats: lever
+  board: symphony
+  region: eu

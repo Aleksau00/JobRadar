@@ -1,0 +1,186 @@
+# First labelled golden set (prd.md NFR-10): real ads from the saved fixtures, labelled by Claude
+# on 2026-12-11. The owner should spot-check the labels (AGENTS.md: "labelled by Claude, spot-checked
+# by you"). It is NOT yet the 200 ads NFR-10 asks for: M0 saved only trimmed pages. Grow it from
+# live runs in M2 and keep the labels honest: a label is what a human would want, not what the
+# classifier happens to say.
+#
+# Fields: id, source, title, employer, location (structured location field, may be empty),
+# mode (onsite/hybrid/remote), categories (source categories), seniority (the source's own field),
+# sector (public/private; omit to decide from the employer), description (short, optional), note.
+# expect.drop: true  -> the ad must not be stored.
+# expect.tier / expect.category -> what a human wants (the first tier that is right wins).
+
+# ---- HelloWorld, category Programiranje (listing_programiranje_sorted_newest_trimmed.html) ----
+- {id: hw-770973, source: helloworld, title: Staff Infrastructure Engineer, employer: LiveKit,
+   location: "Inostranstvo, Inostranstvo", mode: remote, categories: [helloworld/programiranje],
+   expect: {drop: true}, note: foreign remote work}
+- {id: hw-770843, source: helloworld, title: FinOps Data Engineer, employer: Supabase,
+   location: "Inostranstvo, Inostranstvo", mode: remote, categories: [helloworld/programiranje],
+   expect: {drop: true}, note: foreign remote work}
+- {id: hw-770626, source: helloworld, title: Databricks Data Engineer, employer: TIAC d.o.o.,
+   location: Novi Sad, categories: [helloworld/programiranje],
+   expect: {tier: core, category: dev}}
+- {id: hw-770660, source: helloworld, title: Integration Engineer (EMEA), employer: Constructor,
+   location: "Inostranstvo, Inostranstvo", mode: remote, categories: [helloworld/programiranje],
+   expect: {drop: true}}
+- {id: hw-770661, source: helloworld, title: SDK Engineer - Python, employer: Supabase,
+   location: "Inostranstvo, Inostranstvo", mode: remote, seniority: Senior,
+   categories: [helloworld/programiranje], expect: {drop: true}}
+- {id: hw-770498, source: helloworld, title: Senior Design Engineer, employer: Attio,
+   location: "Inostranstvo, Inostranstvo", mode: remote, seniority: Senior,
+   categories: [helloworld/programiranje], expect: {drop: true}}
+
+# ---- Infostud (IT, IT praktikant and Novi Sad listings) ----
+- {id: is-768844, source: infostud, title: Conversational AI Engineer, employer: CREATEQ,
+   location: "Work from home or office in Niš, Kragujevac or Belgrade", mode: hybrid,
+   categories: [infostud/IT, infostud/tag/AI/ML], expect: {tier: core, category: dev}}
+- {id: is-770552, source: infostud, title: Saradnik za IT podršku u maloprodaji,
+   employer: Sport Vision d.o.o., location: Beograd,
+   categories: [infostud/IT, infostud/tag/Podrška], expect: {tier: core, category: ops}}
+- {id: is-770550, source: infostud, title: Specijalista za IT maloprodajna rešenja,
+   employer: Sport Vision d.o.o., location: Beograd, categories: [infostud/IT],
+   expect: {tier: possible}, note: unclear without the ad text}
+- {id: is-769519, source: infostud, title: Junior Network Monitoring Engineer,
+   employer: Yettel d.o.o., location: Beograd,
+   categories: [infostud/IT, infostud/tag/Sistemska administracija],
+   expect: {tier: core, category: ops}}
+- {id: is-770366, source: infostud, title: Agent za rešavanje incidenata - engleski jezik,
+   employer: M Plus Serbia d.o.o., location: Beograd, categories: [infostud/administracija],
+   expect: {drop: true}, note: "probably a call-centre role; nothing in the listing says IT"}
+- {id: is-768156, source: infostud, title: Roulette Experience Lead,
+   employer: Maple Media d.o.o. - ARRISE, location: Beograd, categories: [infostud/zabava],
+   expect: {drop: true}}
+- {id: is-770010, source: infostud, title: Data Engineer Intern, employer: Robert Bosch d.o.o.,
+   location: Šimanovci, categories: [infostud/IT, infostud/tag/Prakse, infostud/tag/BI],
+   expect: {drop: true}, note: Šimanovci is in Srem, not Belgrade}
+- {id: is-769304, source: infostud, title: KICKSTART - Application Support Specialist - Intern,
+   employer: Yettel d.o.o., location: Beograd,
+   categories: [infostud/IT, infostud/tag/Podrška, infostud/tag/Express],
+   expect: {tier: core, category: ops}}
+- {id: is-771105, source: infostud, title: Prodavac/Prodavačica,
+   employer: Apotekarska ustanova Lilly drogerie, location: "Novi Sad, Beograd",
+   categories: [infostud/trgovina, prodaja], expect: {drop: true}}
+- {id: is-768978, source: infostud, title: Account Manager za pravno - ekonomsku bazu Paragraf Lex,
+   employer: Paragraf Lex d.o.o., location: Novi Sad, categories: [infostud/trgovina, prodaja],
+   expect: {drop: true}}
+- {id: is-767939, source: infostud, title: Operater/-ka na uplatnom mestu, employer: Mozzart d.o.o.,
+   location: Srbija, categories: [infostud/administracija], expect: {drop: true}}
+- {id: is-769897, source: infostud, title: Vozač C i E kategorije,
+   employer: Autoprevoznik Grmeč Transport, location: "Novi Sad + 10 mesta",
+   categories: [infostud/transport], expect: {drop: true}}
+
+# ---- NSZ job search (Cyrillic and Latin; the location is the work place from the card) ----
+- {id: nsz-105325, source: nsz_search, title: Радник у преради,
+   employer: SIROGOJNO COMPANY DOO SIROGOJNO Ужице, location: Пожега, expect: {drop: true}}
+- {id: nsz-105324, source: nsz_search, title: Бравар-заваривач,
+   employer: Atelier Construction doo - Крагујевац Крагујевац, location: Крагујевац,
+   expect: {drop: true}}
+- {id: nsz-105323, source: nsz_search, title: Виљушкариста,
+   employer: SIROGOJNO COMPANY DOO SIROGOJNO Ужице, location: Пожега, expect: {drop: true}}
+- {id: nsz-105322, source: nsz_search, title: Monter video nadzora i alarmnih uredjaja,
+   employer: Darko Simic pr usluge sistema obezbedjenja Triedalarmsistem Sabac Шабац,
+   location: Шабац, expect: {drop: true}, note: security-system installer, not IT}
+- {id: nsz-105320, source: nsz_search, title: Конобар/Шанкер, employer: КАФЕ ПАБ ГОРЕ ДОЛЕ Београд,
+   location: Београд-Вождовац, expect: {drop: true}}
+- {id: nsz-105312, source: nsz_search, title: Спремач/ица, employer: ДОМ ЗДРАВЉА "ВЛАДИМИРЦИ" Шабац,
+   location: Владимирци, expect: {drop: true}}
+- {id: nsz-105310, source: nsz_search, title: Медицинска сестра/техничар,
+   employer: ДОМ ЗДРАВЉА „ВЛАДИМИРЦИ“ Шабац, location: Владимирци, expect: {drop: true}}
+- {id: nsz-105157, source: nsz_search, title: Saradnik za pružanje tehničke podrške - Support Agent,
+   employer: "GEMINI SOFTWARE DOO JAGODINA,", location: Јагодина,
+   categories: [nsz/Информатика и програмирање],
+   description: "Radno iskustvo: Није битно", expect: {drop: true},
+   note: an IT job, but in Jagodina}
+
+# ---- SUK (state administration; sector public) ----
+- {id: suk-6b19222108f80, source: suk, sector: public,
+   title: Радно место - виши буџетски инспектор, employer: МИНИСТАРСТВО ФИНАНСИЈА, location: Београд,
+   description: "Јавни конкурс за попуњавање Извршилачких радних места. Најмање 5 година радног искуства у струци.",
+   expect: {drop: true}}
+- {id: suk-6b1921abe732f, source: suk, sector: public, title: Конкурс за запошљавање,
+   employer: Државна ревизорска институција, expect: {drop: true}}
+- {id: suk-6b191e0a0236a, source: suk, sector: public,
+   title: Радно место за послове економског оснаживања и сарадње са локалном самоуправом,
+   employer: МИНИСТАРСТВО ЗА БРИГУ О ПОРОДИЦИ И ДЕМОГРАФИЈУ, expect: {drop: true}}
+- {id: suk-6b0fdf8b6f709, source: suk, sector: public,
+   title: Радно место шумарски и ловни инспектор за интерну проверу у делокругу шумарске и ловне инспекције,
+   employer: МИНИСТАРСТВО ПОЉОПРИВРЕДЕ, ШУМАРСТВА И ВОДОПРИВРЕДЕ - УПРАВА ЗА ШУМЕ,
+   expect: {drop: true}}
+- {id: suk-6b0fdf29c7fdb, source: suk, sector: public,
+   title: Радно место за стручне послове у области ловства,
+   employer: МИНИСТАРСТВО ПОЉОПРИВРЕДЕ, ШУМАРСТВА И ВОДОПРИВРЕДЕ - УПРАВА ЗА ШУМЕ,
+   expect: {drop: true}}
+- {id: suk-6b0fdf10773a3, source: suk, sector: public,
+   title: Радно место за аналитичке послове из области ловства,
+   employer: МИНИСТАРСТВО ПОЉОПРИВРЕДЕ, ШУМАРСТВА И ВОДОПРИВРЕДЕ - УПРАВА ЗА ШУМЕ,
+   expect: {drop: true}, note: analytical, but hunting statistics, not IT}
+- {id: suk-6b0fcac747e14, source: suk, sector: public,
+   title: Радно место за финансијско-материјалне послове, employer: СЕВЕРНОБАНАТСКИ УПРАВНИ ОКРУГ,
+   expect: {drop: true}}
+- {id: suk-text-internal, source: suk, sector: public,
+   title: Радно место за информатичке послове, employer: МИНИСТАРСТВО ФИНАНСИЈА, location: Београд,
+   description: "Интерни конкурс за попуњавање извршилачких радних места. Информатички послови.",
+   expect: {drop: true}, note: internal contest (open only to civil servants)}
+
+# ---- Lever (Symphony), seen in M0; the M2 adapter will pass the country list as the location ----
+- {id: lever-35ea98b2, source: ats_lever, title: AI Strategist, employer: Symphony,
+   location: Brazil, mode: remote, expect: {drop: true}}
+- {id: lever-5d4ed3a5, source: ats_lever, title: AI Technology Advisor, employer: Symphony,
+   location: Brazil, mode: remote, expect: {drop: true}}
+- {id: lever-0bffc53d, source: ats_lever, title: Data Architect, employer: Symphony,
+   location: Serbia, mode: hybrid, expect: {tier: list_only},
+   note: "senior role and a country-only location (A21)"}
+- {id: lever-14e05d18, source: ats_lever, title: Data Engineer, employer: Symphony,
+   location: Serbia, mode: hybrid, expect: {tier: list_only, category: dev},
+   note: "country-only location is place unknown, so list only (A21)"}
+
+# ---- Startit (Rivian and others; all Beograd) ----
+- {id: st-audio, source: startit, title: Senior Software Engineer - Audio Infotainment Platform,
+   employer: Rivian VW Group Technologies, location: Beograd, expect: {tier: list_only, category: dev}}
+- {id: st-annotation, source: startit,
+   title: "Data Annotation Specialist L1, Autonomy (1 year contract, maternity leave cover)",
+   employer: Rivian, location: Beograd, expect: {drop: true},
+   note: labelling work, not software}
+- {id: st-embedded, source: startit, title: "Embedded Software Engineer, Power Electronics",
+   employer: Rivian, location: Beograd, expect: {tier: core, category: dev}}
+- {id: st-embedded-sr, source: startit, title: "Sr. Embedded Software Engineer, Power Electronics",
+   employer: Rivian, location: Beograd, expect: {tier: list_only, category: dev}}
+- {id: st-pcba, source: startit, title: Staff Product Design and Industrialization Engineer - PCBA,
+   employer: Rivian, location: Beograd, expect: {drop: true}, note: hardware}
+- {id: st-linux, source: startit, title: Senior Linux Embedded Software Engineer,
+   employer: Rivian VW Group Technologies, location: Beograd,
+   expect: {tier: list_only, category: dev}}
+- {id: st-devops, source: startit, title: "Staff Dev Ops Engineer, Commercial Platform",
+   employer: Rivian, location: Beograd, expect: {tier: list_only, category: ops}}
+- {id: st-imaging, source: startit, title: "Staff Software Engineer, Imaging Apps",
+   employer: Rivian VW Group Technologies, location: Beograd,
+   expect: {tier: list_only, category: dev}}
+
+# ---- City of Novi Sad contest titles (grants and internal contests dominate) ----
+- {id: ns-socijala, source: grad_novi_sad, sector: public,
+   title: "PREDLOG LISTE PROGRAMA OD INTERESA ZA GRAD NOVI SAD U SOCIJALNOJ ZAŠTITI ZA 2026. GODINU, POVODOM III JAVNOG KONKURSA",
+   employer: Grad Novi Sad, location: Novi Sad, expect: {drop: true}}
+- {id: ns-interni, source: grad_novi_sad, sector: public,
+   title: INTERNI KONKURSI GRADSKE UPRAVE ZA INSPEKCIJSKE POSLOVE, employer: Grad Novi Sad,
+   location: Novi Sad, expect: {drop: true}}
+- {id: ns-javni-grant, source: grad_novi_sad, sector: public,
+   title: "III JAVNI KONKURS ZA DODELU SREDSTAVA IZ BUDŽETA GRADA NOVOG SADA ZA FINANSIRANJE ILI SUFINANSIRANJE PROGRAMA UDRUŽENJA GRAĐANA U OBLASTI SOCIJALNE ZAŠTITE",
+   employer: Grad Novi Sad, location: Novi Sad, expect: {drop: true}}
+
+# ---- NSZ "Poslovi" PDF, issue 1226 (the place is the "<postal code> <city>" line) ----
+- {id: pdf-vaspitac, source: nsz_poslovi_pdf, sector: public,
+   title: Васпитач на одређено време ради замене одсутног запосленог преко 60 дана,
+   employer: ПУ „ПОЛЕТАРАЦ“, location: 15220 Коцељева, expect: {drop: true}}
+- {id: pdf-gimnazija, source: nsz_poslovi_pdf, sector: public,
+   title: Наставник математике и рачунарства и информатике на одређено време до повратка радника са породиљског боловања,
+   employer: ГИМНАЗИЈА РАШКА, location: 36350 Рашка, expect: {drop: true},
+   note: a teaching post, but in Raška}
+- {id: pdf-farmacija, source: nsz_poslovi_pdf, sector: public,
+   title: "Самостални стручнотехнички сарадник за остале делатности - програмер пословних и веб апликација на одређено време од 6 месеци",
+   employer: УНИВЕРЗИТЕТ У БЕОГРАДУ ФАРМАЦЕУТСКИ ФАКУЛТЕТ, location: 11010 Беогад,
+   expect: {tier: core, category: dev}, note: "the postal code has a typo in the city name"}
+- {id: pdf-advokat, source: nsz_poslovi_pdf,
+   title: Адвокатски приправник на одређено време, employer: "АДВОКАТ [ИМЕ ПРЕЗИМЕ]",
+   location: 21000 Нови Сад,
+   description: "дипломирани правник; лице без радног искуства; основна информатичка обука",
+   expect: {drop: true}}

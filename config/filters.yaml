@@ -1,0 +1,208 @@
+# Classification rules (prd.md §6, Appendix A as corrected by M0).
+# Terms are written normalised (§6.1): Latin script, lower case, no diacritics.
+# A term matches at the start of a word ("programer" also matches "programera").
+# "=term" must match a whole word; symbol tokens (.net, c#, c++) match literally.
+# Lines marked "M1:" differ from or extend Appendix A (see docs/adr/0003-classification-details.md).
+
+places:
+  beograd:
+    names: [beograd, belgrade]
+    areas: [barajevo, vozdovac, vracar, grocka, zvezdara, zemun, lazarevac, mladenovac,
+            novi beograd, obrenovac, palilula, rakovica, savski venac, sopot, stari grad,
+            surcin, cukarica]                  # structured location fields only (§6.2)
+    # Full City of Belgrade list from docs/source-spike.md. Never match a bare "11" prefix:
+    # 11300 is Smederevo.
+    postal_codes: ["11000", "11010", "11030", "11032", "11040", "11041", "11042", "11050",
+                   "11060", "11070", "11073", "11077", "11080", "11090", "11103", "11107",
+                   "11108", "11111", "11118", "11120", "11126", "11130", "11147", "11158",
+                   "11160", "11185", "11186", "11194", "11197", "11210", "11211", "11212",
+                   "11213", "11215", "11221", "11222", "11223", "11224", "11225", "11226",
+                   "11231", "11232", "11233", "11235", "11250", "11251", "11253", "11260",
+                   "11261", "11262", "11271", "11272", "11273", "11275", "11276", "11277",
+                   "11279", "11283", "11306", "11307", "11308", "11309", "11351", "11352",
+                   "11353", "11400", "11406", "11408", "11409", "11412", "11413", "11414",
+                   "11415", "11426", "11427", "11430", "11433", "11450", "11453", "11454",
+                   "11460", "11461", "11462", "11500", "11504", "11506", "11507", "11508",
+                   "11509", "11511", "11550", "11560", "11561", "11562", "11563", "11564",
+                   "11565", "11566", "11567", "11568"]
+  novi-sad:
+    names: [novi sad]
+    areas: [petrovaradin, sremska kamenica, futog, veternik, kac, kisac, rumenka,
+            kovilj, begec, cenej, budisava, stepanovicevo, ledinci, bukovac]
+    postal_codes: ["21000", "21101", "21102", "21105", "21113", "21124", "21131", "21132",
+                   "21137", "21138", "21201", "21203", "21207", "21208", "21209", "21211",
+                   "21212", "21241", "21242", "21243", "21410", "21411"]
+  sabac:
+    names: [sabac]
+    postal_codes: ["15000", "15211", "15212", "15213", "15224", "15231", "15232", "15233", "15235"]
+  loznica:
+    names: [loznica]
+    areas: [banja koviljaca, lesnica, klupci]
+    postal_codes: ["15300", "15302", "15307", "15308", "15309", "15311", "15315", "15316", "15234", "15341"]
+  # nearby towns (Q5); postal codes verified in M0 (A16)
+  mali-zvornik: {names: [mali zvornik], postal_codes: ["15318", "15317", "15321", "15322"]}
+  bogatic:      {names: [bogatic], postal_codes: ["15350", "15355", "15356", "15357", "15358", "15359", "15362"]}
+  vladimirci:   {names: [vladimirci], postal_codes: ["15225", "15214", "15215"]}
+  koceljeva:    {names: [koceljeva], postal_codes: ["15220", "15221", "15222", "15226", "15227"]}
+  krupanj:      {names: [krupanj], postal_codes: ["15314", "15312", "15313"]}
+  ljubovija:    {names: [ljubovija], postal_codes: ["15320", "15319", "15323", "15324"]}
+
+# M1: a location that only names the country says nothing about the place -> place "unknown".
+generic_locations: [srbija, serbia, cela srbija, republika srbija, "srbija i inostranstvo"]
+# M1: structured-location words that mean "not in one of our places" (foreign or remote).
+remote_terms: [rad od kuce, remote, work from home, daljinski, rad na daljinu]
+foreign_terms: [inostranstvo, abroad, foreign, europe, emea, worldwide]
+
+categories:
+  dev:
+    title: [developer, programer, programmer, programiranj, software engineer,
+            softverski inzenjer, inzenjer softvera, razvoj softvera, full stack, fullstack,
+            frontend, front end, backend, back end, mobile developer, android, =ios, flutter,
+            react, angular, =vue, node, java, python, .net, asp.net, "c#", "c++", =php, golang,
+            kotlin, swift, embedded, firmware, data engineer, ml engineer, machine learning,
+            data scientist, web developer, razvoj aplikacija, razvoj informacionih sistema,
+            projektovanje informacionih sistema,
+            # M1: architect roles (always senior, so List only, but still IT jobs)
+            data architect, software architect, solution architect, solutions architect]
+  qa:
+    title: [=qa, quality assurance, tester, testiranj, test engineer, test automation,
+            automation engineer, =sdet, test developer]
+  ops:
+    title: [system administrator, sistem administrator, sysadmin, devops, =sre,
+            cloud engineer, network engineer, mrezni administrator, administrator mreze,
+            it support, it podrsk, helpdesk, help desk, service desk, informaticar,
+            informatick, informacionih tehnologija, informacione tehnologije, =ikt,
+            administrator informacionog sistema, administrator baze podataka, =dba,
+            security engineer, bezbednost informacionih,
+            # M1: support wording seen in the fixtures (NSZ "tehnicke podrske", Yettel)
+            tehnicka podrsk, tehnicke podrsk, tehnicku podrsk, technical support,
+            application support, it administrator, system engineer, sistem inzenjer,
+            dev ops, network monitoring, network operations]
+  teaching:                             # primary and secondary schools only (Q7)
+    title: [nastavnik racunarstva i informatike, nastavnik informatike,
+            racunarstva i informatike, informatike i racunarstva,
+            nastavnik programiranja, profesor informatike]
+    exclude: [saradnik u nastavi, asistent, fakultet, akademij]   # checked in title and employer
+  adjacent:                             # roles that suit a CS degree (Q6, A2)
+    title: [data analyst, analiticar podataka, =bi, business intelligence,
+            business analyst, poslovni analiticar, systems analyst, sistem analiticar,
+            =erp, crm consultant, implementation consultant, integration specialist,
+            soc analyst, security analyst, technical writer, it project coordinator]
+
+opportunity_types:                      # matched in titles only (§6.4)
+  # M1: "praks" instead of "praksa" so that the plural "prakse" matches too.
+  internship: [internship, =intern, praks, strucna praksa, praktikant, trainee]
+  programme: [akademij, academy, bootcamp, program obuke, moja prva plata,
+              graduate program, future experts]
+
+paid_courses:                           # dropped (Q14); checked in title and description
+  terms: [skolarin, kotizacij, cena kursa, upis polaznika]
+  unless: [besplat, bez kotizacij, bez skolarin]   # M1: "besplat" also matches besplatan/besplatno   # free training stays
+
+# M1: an internal contest is open only to existing civil servants (§6.6). Checked in the title and
+# the first 400 characters of the text, and ignored when the same text also says "javni konkurs".
+internal_contest:
+  terms: [interni konkurs, interni oglas, interni javni, internog konkurs, internom konkurs]
+  unless: [javni konkurs]
+
+negative:                               # matched in titles only
+  any: [recruiter, regruter, talent acquisition, =sales, prodaj, account manager,
+        marketing, ui designer, ux designer, graficki dizajn]   # kept if the title also has a dev/qa/ops term
+  always: [business develop, biznis develop, sales engineer, presales]   # dropped even then
+  public_sector: [subvencij, sufinansiranj, zakup, program podrske, spisak kandidata,
+                  lista kandidata, odluka o izboru]
+  city_pages: [javni poziv]             # ignored when a programme term matches
+
+levels:                                 # matched in titles and source seniority fields only
+  # M1: "praks" and "pripravnik" as in §6.5; "bez iskustva" also covers "bez radnog iskustva".
+  intern: [internship, =intern, praks, strucna praksa, praktikant, trainee, pripravnik]
+  junior: [junior, =jr, entry level, graduate, pocetnik, bez iskustva, bez radnog iskustva]
+  medior: [medior, mid level, intermediate]
+  senior: [senior, =sr, lead, principal, =staff, architect, arhitekta, head of, manager,
+           menadzer, sef, rukovodilac, direktor, polozaj]
+  public_ranks:                         # public sector only; verify against the current Law on Civil Servants
+    pripravnik: intern
+    mladji referent: junior
+    referent: junior
+    mladji saradnik: junior
+    saradnik: junior
+    mladji savetnik: junior             # reportedly abolished by the new law
+    savetnik: medior
+    samostalni savetnik: senior
+    visi savetnik: senior
+
+scoring:
+  min_score: 3                          # at or above: classified by the tier rules
+  possible_score: 1.5                   # from here up to min_score: "possible" tier
+  title_weight: 3                       # §6.3: title hits weigh 3x, description hits 1x
+  description_weight: 1
+  title_hit_cap: 2                      # M1: distinct hits counted per category
+  description_hit_cap: 3
+  stack_boost: [java, kotlin, "c#", .net, javascript, typescript, react, angular, node]
+
+# M1: the source's own category is a strong hint (§6.3). Keys are "<source>/<label>"; the label is
+# normalised before comparing. A hint with a category adds its weight to that category; a hint
+# without one adds a general "this is IT" weight. "opportunity" and "level" are optional.
+source_hints:
+  helloworld/programiranje: {category: dev, weight: 3}
+  helloworld/sistemska-administracija: {category: ops, weight: 3}
+  helloworld/podrska: {category: ops, weight: 3}
+  helloworld/qa: {category: qa, weight: 3}
+  helloworld/prakse: {weight: 1.5, opportunity: internship, level: intern}
+  infostud/it: {weight: 1.5}
+  infostud/tag/podrska: {category: ops, weight: 1.5}
+  infostud/tag/qa: {category: qa, weight: 1.5}
+  infostud/tag/bi: {category: adjacent, weight: 1.5}
+  infostud/tag/ai-ml: {category: dev, weight: 1.5}
+  infostud/tag/prakse: {weight: 0, opportunity: internship, level: intern}
+  nsz/informatika-i-programiranje: {weight: 1.5}
+
+# Tiers (§6.6), first match wins; the order is fixed in code (classify.decide_tier).
+# M1: the Appendix A "when:" expressions became plain settings so no expression is ever evaluated.
+tiers:
+  list_only: {levels: [senior], over_years: 3, unknown_place: true}
+  core: {categories: [dev, qa, ops, teaching], levels: [intern, junior, unknown], max_years: 1}
+  adjacent: {categories: [adjacent], levels: [intern, junior, unknown], max_years: 1}
+  # everything else that is stored is "stretch"; "possible" is score < min_score
+
+employment_types:                       # M1: FR-13; first match in this order wins
+  freelance: [freelance, frilens, ugovor o delu, honorarn]
+  substitute: [zamena, zamenu]
+  part_time: [skraceno radno vreme, nepuno radno vreme, part time, parttime]
+  fixed_term: [odredjeno, fixed term, privremeno]
+  full_time: [puno radno vreme, full time, fulltime]
+
+tech_tags:                              # M1: FR-14; the label is what the feed carries
+  java: ["=java"]
+  kotlin: [kotlin]
+  c#: ["=c#"]
+  .net: [.net, dotnet, asp.net]
+  javascript: [javascript, "=js"]
+  typescript: [typescript]
+  python: [python]
+  php: ["=php"]
+  sql: ["=sql", mysql, postgres, "=mssql", "=t-sql"]
+  react: [react]
+  angular: [angular]
+  node: [node]
+  vue: ["=vue"]
+  docker: [docker]
+  kubernetes: [kubernetes, "=k8s"]
+  aws: ["=aws"]
+  azure: [azure]
+  flutter: [flutter]
+  android: [android]
+  ios: ["=ios", "=swift"]
+  linux: [linux]
+  c++: ["=c++"]
+  go: [golang]
+
+# M1: employers whose name marks the public sector (the adapter's own flag wins when it sets one).
+public_employer_terms: [ministarstvo, "=republika", opstina, "=grad", skola, gimnazija, dom zdravlja,
+                        bolnica, klinicki centar, fakultet, univerzitet, javno preduzece, "=jp",
+                        zavod, uprava, "=sud", tuzilastvo, inspektorat, direkcija, institut,
+                        agencija za, drzavna revizorska, kancelarija za]
+
+push:
+  topic: jobs
+  normal_priority_window: {from: "23:00", to: "07:00", tz: Europe/Belgrade}

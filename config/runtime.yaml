@@ -1,0 +1,22 @@
+# Run-time settings that are not classification rules (M1; see docs/adr/0002-pipeline-design.md).
+http:
+  # Used in the User-Agent unless GITHUB_REPOSITORY is set (it always is inside Actions).
+  repo_url: https://github.com/Aleksau00/JobRadar
+  default_delay_s: 2.0           # at most one request per 2 s per host (§7.5)
+  host_delays_s:
+    www.novisad.rs: 10.0         # robots.txt Crawl-delay: 10
+  timeout_s: 20.0
+  max_retries: 3                 # on 429 and 5xx, with exponential back-off
+  max_retry_after_s: 60.0
+run:
+  interval_slack_min: 10         # scheduled runs often start late (FR-2)
+  flood_limit: 30                # more new alerts than this from one source: no individual pushes
+  max_enrich_per_run: 40         # detail pages fetched per source and run, new items only (FR-4)
+  missed_runs_to_close: 3        # FR-18
+  closed_feed_days: 7            # FR-18: closed jobs stay in the feed this long
+  seen_keys_days: 90             # FR-18: dedupe memory
+  fuzzy_days: 30                 # FR-16
+  fuzzy_threshold: 0.9           # FR-16
+  retry_pending_hours: 24        # undelivered alerts are retried for this long (FR-23)
+notify:
+  ntfy_url: https://ntfy.sh      # the topic name comes from the NTFY_TOPIC environment variable
