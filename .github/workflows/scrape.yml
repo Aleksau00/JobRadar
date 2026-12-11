@@ -25,6 +25,7 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: write   # push to the data branch
+      issues: write     # open and close source-health issues (FR-22)
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
@@ -55,10 +56,14 @@ jobs:
 
       - run: pip install -r scraper/requirements.txt
 
+      - name: Install pdftotext (reads the weekly NSZ "Poslovi" PDF)
+        run: sudo apt-get install -y --no-install-recommends poppler-utils
+
       - name: Run the pipeline
         env:
           PYTHONPATH: scraper
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # the owner creates this secret (AGENTS.md)
+          GITHUB_TOKEN: ${{ github.token }}       # health issues: the job's own token, no secret to create
           FORCE: ${{ inputs.force }}
         run: |
           args=(run --data-dir data)
