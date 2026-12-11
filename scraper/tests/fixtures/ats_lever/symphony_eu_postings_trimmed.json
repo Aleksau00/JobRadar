@@ -1,0 +1,71 @@
+[
+ {
+  "id": "35ea98b2-8d93-480c-98ae-118e96de8890",
+  "text": "AI Strategist",
+  "hostedUrl": "https://jobs.eu.lever.co/symphony/35ea98b2-8d93-480c-98ae-118e96de8890",
+  "applyUrl": "https://jobs.eu.lever.co/symphony/35ea98b2-8d93-480c-98ae-118e96de8890/apply",
+  "createdAt": 1764853828027,
+  "workplaceType": "remote",
+  "country": "BR",
+  "categories": {
+   "location": "Brazil",
+   "team": "Client Delivery",
+   "allLocations": [
+    "Brazil",
+    "Romania"
+   ]
+  }
+ },
+ {
+  "id": "5d4ed3a5-f412-4e0b-9922-bcf6a96991e3",
+  "text": "AI Technology Advisor",
+  "hostedUrl": "https://jobs.eu.lever.co/symphony/5d4ed3a5-f412-4e0b-9922-bcf6a96991e3",
+  "applyUrl": "https://jobs.eu.lever.co/symphony/5d4ed3a5-f412-4e0b-9922-bcf6a96991e3/apply",
+  "createdAt": 1794820542363,
+  "workplaceType": "remote",
+  "country": "BR",
+  "categories": {
+   "commitment": "Remote",
+   "location": "Brazil",
+   "team": "Client Delivery",
+   "allLocations": [
+    "Brazil",
+    "Romania"
+   ]
+  }
+ },
+ {
+  "id": "0bffc53d-d4c4-4c66-bfce-87251498c206",
+  "text": "Data Architect",
+  "hostedUrl": "https://jobs.eu.lever.co/symphony/0bffc53d-d4c4-4c66-bfce-87251498c206",
+  "applyUrl": "https://jobs.eu.lever.co/symphony/0bffc53d-d4c4-4c66-bfce-87251498c206/apply",
+  "createdAt": 1749798706715,
+  "workplaceType": "hybrid",
+  "country": null,
+  "categories": {
+   "location": "Bosnia & Herzegovina, Serbia, North Macedonia, Brazil, Colombia",
+   "team": "Data Engineering",
+   "allLocations": [
+    "Bosnia & Herzegovina, Serbia, North Macedonia, Brazil, Colombia",
+    "Argentina, Romania, Bulgaria"
+   ]
+  }
+ },
+ {
+  "id": "14e05d18-2678-400b-b3fb-a67f2b08f649",
+  "text": "Data Engineer",
+  "hostedUrl": "https://jobs.eu.lever.co/symphony/14e05d18-2678-400b-b3fb-a67f2b08f649",
+  "applyUrl": "https://jobs.eu.lever.co/symphony/14e05d18-2678-400b-b3fb-a67f2b08f649/apply",
+  "createdAt": 1738231536787,
+  "workplaceType": "hybrid",
+  "country": null,
+  "categories": {
+   "location": "Bosnia & Herzegovina, Serbia, North Macedonia, Brazil, Colombia",
+   "team": "Data Engineering",
+   "allLocations": [
+    "Bosnia & Herzegovina, Serbia, North Macedonia, Brazil, Colombia",
+    "Argentina, Romania, Bulgaria"
+   ]
+  }
+ }
+]

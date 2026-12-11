@@ -1,0 +1,6 @@
+Observed in the built-in browser (first via the browser pane; later also via an honest-UA HTTP client once Accept: text/html and Accept-Language were sent, see pozicije_empty_trimmed.html).
+URL: https://mojaprvaplata.euprava.gov.rs/pozicije   (no login required)
+Heading: Приказ одобрених позиција послодаваца
+Filters: free-text search, Компанија, Место рада, Ниво квалификације (15 levels, values 1-15), Број приказа (15/30/45)
+Result on 2026-12-11: За тражени критеријум, нису пронађени резултати претраге.  (zero approved positions: no cycle is open)
+Nav routes: /naslovna /o-programu /pozicije /kandidati /poslodavci /pomoc /podrska /detalji-prijave
