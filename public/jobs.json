@@ -1,6 +1,556 @@
 {
- "generated_at": "2026-12-11T19:36:18.342861Z",
+ "generated_at": "2026-12-11T20:47:11.994231Z",
  "jobs": [
+  {
+   "category": "dev",
+   "deadline": null,
+   "employer": "Symphony",
+   "employment_type": "full_time",
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "ats_companies-lever-symphony-0bffc53d-d4c4-4c66-bfce-87251498c206",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:unknown",
+    "title:data architect",
+    "level:architect"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "unknown"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Symphony is an AI-first global product, design, and development company with 800+ full-time employees. Our team works across engineering offices in Southeast Europe and Latin America, business development offices in the U.S. and Western Europe, and a Remote hub that spans Latin…",
+   "sources": [
+    {
+     "source": "ats_companies",
+     "source_id": "lever-symphony-0bffc53d-d4c4-4c66-bfce-87251498c206",
+     "url": "https://jobs.eu.lever.co/symphony/0bffc53d-d4c4-4c66-bfce-87251498c206"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Data Architect",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": null,
+   "employer": "Symphony",
+   "employment_type": "full_time",
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "ats_companies-lever-symphony-14e05d18-2678-400b-b3fb-a67f2b08f649",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:unknown",
+    "title:data engineer"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "unknown"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Symphony is an AI-first global product, design, and development company with 800+ full-time employees. Our team works across engineering offices in Southeast Europe and Latin America, business development offices in the U.S. and Western Europe, and a Remote hub that spans Latin…",
+   "sources": [
+    {
+     "source": "ats_companies",
+     "source_id": "lever-symphony-14e05d18-2678-400b-b3fb-a67f2b08f649",
+     "url": "https://jobs.eu.lever.co/symphony/14e05d18-2678-400b-b3fb-a67f2b08f649"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Data Engineer",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": null,
+   "employer": "Symphony",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "ats_companies-lever-symphony-45d612c9-4ac5-48a4-befc-44de3c8c8341",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:unknown",
+    "title:devops",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "unknown"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Symphony is a global design and development software company headquartered in San Francisco with 800+ technologists located across engineering offices in Southeast Europe and Latin America, along with business development offices in the US and Western Europe, and a Remote hub…",
+   "sources": [
+    {
+     "source": "ats_companies",
+     "source_id": "lever-symphony-45d612c9-4ac5-48a4-befc-44de3c8c8341",
+     "url": "https://jobs.eu.lever.co/symphony/45d612c9-4ac5-48a4-befc-44de3c8c8341"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "aws",
+    "azure"
+   ],
+   "tier": "list_only",
+   "title": "Senior Devops Engineer (Azure/AWS)",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": null,
+   "employer": "Symphony",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "ats_companies-lever-symphony-b5ed55b0-b829-4263-aacb-c05aca736963",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:unknown",
+    "title:solutions architect",
+    "level:architect"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "unknown"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Symphony is a global design and development software company headquartered in San Francisco with 800+ technologists located across engineering offices in Southeast Europe and Latin America, along with business development offices in the US and Western Europe, and a Remote hub…",
+   "sources": [
+    {
+     "source": "ats_companies",
+     "source_id": "lever-symphony-b5ed55b0-b829-4263-aacb-c05aca736963",
+     "url": "https://jobs.eu.lever.co/symphony/b5ed55b0-b829-4263-aacb-c05aca736963"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Solutions Architect",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": null,
+   "employer": "Symphony",
+   "employment_type": "full_time",
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "ats_companies-lever-symphony-e4d48886-50a7-411c-8b0d-8319a7209256",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:unknown",
+    "title:full stack"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "unknown"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Symphony is an AI-first global product, design, and development company with 800+ full-time employees. Our team works across engineering offices in Southeast Europe and Latin America, business development offices in the U.S. and Western Europe, and a Remote hub that spans Latin…",
+   "sources": [
+    {
+     "source": "ats_companies",
+     "source_id": "lever-symphony-e4d48886-50a7-411c-8b0d-8319a7209256",
+     "url": "https://jobs.eu.lever.co/symphony/e4d48886-50a7-411c-8b0d-8319a7209256"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Full-Stack AI Engineer",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": null,
+   "employer": "Symphony",
+   "employment_type": "full_time",
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "ats_companies-lever-symphony-f08b2378-9942-4cc1-a30d-326604bac361",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:unknown",
+    "title:ml engineer",
+    "level:principal"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "unknown"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Symphony is an AI-first global product, design, and development company with 800+ full-time employees. Our team works across engineering offices in Southeast Europe and Latin America, business development offices in the U.S. and Western Europe, and a Remote hub that spans Latin…",
+   "sources": [
+    {
+     "source": "ats_companies",
+     "source_id": "lever-symphony-f08b2378-9942-4cc1-a30d-326604bac361",
+     "url": "https://jobs.eu.lever.co/symphony/f08b2378-9942-4cc1-a30d-326604bac361"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Principal AI/ML Engineer",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": null,
+   "employer": "ФАРМАЦЕУТСКИ ФАКУЛТЕТ",
+   "employment_type": "fixed_term",
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "nsz_poslovi_pdf-1226-125be24765b2",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "junior",
+   "match_reasons": [
+    "place:beograd",
+    "title:programer",
+    "rank:saradnik"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "public",
+   "snippet": "Самостални стручнотехнички сарадник за остале делатности - програмер пословних и веб апликација на одређено време од 6 месеци, Служба за информационе технологије БЕСПЛАТНА ПУБЛИКАЦИЈА О ЗАПОШЉАВАЊУ УСЛОВИ: 7 ниво, подниво 1 по НОКС-у, који се стиче завршавањем интегрисаних…",
+   "sources": [
+    {
+     "source": "nsz_poslovi_pdf",
+     "source_id": "1226-125be24765b2",
+     "url": "https://nsz.gov.rs/filemanager/Files/PDF_Arhiva_poslova/2026/Poslovi%201226.pdf"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Самостални стручнотехнички сарадник за остале делатности - програмер пословних и веб",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-20",
+   "employer": "Rivian",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "startit-data-annotation-specialist-l1-autonomy",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:startit/poslovi"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Data Annotation Specialist L1, Autonomy (1 year contract, maternity leave cover) - Rivian",
+   "sources": [
+    {
+     "source": "startit",
+     "source_id": "data-annotation-specialist-l1-autonomy",
+     "url": "https://startit.rs/poslovi/data-annotation-specialist-l1-autonomy/"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "possible",
+   "title": "Data Annotation Specialist L1, Autonomy (1 year contract, maternity leave cover)",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2027-01-03",
+   "employer": "Rivian VW Group Technologies",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "startit-senior-linux-embedded-software-engineer",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:software engineer",
+    "title:embedded",
+    "category:startit/poslovi",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 7.5,
+   "sector": "private",
+   "snippet": "Senior Linux Embedded Software Engineer - Rivian VW Group Technologies",
+   "sources": [
+    {
+     "source": "startit",
+     "source_id": "senior-linux-embedded-software-engineer",
+     "url": "https://startit.rs/poslovi/senior-linux-embedded-software-engineer/"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "linux"
+   ],
+   "tier": "list_only",
+   "title": "Senior Linux Embedded Software Engineer",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-12",
+   "employer": "Rivian VW Group Technologies",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "startit-senior-software-engineer-audio-infotainment-platform",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:software engineer",
+    "category:startit/poslovi",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Senior Software Engineer - Audio Infotainment Platform - Rivian VW Group Technologies",
+   "sources": [
+    {
+     "source": "startit",
+     "source_id": "senior-software-engineer-audio-infotainment-platform",
+     "url": "https://startit.rs/poslovi/senior-software-engineer-audio-infotainment-platform/"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Senior Software Engineer - Audio Infotainment Platform",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-19",
+   "employer": "Rivian",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "startit-sr-embedded-software-engineer-power-electronics",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:software engineer",
+    "title:embedded",
+    "category:startit/poslovi",
+    "level:sr"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 7.5,
+   "sector": "private",
+   "snippet": "Sr. Embedded Software Engineer, Power Electronics - Rivian",
+   "sources": [
+    {
+     "source": "startit",
+     "source_id": "sr-embedded-software-engineer-power-electronics",
+     "url": "https://startit.rs/poslovi/sr-embedded-software-engineer-power-electronics/"
+    },
+    {
+     "source": "startit",
+     "source_id": "embedded-software-engineer-power-electronics",
+     "url": "https://startit.rs/poslovi/embedded-software-engineer-power-electronics/"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "c++"
+   ],
+   "tier": "list_only",
+   "title": "Sr. Embedded Software Engineer, Power Electronics",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2027-01-08",
+   "employer": "Rivian",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "startit-staff-dev-ops-engineer-commercial-platform",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:dev ops",
+    "category:startit/poslovi",
+    "level:staff"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Staff Dev Ops Engineer, Commercial Platform - Rivian",
+   "sources": [
+    {
+     "source": "startit",
+     "source_id": "staff-dev-ops-engineer-commercial-platform",
+     "url": "https://startit.rs/poslovi/staff-dev-ops-engineer-commercial-platform/"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Staff Dev Ops Engineer, Commercial Platform",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-25",
+   "employer": "Rivian",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "startit-staff-product-design-and-industrialization-engineer-pcba",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:startit/poslovi",
+    "level:staff"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Staff Product Design and Industrialization Engineer - PCBA - Rivian",
+   "sources": [
+    {
+     "source": "startit",
+     "source_id": "staff-product-design-and-industrialization-engineer-pcba",
+     "url": "https://startit.rs/poslovi/staff-product-design-and-industrialization-engineer-pcba/"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Staff Product Design and Industrialization Engineer - PCBA",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2027-01-02",
+   "employer": "Rivian VW Group Technologies",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T20:47:11.994231Z",
+   "id": "startit-staff-software-engineer-imaging-apps",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:software engineer",
+    "category:startit/poslovi",
+    "level:staff"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Staff Software Engineer, Imaging Apps - Rivian VW Group Technologies",
+   "sources": [
+    {
+     "source": "startit",
+     "source_id": "staff-software-engineer-imaging-apps",
+     "url": "https://startit.rs/poslovi/staff-software-engineer-imaging-apps/"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "android"
+   ],
+   "tier": "list_only",
+   "title": "Staff Software Engineer, Imaging Apps",
+   "updated_at": "2026-12-11T20:47:11.994231Z",
+   "work_mode": "unknown"
+  },
   {
    "category": "ops",
    "deadline": "2026-12-12",
@@ -8,7 +558,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-766638",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -53,7 +603,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-766878",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -97,7 +647,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-767793",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -141,7 +691,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-768714",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -188,7 +738,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-768888",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:novi-sad",
@@ -239,7 +789,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-768963",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -282,7 +832,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769000",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:novi-sad",
@@ -335,7 +885,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769035",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -381,7 +931,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769057",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "intern",
    "match_reasons": [
     "place:beograd",
@@ -429,7 +979,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769095",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -473,7 +1023,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769229",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -519,7 +1069,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769278",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -565,7 +1115,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769427",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -612,7 +1162,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769441",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -662,7 +1212,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769451",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -710,7 +1260,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769462",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -767,7 +1317,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769542",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -813,7 +1363,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769845",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -860,7 +1410,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769961",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -905,7 +1455,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770008",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "junior",
    "match_reasons": [
     "place:novi-sad",
@@ -948,7 +1498,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770376",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -996,7 +1546,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770439",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -1042,7 +1592,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770473",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1087,7 +1637,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770626",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:novi-sad",
@@ -1130,7 +1680,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770866",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1173,7 +1723,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-771003",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -1219,7 +1769,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-766741",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1258,7 +1808,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-766829",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1295,7 +1845,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-767730",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1333,7 +1883,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768100",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1375,7 +1925,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768807",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1413,7 +1963,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768819",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1453,7 +2003,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768844",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1491,7 +2041,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768979",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1529,7 +2079,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769022",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1567,7 +2117,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769092",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1615,7 +2165,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769304",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "intern",
    "match_reasons": [
     "place:beograd",
@@ -1655,7 +2205,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769407",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1694,7 +2244,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769468",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1732,7 +2282,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769498",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1770,7 +2320,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769519",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -1809,7 +2359,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769537",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1848,7 +2398,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769544",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1886,7 +2436,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769948",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1926,7 +2476,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769964",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:novi-sad",
@@ -1963,7 +2513,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770041",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2005,7 +2555,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770091",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2043,7 +2593,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770116",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2082,7 +2632,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770145",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2123,7 +2673,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770225",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2161,7 +2711,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770295",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2200,7 +2750,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770416",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2238,7 +2788,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770461",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2282,7 +2832,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770464",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2325,7 +2875,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770512",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "junior",
    "match_reasons": [
     "place:novi-sad",
@@ -2364,7 +2914,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770527",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2405,7 +2955,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770550",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2442,7 +2992,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770552",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2481,7 +3031,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770567",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2524,7 +3074,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770718",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2562,7 +3112,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770763",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2599,7 +3149,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770931",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2637,7 +3187,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-771016",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2676,7 +3226,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-771045",
-   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "last_seen_at": "2026-12-11T20:47:11.994231Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
