@@ -9,3 +9,8 @@ coverage.xml
 htmlcov/
 # local run output; the real data lives on the orphan `data` branch
 /data/
+
+# Markdown stays local (planning notes, agent rules, ADRs); only READMEs are published
+*.md
+!README.md
+!**/README.md

@@ -1,6 +1,6 @@
 # PosaoRadar backend (`scraper/`)
 
-Python 3.12. One run (`python -m posaoradar run --data-dir data`) fetches the due sources, classifies and deduplicates their listings, sends alerts and writes `state.json`, `public/jobs.json` and `public/meta.json` into the data directory. The design is in `prd.md` (§6 rules, §10 architecture, §11 schema) and `docs/adr/`.
+Python 3.12. One run (`python -m posaoradar run --data-dir data`) fetches the due sources, classifies and deduplicates their listings, sends alerts and writes `state.json`, `public/jobs.json` and `public/meta.json` into the data directory. The design notes (rules, architecture, feed schema) are kept outside this repository; code comments that cite `prd.md` refer to them.
 
 ```
 posaoradar/

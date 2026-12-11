@@ -1,7 +1,7 @@
 # Run-time settings that are not classification rules (M1; see docs/adr/0002-pipeline-design.md).
 http:
   # Used in the User-Agent unless GITHUB_REPOSITORY is set (it always is inside Actions).
-  repo_url: https://github.com/OWNER/PosaoRadar
+  repo_url: https://github.com/Aleksau00/JobRadar
   default_delay_s: 2.0           # at most one request per 2 s per host (§7.5)
   host_delays_s:
     www.novisad.rs: 10.0         # robots.txt Crawl-delay: 10
