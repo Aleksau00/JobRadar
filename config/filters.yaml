@@ -97,7 +97,7 @@ opportunity_types:                      # matched in titles only (§6.4)
 
 paid_courses:                           # dropped (Q14); checked in title and description
   terms: [skolarin, kotizacij, cena kursa, upis polaznika]
-  unless: [besplatn, bez kotizacij, bez skolarin]   # free training stays
+  unless: [besplat, bez kotizacij, bez skolarin]   # M1: "besplat" also matches besplatan/besplatno   # free training stays
 
 # M1: an internal contest is open only to existing civil servants (§6.6). Checked in the title and
 # the first 400 characters of the text, and ignored when the same text also says "javni konkurs".

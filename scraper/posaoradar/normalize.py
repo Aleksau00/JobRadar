@@ -263,7 +263,7 @@ def parse_salary(text: str) -> Salary | None:
     """Range, currency, net/gross and period when the ad publishes a salary."""
     if not text.strip():
         return None
-    lowered = text.lower()
+    lowered = fold_diacritics(transliterate(text))
     match = _SALARY_AFTER.search(lowered) or _SALARY_BEFORE.search(lowered)
     if match is None:
         return None
@@ -282,7 +282,7 @@ def parse_salary(text: str) -> Salary | None:
     period: str | None = None
     if re.search(r"mesec|month|/mo\b", lowered):
         period = "month"
-    elif re.search(r"godi[sš]nje|year|annual|/god", lowered):
+    elif re.search(r"godisnje|year|annual|/god", lowered):
         period = "year"
     elif re.search(r"\bsat\b|hour|po satu", lowered):
         period = "hour"

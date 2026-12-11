@@ -93,11 +93,11 @@ def run_command(args: argparse.Namespace) -> int:
     logging.basicConfig(
         level=logging.DEBUG if args.verbose else logging.INFO, format="%(levelname)s %(message)s"
     )
-    config = load_config(args.config_dir)
     now: datetime = datetime.fromisoformat(args.now) if args.now else utc_now()
     if now.tzinfo is None:
         print("--now needs a time zone, e.g. 2026-12-11T12:00:00+01:00", file=sys.stderr)
         return 2
+    config = load_config(args.config_dir)
     only = {n.strip() for n in args.only.split(",")} if args.only else None
 
     fetcher: Fetcher

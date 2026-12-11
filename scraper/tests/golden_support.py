@@ -82,11 +82,12 @@ class GoldenReport:
     def mismatches(self) -> list[GoldenResult]:
         bad: list[GoldenResult] = []
         for r in self.results:
-            if r.expected_drop != r.predicted_drop:
-                bad.append(r)
-            elif not r.expected_drop and (
-                r.expected_tier != r.predicted_tier
-                or (r.expected_category and r.expected_category != r.predicted_category)
+            if r.expected_drop != r.predicted_drop or (
+                not r.expected_drop
+                and (
+                    r.expected_tier != r.predicted_tier
+                    or (r.expected_category and r.expected_category != r.predicted_category)
+                )
             ):
                 bad.append(r)
         return bad
