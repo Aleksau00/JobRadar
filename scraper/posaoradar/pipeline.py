@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 from posaoradar.classify import Classification, Classifier
 from posaoradar.config import AppConfig, parse_interval_minutes
 from posaoradar.dedupe import canonical_key
+from posaoradar.issues import IssueTracker, issue_body, issue_title
 from posaoradar.lifecycle import (
     IngestResult,
     close_and_prune,
@@ -22,13 +23,17 @@ from posaoradar.lifecycle import (
     record_success,
     source_due,
 )
-from posaoradar.models import RawJob, SourceState, State
+from posaoradar.models import DropReason, RawJob, SourceState, State
 from posaoradar.notify import Notifier
 from posaoradar.sources.base import SourceAdapter
 
 log = logging.getLogger(__name__)
 
 FAILURES_BEFORE_ALERT = 3  # FR-22
+
+
+class EmptyListingError(RuntimeError):
+    """A source that normally lists items parsed none (FR-22): the parser is probably broken."""
 
 
 @dataclass
@@ -63,6 +68,19 @@ class _Prepared:
     enriched: int
 
 
+def _worth_detail(adapter: SourceAdapter, raw: RawJob, drop: DropReason) -> bool:
+    """True when a listing dropped for "no IT signal" may still be read in detail (ADR-0005).
+
+    City contests have generic titles; the IT positions only show in the attached PDF.
+    """
+    return (
+        adapter.detail_decides
+        and adapter.has_detail
+        and drop is DropReason.NO_IT_SIGNAL
+        and adapter.wants_detail(raw)
+    )
+
+
 def _prepare(  # noqa: PLR0917
     adapter: SourceAdapter,
     raws: list[RawJob],
@@ -84,7 +102,7 @@ def _prepare(  # noqa: PLR0917
             classified.append((raw, None))
             continue
         result = classifier.classify(raw, today)
-        if result.drop is not None:
+        if result.drop is not None and not _worth_detail(adapter, raw, result.drop):
             dropped += 1
             continue
         if adapter.has_detail:
@@ -102,6 +120,10 @@ def _prepare(  # noqa: PLR0917
                     state.seen_keys[key] = now  # never fetch this detail page again
                     dropped += 1
                     continue
+        if result.drop is not None:
+            # A detail_decides listing whose detail page could not be read: nothing to store.
+            dropped += 1
+            continue
         classified.append((raw, result))
     return _Prepared(classified, present, dropped, enriched)
 
@@ -115,6 +137,8 @@ def run_pipeline(
     *,
     force: bool = False,
     only: set[str] | None = None,
+    issues: IssueTracker | None = None,
+    run_url: str | None = None,
 ) -> RunReport:
     """Run every due, enabled source once and push the new alerts. Mutates ``state``."""
     run_cfg = config.runtime.run
@@ -136,18 +160,23 @@ def run_pipeline(
         first_run = not health.initialised
         try:
             raws = adapter.fetch()
-            if not raws and median_items(health) > 0:
-                raise RuntimeError(
+            if not raws and not adapter.may_be_empty and median_items(health) > 0:
+                raise EmptyListingError(
                     f"listing parsed to 0 items (7-day median {median_items(health):g})"
                 )
+            listed = len(raws)  # before the recency filter: health compares like with like
             if source_cfg.only_recent_days is not None:
                 oldest = today.toordinal() - source_cfg.only_recent_days
                 raws = [r for r in raws if r.published is None or r.published.toordinal() >= oldest]
             prepared = _prepare(adapter, raws, state, classifier, config, now, today)
         except Exception as error:
             log.warning("%s failed: %s", name, error)
-            if record_failure(health, str(error), now, FAILURES_BEFORE_ALERT):
+            # An empty listing is a strong sign of a broken parser, so it alerts at once; other
+            # errors (network blips) must repeat 3 runs in a row (FR-22).
+            threshold = 1 if isinstance(error, EmptyListingError) else FAILURES_BEFORE_ALERT
+            if record_failure(health, str(error), now, threshold):
                 _system(report, notifier, f"{name} is failing", f"{name}: {error}")
+            _track_issue(health, name, issues, run_url)
             report.sources.append(SourceReport(name=name, status="failed", error=str(error)))
             continue
 
@@ -161,8 +190,9 @@ def run_pipeline(
             today=today,
             first_run=first_run,
         )
-        if record_success(health, len(raws), now):
+        if record_success(health, listed, now):
             _system(report, notifier, f"{name} recovered", f"{name} works again.")
+        _close_issue(health, name, issues)  # also retries a close that failed earlier
         if outcome.flood:
             _system(
                 report,
@@ -175,7 +205,7 @@ def run_pipeline(
             SourceReport(
                 name=name,
                 status="ok",
-                items=len(raws),
+                items=listed,
                 created=len(outcome.created),
                 merged=len(outcome.merged),
                 alertable=len(outcome.alertable),
@@ -189,6 +219,26 @@ def run_pipeline(
     report.closed = close_and_prune(state, run_cfg, config.sources, now=now, today=today)
     _push_pending(state, config, notifier, now, report)
     return report
+
+
+def _track_issue(
+    health: SourceState, name: str, issues: IssueTracker | None, run_url: str | None
+) -> None:
+    """Open the health issue once the failure alert fired; retry next run if that failed."""
+    if issues is None or not health.failure_alerted or health.issue_number is not None:
+        return
+    health.issue_number = issues.open_issue(
+        name,
+        issue_title(name),
+        issue_body(name, health.last_error or "", health.consecutive_failures, run_url),
+    )
+
+
+def _close_issue(health: SourceState, name: str, issues: IssueTracker | None) -> None:
+    if issues is None or health.issue_number is None:
+        return
+    if issues.close_issue(health.issue_number, f"`{name}` works again. Closing."):
+        health.issue_number = None
 
 
 def _system(report: RunReport, notifier: Notifier, title: str, message: str) -> None:

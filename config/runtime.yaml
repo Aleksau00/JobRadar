@@ -8,6 +8,8 @@ http:
   timeout_s: 20.0
   max_retries: 3                 # on 429 and 5xx, with exponential back-off
   max_retry_after_s: 60.0
+  host_ca_files:                 # extra trusted intermediate certificate per host (M2, ADR-0005)
+    www.beograd.rs: ssl-com-tls-issuing-rsa-r1.pem
 run:
   interval_slack_min: 10         # scheduled runs often start late (FR-2)
   flood_limit: 30                # more new alerts than this from one source: no individual pushes

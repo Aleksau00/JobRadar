@@ -84,7 +84,10 @@ categories:
             nastavnik programiranja, profesor informatike]
     exclude: [saradnik u nastavi, asistent, fakultet, akademij]   # checked in title and employer
   adjacent:                             # roles that suit a CS degree (Q6, A2)
-    title: [data analyst, analiticar podataka, =bi, business intelligence,
+    # M2: a bare "=bi" is also the Serbian particle in "da bi" ("so that"), which put a grant
+    # call for a children's week into this category; "bi" now needs a role word next to it.
+    title: [data analyst, analiticar podataka, bi developer, bi analyst, bi analiticar, bi specijalist,
+            bi inzenjer, bi engineer, bi consultant, bi konsultant, power bi, business intelligence,
             business analyst, poslovni analiticar, systems analyst, sistem analiticar,
             =erp, crm consultant, implementation consultant, integration specialist,
             soc analyst, security analyst, technical writer, it project coordinator]
@@ -92,8 +95,11 @@ categories:
 opportunity_types:                      # matched in titles only (§6.4)
   # M1: "praks" instead of "praksa" so that the plural "prakse" matches too.
   internship: [internship, =intern, praks, strucna praksa, praktikant, trainee]
+  # M2: "strucna praksa" (all cases) and "garancija za mlade" are programmes per §6.4; the
+  # exact phrases keep a plain "praksa" an internship.
   programme: [akademij, academy, bootcamp, program obuke, moja prva plata,
-              graduate program, future experts]
+              graduate program, future experts, strucna praks, strucne praks, strucnu praks,
+              strucnoj praks, strucnih praks, garancija za mlade]
 
 paid_courses:                           # dropped (Q14); checked in title and description
   terms: [skolarin, kotizacij, cena kursa, upis polaznika]
@@ -156,6 +162,10 @@ source_hints:
   infostud/tag/ai-ml: {category: dev, weight: 1.5}
   infostud/tag/prakse: {weight: 0, opportunity: internship, level: intern}
   nsz/informatika-i-programiranje: {weight: 1.5}
+  # M2: Startit is a tech board, and ITE is the state's IT office: both are weak IT signals on
+  # their own (Possible tier); a clear title or detail text raises the tier.
+  startit/poslovi: {weight: 1.5}
+  ite/konkurs: {weight: 1.5}
 
 # Tiers (§6.6), first match wins; the order is fixed in code (classify.decide_tier).
 # M1: the Appendix A "when:" expressions became plain settings so no expression is ever evaluated.

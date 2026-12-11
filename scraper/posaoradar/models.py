@@ -177,6 +177,7 @@ class SourceState(BaseModel):
     items_found: int = 0
     recent_counts: list[int] = Field(default_factory=list)  # last 7 days' worth of runs
     failure_alerted: bool = False
+    issue_number: int | None = None  # the open GitHub health issue of this source (FR-22)
 
 
 class State(BaseModel):

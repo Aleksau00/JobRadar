@@ -9,18 +9,24 @@ import sys
 from collections.abc import Sequence
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import httpx
 
 from posaoradar import __version__
 from posaoradar.config import AppConfig, load_config
 from posaoradar.http import Fetcher, PoliteClient, build_user_agent
+from posaoradar.issues import (
+    GithubIssueTracker,
+    IssueTracker,
+    NullIssueTracker,
+    RecordingIssueTracker,
+)
 from posaoradar.models import utc_now
 from posaoradar.notify import DisabledNotifier, Notifier, NtfyNotifier, RecordingNotifier
 from posaoradar.offline import FixtureFetcher
 from posaoradar.pipeline import RunReport, run_pipeline
-from posaoradar.sources import REGISTRY
-from posaoradar.sources.base import SourceAdapter
+from posaoradar.sources import build_adapters
 from posaoradar.store import (
     build_feed,
     build_meta,
@@ -70,6 +76,18 @@ def _make_notifier(config: AppConfig, client: httpx.Client | None, dry_run: bool
     )
 
 
+def _make_issue_tracker(client: httpx.Client | None, dry_run: bool) -> IssueTracker:
+    """Health issues need ``GITHUB_TOKEN`` and ``GITHUB_REPOSITORY`` (both exist inside Actions)."""
+    if dry_run:
+        return RecordingIssueTracker()
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    repository = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    if not token or not repository or client is None:
+        log.info("no GITHUB_TOKEN or GITHUB_REPOSITORY: health issues are not opened")
+        return NullIssueTracker()
+    return GithubIssueTracker(client, repository=repository, token=token)
+
+
 def _print_report(report: RunReport, dry_run: bool) -> None:
     for src in report.sources:
         if src.status == "skipped":
@@ -110,15 +128,25 @@ def run_command(args: argparse.Namespace) -> int:
         fetcher = http_client
         notify_client = httpx.Client(headers={"User-Agent": build_user_agent(config.runtime.http)})
 
-    adapters: dict[str, SourceAdapter] = {
-        name: cls(fetcher, config.sources[name].options)
-        for name, cls in REGISTRY.items()
-        if name in config.sources
-    }
-    notifier = _make_notifier(config, notify_client, args.dry_run or bool(args.fixtures))
+    run_date = now.astimezone(ZoneInfo(config.filters.push.normal_priority_window.tz)).date()
+    cache_dir = None if args.dry_run else args.data_dir / "cache"
+    adapters = build_adapters(config, fetcher, cache_dir=cache_dir, today=lambda: run_date)
+    offline = args.dry_run or bool(args.fixtures)
+    notifier = _make_notifier(config, notify_client, offline)
+    issues = _make_issue_tracker(notify_client, offline)
     state = load_state(args.data_dir)
     try:
-        report = run_pipeline(config, adapters, state, notifier, now, force=args.force, only=only)
+        report = run_pipeline(
+            config,
+            adapters,
+            state,
+            notifier,
+            now,
+            force=args.force,
+            only=only,
+            issues=issues,
+            run_url=run_url_from_env(),
+        )
     finally:
         if http_client is not None:
             http_client.close()

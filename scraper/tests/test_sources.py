@@ -112,6 +112,9 @@ class TestHelloWorld:
             def post_form(self, url: str, data: Mapping[str, str]) -> str:
                 raise AssertionError
 
+            def get_pdf_text(self, url: str) -> str:
+                raise AssertionError
+
         adapter = helloworld.HelloWorldAdapter(Detail(), {})
         raw = RawJob(source="helloworld", source_id="1", url="https://x.invalid/1", title="t")
         out = adapter.enrich(raw)
@@ -270,8 +273,13 @@ class TestSuk:
         assert len(fetcher.requests) == 1
 
 
-def test_registry_has_the_four_p0_sources() -> None:
-    assert set(REGISTRY) == {"helloworld", "infostud", "nsz_search", "suk"}
+def test_registry_has_every_p0_and_p1_source() -> None:
+    assert set(REGISTRY) == {
+        "helloworld", "infostud", "nsz_search", "suk",  # M1
+        "startit", "nsz_poslovi_pdf", "grad_sabac", "grad_novi_sad", "grad_beograd",
+        "grad_loznica", "ite", "karijera_ite", "ats_companies", "moja_prva_plata",
+        "nsz_programmes", "page_watch",  # M2
+    }  # fmt: skip
 
 
 def test_fixture_fetcher_raises_for_unknown_pages(fixtures_dir: Path) -> None:
@@ -305,6 +313,9 @@ def test_suk_adapter_scans_the_newest_pages_and_keeps_open_rows(fixtures_dir: Pa
             posted.append(data)
             body = bodies.get(data["pageNumber"], "")
             return json.dumps([{"recordsCount": 4332}, {"html": body}])
+
+        def get_pdf_text(self, url: str) -> str:
+            raise AssertionError
 
     adapter = suk.SukAdapter(
         Scripted(), {"base_url": "https://x.invalid", "page_size": 10, "max_pages": 3}

@@ -149,11 +149,21 @@ class SourceConfig(_Strict):
         return value
 
 
+SUPPORTED_ATS = frozenset({"lever"})  # only Lever was verified in M0 (ADR-0005)
+
+
 class CompanyConfig(_Strict):
     name: str
     ats: str
     board: str
     region: str = "us"
+
+    @field_validator("ats")
+    @classmethod
+    def _ats_is_supported(cls, value: str) -> str:
+        if value not in SUPPORTED_ATS:
+            raise ValueError(f"unsupported ATS {value!r}; supported: {sorted(SUPPORTED_ATS)}")
+        return value
 
 
 class WatchConfig(_Strict):
@@ -168,6 +178,8 @@ class HttpSettings(_Strict):
     timeout_s: float
     max_retries: int
     max_retry_after_s: float
+    # host -> file name in posaoradar/certs/ with an extra intermediate certificate (M2)
+    host_ca_files: dict[str, str] = Field(default_factory=dict)
 
 
 class RunSettings(_Strict):
