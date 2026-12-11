@@ -92,8 +92,11 @@ categories:
 opportunity_types:                      # matched in titles only (§6.4)
   # M1: "praks" instead of "praksa" so that the plural "prakse" matches too.
   internship: [internship, =intern, praks, strucna praksa, praktikant, trainee]
+  # M2: "strucna praksa" (all cases) and "garancija za mlade" are programmes per §6.4; the
+  # exact phrases keep a plain "praksa" an internship.
   programme: [akademij, academy, bootcamp, program obuke, moja prva plata,
-              graduate program, future experts]
+              graduate program, future experts, strucna praks, strucne praks, strucnu praks,
+              strucnoj praks, strucnih praks, garancija za mlade]
 
 paid_courses:                           # dropped (Q14); checked in title and description
   terms: [skolarin, kotizacij, cena kursa, upis polaznika]

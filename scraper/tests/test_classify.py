@@ -358,3 +358,95 @@ class TestTierTable:
         }
         arguments.update(kwargs)
         assert decide_tier(config.filters.tiers, **arguments) is expected  # type: ignore[arg-type]
+
+
+class TestM2ProgrammesAndPaidCourses:
+    """§6.4 as the M2 sources use it: programme and internship detection, paid courses."""
+
+    @pytest.mark.parametrize(
+        "title",
+        [
+            "Symphony Future Experts program za mlade programere",
+            "Comtrade EDIT akademija za programere",
+            "Java Bootcamp for graduates",
+            "Program obuke za QA inženjere",
+            "Graduate program - Software Engineer",
+            "Академија за програмере",
+            "Stručna praksa za mlade programere",
+            "Garancija za mlade: program za QA tester",
+        ],
+    )
+    def test_programme_titles(self, classifier: Classifier, title: str) -> None:
+        assert classify(classifier, title=title).opportunity_type is OpportunityType.PROGRAMME
+
+    @pytest.mark.parametrize(
+        "title",
+        ["Java Internship", "Praksa za studente - QA", "Praktikant, web developer", "Trainee Developer"],
+    )
+    def test_internship_titles(self, classifier: Classifier, title: str) -> None:
+        assert classify(classifier, title=title).opportunity_type is OpportunityType.INTERNSHIP
+
+    def test_programme_sources_become_core_programme_items(self, classifier: Classifier) -> None:
+        for title in (
+            "Moja prva plata: employers' positions are open",
+            "Page changed: Moja prva plata programme",
+            "ЈАВНИ ПОЗИВ ЗА РЕАЛИЗАЦИЈУ МЕРЕ СТРУЧНЕ ПРАКСЕ У 2026. ГОДИНИ",
+        ):
+            result = classify(
+                classifier, title=title, programme_source=True, location_text="", employer="NSZ"
+            )
+            assert result.drop is None
+            assert result.tier is Tier.CORE and result.places == ["unknown"]
+
+    def test_a_programme_term_keeps_a_city_javni_poziv(self, classifier: Classifier) -> None:
+        kept = classify(
+            classifier,
+            title="Javni poziv za stručnu praksu mladih programera",
+            city_page=True,
+            sector=Sector.PUBLIC,
+            location_text="Novi Sad",
+        )
+        grant = classify(
+            classifier,
+            title="Javni poziv za sufinansiranje razvoja softvera",
+            city_page=True,
+            sector=Sector.PUBLIC,
+            location_text="Novi Sad",
+        )
+        assert kept.drop is None and grant.drop is DropReason.NEGATIVE_TITLE
+
+    @pytest.mark.parametrize(
+        "text",
+        [
+            "Kurs programiranja. Kotizacija 250 EUR.",
+            "Курс Јава програмирања, школарина 30.000 динара",
+            "Akademija: cena kursa je 400 evra, upis polaznika do 15. januara",
+        ],
+    )
+    def test_paid_courses_are_dropped(self, classifier: Classifier, text: str) -> None:
+        result = classify(classifier, title="Java akademija", description=text)
+        assert result.drop is DropReason.PAID_COURSE
+
+    def test_free_training_is_kept(self, classifier: Classifier) -> None:
+        free = classify(
+            classifier,
+            title="Java akademija za programere",
+            description="Obuka je besplatna, bez kotizacije. Upis polaznika traje do 15. januara.",
+        )
+        assert free.drop is None and free.opportunity_type is OpportunityType.PROGRAMME
+
+    def test_school_informatics_teacher_from_the_poslovi_pdf_is_core(
+        self, classifier: Classifier
+    ) -> None:
+        result = classify(
+            classifier,
+            source="nsz_poslovi_pdf",
+            title="Наставник математике и рачунарства и информатике на одређено време",
+            employer="ОШ „Јован Цвијић“",
+            location_text="15000 Шабац",
+            sector=Sector.PUBLIC,
+        )
+        assert result.drop is None and result.places == ["sabac"]
+        assert result.category is Category.TEACHING
+        assert result.tier is Tier.CORE
+        assert result.employment_type is EmploymentType.FIXED_TERM

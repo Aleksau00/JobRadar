@@ -23,7 +23,6 @@ from posaoradar.sources.common import clean, page_text, parse_long_date
 
 ITE_EMPLOYER = "Канцеларија за информационе технологије и електронску управу"
 _VEST_ID = re.compile(r"/vest/(\d+)/")
-_DATE_SUFFIX = re.compile(r"\s*[-–]\s*\d{1,2}\.?\s+\S+\s+\d{4}\.?\s*$")
 
 
 def parse_contest_list(html: str, base_url: str) -> list[RawJob]:
@@ -41,7 +40,7 @@ def parse_contest_list(html: str, base_url: str) -> list[RawJob]:
                 source="ite",
                 source_id=match.group(1),
                 url=urljoin(base_url, href),
-                title=_DATE_SUFFIX.sub("", text),
+                title=text,  # the date stays: contest titles are otherwise identical (dedupe)
                 employer=ITE_EMPLOYER,
                 location_text="Београд",
                 published=published,
