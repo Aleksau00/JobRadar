@@ -84,7 +84,10 @@ categories:
             nastavnik programiranja, profesor informatike]
     exclude: [saradnik u nastavi, asistent, fakultet, akademij]   # checked in title and employer
   adjacent:                             # roles that suit a CS degree (Q6, A2)
-    title: [data analyst, analiticar podataka, =bi, business intelligence,
+    # M2: a bare "=bi" is also the Serbian particle in "da bi" ("so that"), which put a grant
+    # call for a children's week into this category; "bi" now needs a role word next to it.
+    title: [data analyst, analiticar podataka, bi developer, bi analyst, bi analiticar, bi specijalist,
+            bi inzenjer, bi engineer, bi consultant, bi konsultant, power bi, business intelligence,
             business analyst, poslovni analiticar, systems analyst, sistem analiticar,
             =erp, crm consultant, implementation consultant, integration specialist,
             soc analyst, security analyst, technical writer, it project coordinator]

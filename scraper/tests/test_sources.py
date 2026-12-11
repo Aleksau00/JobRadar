@@ -112,6 +112,9 @@ class TestHelloWorld:
             def post_form(self, url: str, data: Mapping[str, str]) -> str:
                 raise AssertionError
 
+            def get_pdf_text(self, url: str) -> str:
+                raise AssertionError
+
         adapter = helloworld.HelloWorldAdapter(Detail(), {})
         raw = RawJob(source="helloworld", source_id="1", url="https://x.invalid/1", title="t")
         out = adapter.enrich(raw)
@@ -310,6 +313,9 @@ def test_suk_adapter_scans_the_newest_pages_and_keeps_open_rows(fixtures_dir: Pa
             posted.append(data)
             body = bodies.get(data["pageNumber"], "")
             return json.dumps([{"recordsCount": 4332}, {"html": body}])
+
+        def get_pdf_text(self, url: str) -> str:
+            raise AssertionError
 
     adapter = suk.SukAdapter(
         Scripted(), {"base_url": "https://x.invalid", "page_size": 10, "max_pages": 3}

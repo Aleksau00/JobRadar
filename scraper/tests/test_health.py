@@ -44,7 +44,7 @@ def only(config: AppConfig, name: str) -> AppConfig:
     return config.model_copy(update={"sources": {name: config.sources[name]}})
 
 
-def run_at(
+def run_at(  # noqa: PLR0917
     config: AppConfig,
     adapter: SourceAdapter,
     state: State,
@@ -149,7 +149,7 @@ def test_an_issue_that_could_not_be_opened_is_retried(config: AppConfig) -> None
     adapter, state, notifier = Scripted(broken), State(), RecordingNotifier()
     issues = Flaky()
     for hour in range(5):
-        run_at(config, adapter, state, notifier, issues, hour)  # type: ignore[arg-type]
+        run_at(config, adapter, state, notifier, issues, hour)
     assert issues.attempts == 2 and len(issues.opened) == 1
     assert len(notifier.system) == 1  # the push is never repeated
 
@@ -162,7 +162,12 @@ def test_runs_without_a_tracker_still_alert(config: AppConfig) -> None:
     state, notifier = State(), RecordingNotifier()
     for hour in range(3):
         run_pipeline(
-            config, {"helloworld": Scripted(broken)}, state, notifier, NOW + timedelta(hours=hour), force=True
+            config,
+            {"helloworld": Scripted(broken)},
+            state,
+            notifier,
+            NOW + timedelta(hours=hour),
+            force=True,
         )
     assert len(notifier.system) == 1
     assert state.sources["helloworld"].issue_number is None
@@ -192,7 +197,11 @@ def test_github_tracker_opens_comments_and_closes() -> None:
     assert tracker.close_issue(42, "fixed") is True
     assert seen[0] == ("POST", "/repos/owner/repo/issues", {"title": "title", "body": "body"})
     assert seen[1][1] == "/repos/owner/repo/issues/42/comments"
-    assert seen[2] == ("PATCH", "/repos/owner/repo/issues/42", {"state": "closed", "state_reason": "completed"})
+    assert seen[2] == (
+        "PATCH",
+        "/repos/owner/repo/issues/42",
+        {"state": "closed", "state_reason": "completed"},
+    )
 
 
 def test_github_tracker_swallows_errors() -> None:
@@ -252,7 +261,9 @@ def test_detail_decides_reads_the_detail_before_the_no_it_rule(config: AppConfig
         city_raw("1", "Javni konkurs za popunjavanje izvršilačkih radnih mesta"),
         city_raw("2", "Obaveštenje o javnoj sednici"),
     ]
-    adapter = CityLike(listing, "Radno mesto: programer, razvoj informacionih sistema; informaticar")
+    adapter = CityLike(
+        listing, "Radno mesto: programer, razvoj informacionih sistema; informaticar"
+    )
     state = State()
     report = run_pipeline(config, {"helloworld": adapter}, state, RecordingNotifier(), NOW)
     assert adapter.enriched == ["1"]  # the notice does not look like a contest: no request
@@ -262,10 +273,19 @@ def test_detail_decides_reads_the_detail_before_the_no_it_rule(config: AppConfig
 
 def test_detail_decides_remembers_a_contest_without_it_content(config: AppConfig) -> None:
     config = only(config, "helloworld")
-    adapter = CityLike([city_raw("1", "Javni konkurs za radna mesta u upravi")], "Referent za administraciju")
+    adapter = CityLike(
+        [city_raw("1", "Javni konkurs za radna mesta u upravi")], "Referent za administraciju"
+    )
     state = State()
     run_pipeline(config, {"helloworld": adapter}, state, RecordingNotifier(), NOW)
-    run_pipeline(config, {"helloworld": adapter}, state, RecordingNotifier(), NOW + timedelta(hours=1), force=True)
+    run_pipeline(
+        config,
+        {"helloworld": adapter},
+        state,
+        RecordingNotifier(),
+        NOW + timedelta(hours=1),
+        force=True,
+    )
     assert state.jobs == {}
     assert adapter.enriched == ["1"]  # read once, then remembered
 

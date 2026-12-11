@@ -253,7 +253,9 @@ def test_cli_end_to_end_on_fixtures_writes_valid_files(
     state = load_state(tmp_path)
     assert {j.id for j in feed.jobs} >= {"helloworld-770626", "infostud-769304", "infostud-770552"}
     assert feed.schema_version == meta.schema_version == 1
-    assert set(meta.sources) == {n for n, c in load_config(REPO_ROOT / "config").sources.items() if c.enabled}
+    assert set(meta.sources) == {
+        n for n, c in load_config(REPO_ROOT / "config").sources.items() if c.enabled
+    }
     assert all(s.consecutive_failures == 0 for s in meta.sources.values())
     assert len(state.jobs) == len(feed.jobs)
     yettel = next(j for j in feed.jobs if j.id == "infostud-769304")
@@ -382,4 +384,7 @@ def test_cli_end_to_end_with_every_m2_source(
             "--fixtures", str(FIXTURES), "--now", (NOW + timedelta(hours=1)).isoformat(), "--force",
         ]
     ) == 0  # fmt: skip
-    assert json.loads(before)["jobs"].keys() == json.loads((data_dir / "state.json").read_text("utf-8"))["jobs"].keys()
+    assert (
+        json.loads(before)["jobs"].keys()
+        == json.loads((data_dir / "state.json").read_text("utf-8"))["jobs"].keys()
+    )

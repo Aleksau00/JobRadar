@@ -381,7 +381,12 @@ class TestM2ProgrammesAndPaidCourses:
 
     @pytest.mark.parametrize(
         "title",
-        ["Java Internship", "Praksa za studente - QA", "Praktikant, web developer", "Trainee Developer"],
+        [
+            "Java Internship",
+            "Praksa za studente - QA",
+            "Praktikant, web developer",
+            "Trainee Developer",
+        ],
     )
     def test_internship_titles(self, classifier: Classifier, title: str) -> None:
         assert classify(classifier, title=title).opportunity_type is OpportunityType.INTERNSHIP
@@ -450,3 +455,20 @@ class TestM2ProgrammesAndPaidCourses:
         assert result.category is Category.TEACHING
         assert result.tier is Tier.CORE
         assert result.employment_type is EmploymentType.FIXED_TERM
+
+    def test_the_serbian_particle_bi_is_not_business_intelligence(
+        self, classifier: Classifier
+    ) -> None:
+        """Found by the M2 golden set: "da bi" ("so that") once matched the old ``=bi`` term."""
+        grant = classify(
+            classifier,
+            title="Javni konkurs za dodelu sredstava, pod nazivom „Da bi deca srećna rastu“",
+            sector=Sector.PUBLIC,
+            city_page=True,
+        )
+        assert grant.category is not Category.ADJACENT
+        analyst = classify(classifier, title="BI Analyst")
+        assert analyst.category is Category.ADJACENT
+        assert (
+            classify(classifier, title="Power BI izveštaji - junior").category is Category.ADJACENT
+        )

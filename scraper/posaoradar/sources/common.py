@@ -8,6 +8,7 @@ from datetime import date
 
 from bs4 import BeautifulSoup
 
+from posaoradar.http import Fetcher, FetchError
 from posaoradar.normalize import normalize_text
 
 _MONTH_STEMS: tuple[tuple[str, int], ...] = (
@@ -24,7 +25,7 @@ _MONTH_STEMS: tuple[tuple[str, int], ...] = (
     ("nov", 11),
     ("dec", 12),
 )
-_LONG_DATE = re.compile(r"(\d{1,2})\.?\s+([a-z]+)\s+(\d{4})")
+_LONG_DATE = re.compile(r"(\d{1,2})\.?\s*([a-z]+)\s*(\d{4})")  # "18. oktobar2023." occurs
 _JOB_LIKE = re.compile(
     r"radn\w* mest|popunjavanj|prijem (?:u|pripravnik|radnik)|zaposlenj|pripravnik"
     r"|oglas za prijem|stru[cč]n\w* prak"
@@ -36,6 +37,23 @@ _TAG = re.compile(r"<[^>]+>")
 def clean(text: str) -> str:
     """Collapse all whitespace (including non-breaking spaces) to single spaces."""
     return " ".join(text.split())
+
+
+def get_with_retry(fetcher: Fetcher, url: str, attempts: int = 3) -> str:
+    """GET that retries a ``404``. The Moja prva plata server was seen answering 404 for an
+    existing page on every other request (2026-12-11, identical headers), so a 404 there is
+    treated as transient. Other errors are not retried here: the polite client already retried
+    429 and 5xx."""
+    last: FetchError | None = None
+    for _ in range(attempts):
+        try:
+            return fetcher.get(url)
+        except FetchError as error:
+            if "HTTP 404" not in str(error):
+                raise
+            last = error
+    assert last is not None
+    raise last
 
 
 def parse_long_date(text: str) -> date | None:

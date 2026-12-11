@@ -107,6 +107,8 @@ def entry_to_raw(entry: dict[str, Any]) -> RawJob:
         source_categories=list(entry.get("categories", [])),
         work_mode_hint=WorkMode(entry.get("mode", "unknown")),
         sector=sector,
+        programme_source=bool(entry.get("programme_source", False)),
+        city_page=bool(entry.get("city_page", False)),
     )
 
 

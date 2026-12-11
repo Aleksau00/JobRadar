@@ -10,6 +10,7 @@ rule (ADR-0005). Every row is returned; the classifier drops the rest.
 from __future__ import annotations
 
 import re
+from datetime import date
 from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
@@ -30,8 +31,10 @@ def _city_job(
     source_id: str,
     url: str,
     title: str,
+    *,
     employer: str,
     place: str,
+    published: date | None = None,
 ) -> RawJob:
     return RawJob(
         source=source,
@@ -40,6 +43,7 @@ def _city_job(
         title=title,
         employer=employer,
         location_text=place,
+        published=published,
         sector=Sector.PUBLIC,
         city_page=True,
     )
@@ -95,11 +99,11 @@ def parse_sabac(html: str, base_url: str) -> list[RawJob]:
                     f"{current:%Y%m%d}-{url_hash_id(f'{title}|{href}')}",
                     url,
                     title,
-                    "Град Шабац",
-                    "Шабац",
+                    employer="Град Шабац",
+                    place="Шабац",
+                    published=current,
                 )
             )
-            jobs[-1].published = current
     if not saw_date:
         raise ParseError("Šabac page without dated blocks")
     return jobs
@@ -130,10 +134,10 @@ def parse_novi_sad(html: str, base_url: str) -> list[RawJob]:
             urlsplit(href).path.rstrip("/").split("/")[-1],
             urljoin(base_url, href),
             clean(link.get_text()),
-            "Град Нови Сад",
-            "Novi Sad",
+            employer="Град Нови Сад",
+            place="Novi Sad",
+            published=parse_dmy(stamp.get_text()),
         )
-        job.published = parse_dmy(stamp.get_text())
         jobs.append(job)
     return jobs
 
@@ -182,10 +186,10 @@ def parse_beograd(html: str, base_url: str) -> list[RawJob]:
             match.group(1),
             urljoin(base_url, href),
             clean(title_tag.get_text()),
-            employer,
-            "Београд",
+            employer=employer,
+            place="Београд",
+            published=parse_dmy(stamp.get_text()) if stamp else None,
         )
-        job.published = parse_dmy(stamp.get_text()) if stamp else None
         jobs.append(job)
     return jobs
 
@@ -226,11 +230,11 @@ def parse_loznica(html: str, base_url: str) -> list[RawJob]:
                 f"{published.year}-{number}",
                 urljoin(base_url, href),
                 clean(cells[1].get_text()),
-                "Град Лозница",
-                "Лозница",
+                employer="Град Лозница",
+                place="Лозница",
+                published=published,
             )
         )
-        jobs[-1].published = published
     return jobs
 
 

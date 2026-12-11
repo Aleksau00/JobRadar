@@ -27,7 +27,7 @@ from posaoradar.http import Fetcher
 from posaoradar.models import RawJob, Sector
 from posaoradar.normalize import normalize_text
 from posaoradar.sources.base import SourceAdapter
-from posaoradar.sources.common import clean
+from posaoradar.sources.common import clean, get_with_retry
 
 log = logging.getLogger(__name__)
 CACHE_FILE = "page_watch.json"
@@ -85,7 +85,7 @@ class PageWatchAdapter(SourceAdapter):
         today = self.today()
         jobs: list[RawJob] = []
         for page in self.pages:
-            digest = content_hash(self.fetcher.get(page.url))
+            digest = content_hash(get_with_retry(self.fetcher, page.url))
             entry = memory.get(page.url)
             if entry is None:
                 memory[page.url] = {"hash": digest, "event": "", "detected": ""}

@@ -184,3 +184,205 @@
    location: 21000 Нови Сад,
    description: "дипломирани правник; лице без радног искуства; основна информатичка обука",
    expect: {drop: true}}
+
+# ---- M2 (2026-12-11): ITE, karijera.ite.gov.rs, city sites, NSZ programme calls, NSZ HTML ----
+# ITE contests: the title is generic, the IT content is in the detail page. The state's IT office
+# is a weak IT signal on its own (Possible); a human would want to look at each of these.
+- {id: ite-12988, source: ite, sector: public, employer: Канцеларија за информационе технологије и електронску управу,
+   title: "Јавни конкурс за попуњавање извршилачких радних места - 28. октобар 2026.",
+   location: Београд, categories: [ite/konkurs], expect: {tier: possible}}
+- {id: ite-12376, source: ite, sector: public, employer: Канцеларија за информационе технологије и електронску управу,
+   title: "Јавни конкурс за попуњавање извршилачких радних места - 27. мај 2026.",
+   location: Београд, categories: [ite/konkurs], expect: {tier: possible}}
+- {id: ite-12209, source: ite, sector: public, employer: Канцеларија за информационе технологије и електронску управу,
+   title: "Јавни конкурс за попуњавање извршилачких радних места - 08. априла 2026.",
+   location: Београд, categories: [ite/konkurs], expect: {tier: possible}}
+- {id: ite-10395, source: ite, sector: public, employer: Канцеларија за информационе технологије и електронску управу,
+   title: "Јавни конкурс за попуњавање положаја - 09. јул 2025.",
+   location: Београд, categories: [ite/konkurs], expect: {tier: list_only},
+   note: a managerial post (položaj)}
+- {id: ite-9513, source: ite, sector: public, employer: Канцеларија за информационе технологије и електронску управу,
+   title: "Јавни конкурс за попуњавање извршилачког радног места - 05. март 2025.",
+   location: Београд, categories: [ite/konkurs], expect: {tier: possible}}
+- {id: ite-8532, source: ite, sector: public, employer: Канцеларија за информационе технологије и електронску управу,
+   title: "Јавни конкурс за попуњавање извршилачког радног места - 23. октобар 2025.",
+   location: Београд, categories: [ite/konkurs], expect: {tier: possible}}
+
+# karijera.ite.gov.rs posts. By design every new post on the internship site is shown (a stale
+# site, so a new post is rare news); the three real posts are fairs and a thesis presentation.
+- {id: kar-715, source: karijera_ite, sector: public, programme_source: true, location: Београд,
+   title: Сајам студентских пракси и послова JobFair24,
+   employer: Национални центар за ИТ компетенције (ITE), expect: {tier: core}, note: by design}
+- {id: kar-671, source: karijera_ite, sector: public, programme_source: true, location: Београд,
+   title: Стручна пракса у јавној управи,
+   employer: Национални центар за ИТ компетенције (ITE), expect: {tier: core}, note: by design}
+- {id: kar-662, source: karijera_ite, sector: public, programme_source: true, location: Београд,
+   title: Сајам студентских пракси и послова JobFair23,
+   employer: Национални центар за ИТ компетенције (ITE), expect: {tier: core}, note: by design}
+
+# NSZ programme calls (employer-facing, §7.3): shown here as if they were open; all are closed now.
+- {id: nszp-77521, source: nsz_programmes, sector: public, programme_source: true,
+   title: Јавни позиви за реализацију пакета мера у оквиру Програма Гаранција за младе – филијале Ниш, Крушевац и Сремска Митровица,
+   employer: Национална служба за запошљавање, expect: {tier: core}, note: by design}
+- {id: nszp-77520, source: nsz_programmes, sector: public, programme_source: true,
+   title: ЈАВНИ ПОЗИВ ЗА РЕАЛИЗАЦИЈУ МЕРЕ СТРУЧНЕ ПРАКСЕ У 2026. ГОДИНИ,
+   employer: Национална служба за запошљавање, expect: {tier: core}, note: by design}
+- {id: nszp-77519, source: nsz_programmes, sector: public, programme_source: true,
+   title: ЈАВНИ ПОЗИВ ЗА РЕАЛИЗАЦИЈУ МЕРЕ СТИЦАЊА ПРАКТИЧНИХ ЗНАЊА У 2026. ГОДИНИ,
+   employer: Национална служба за запошљавање, expect: {tier: core}, note: by design}
+- {id: nszp-77518, source: nsz_programmes, sector: public, programme_source: true,
+   title: ЈАВНИ ПОЗИВ ЗА РЕАЛИЗАЦИЈУ МЕРЕ ПРИПРАВНИШТВА ЗА МЛАДЕ СА СРЕДЊИМ ОБРАЗОВАЊЕМ У 2026. ГОДИНИ,
+   employer: Национална служба за запошљавање, expect: {tier: core}, note: by design}
+- {id: nszp-77517, source: nsz_programmes, sector: public, programme_source: true,
+   title: ЈАВНИ ПОЗИВ ЗА РЕАЛИЗАЦИЈУ МЕРЕ ПРИПРАВНИШТВА ЗА МЛАДЕ СА ВИСОКИМ ОБРАЗОВАЊЕМ У 2026. ГОДИНИ,
+   employer: Национална служба за запошљавање, expect: {tier: core}, note: by design}
+
+# Šabac city administration. The title alone has no IT signal: the adapter reads the contest PDF
+# first (detail_decides), so the title-only label is "drop". Internal contests are never stored.
+- {id: sab-20260904, source: grad_sabac, sector: public, city_page: true, location: Шабац, employer: Град Шабац,
+   title: ЈАВНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКИХ РАДНИХ МЕСТА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА објављен 04.09.2026,
+   expect: {drop: true}, note: decided by the PDF text, not the title}
+- {id: sab-20260821, source: grad_sabac, sector: public, city_page: true, location: Шабац, employer: Град Шабац,
+   title: ИНТЕРНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКИХ РАДНИХ МЕСТА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА,
+   expect: {drop: true}}
+- {id: sab-20260604, source: grad_sabac, sector: public, city_page: true, location: Шабац, employer: Град Шабац,
+   title: ИНТЕРНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКОГ РАДНОГ МЕСТА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА,
+   expect: {drop: true}}
+- {id: sab-20251225, source: grad_sabac, sector: public, city_page: true, location: Шабац, employer: Град Шабац,
+   title: ЈАВНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКОГ РАДНОГ МЕСТА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА 23.12.2025,
+   expect: {drop: true}, note: decided by the PDF text, not the title}
+- {id: sab-20251210, source: grad_sabac, sector: public, city_page: true, location: Шабац, employer: Град Шабац,
+   title: ИНТЕРНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКОГ РАДНОГ MЕСТА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА 09.12.2025,
+   expect: {drop: true}}
+- {id: sab-20251128, source: grad_sabac, sector: public, city_page: true, location: Шабац, employer: Град Шабац,
+   title: ЈАВНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКИХ РАДНИХ МЕСТА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА,
+   expect: {drop: true}, note: decided by the PDF text, not the title}
+
+# Novi Sad: grants and internal contests.
+- {id: nsc-1, source: grad_novi_sad, sector: public, city_page: true, location: Novi Sad, employer: Град Нови Сад,
+   title: "PREDLOG LISTE PROGRAMA OD INTERESA ZA GRAD NOVI SAD U SOCIJALNOJ ZAŠTITI ZA 2026. GODINU, POVODOM III JAVNOG KONKURSA",
+   expect: {drop: true}}
+- {id: nsc-2, source: grad_novi_sad, sector: public, city_page: true, location: Novi Sad, employer: Град Нови Сад,
+   title: INTERNI KONKURSI GRADSKE UPRAVE ZA INSPEKCIJSKE POSLOVE, expect: {drop: true}}
+- {id: nsc-3, source: grad_novi_sad, sector: public, city_page: true, location: Novi Sad, employer: Град Нови Сад,
+   title: III JAVNI KONKURS ZA DODELU SREDSTAVA IZ BUDžETA GRADA NOVOG SADA ZA FINANSIRANjE ILI SUFINANSIRANjE PROGRAMA UDRUŽENjA GRAĐANA U OBLASTI SOCIJALNE ZAŠTITE,
+   expect: {drop: true}}
+- {id: nsc-4, source: grad_novi_sad, sector: public, city_page: true, location: Novi Sad, employer: Град Нови Сад,
+   title: "REŠENjE O ODOBRAVANjU PROGRAMA OD JAVNOG INTERESA KOJIM SE REALIZUJE PROJEKAT „NOVI SAD – GRAD MLADIH, SRBIJA – ZEMLjA MLADIH“",
+   expect: {drop: true}}
+- {id: nsc-5, source: grad_novi_sad, sector: public, city_page: true, location: Novi Sad, employer: Град Нови Сад,
+   title: "LISTA VREDNOVANjA I RANGIRANjA PROGRAMA I PROJEKTA PO JAVNOM KONKURSU ZA FINANSIRANjE PROGRAMA OD JAVNOG INTERESA",
+   expect: {drop: true}}
+- {id: nsc-6, source: grad_novi_sad, sector: public, city_page: true, location: Novi Sad, employer: Град Нови Сад,
+   title: II JAVNI KONKURS KOJIMA SE PODSTIČE RAZVOJ VATROGASTVA NA TERITORIJI GRADA NOVOG SADA ZA 2026. GODINU,
+   expect: {drop: true}}
+
+# Belgrade city notices: planning and land notices.
+- {id: bgc-116920, source: grad_beograd, sector: public, city_page: true, location: Београд,
+   employer: "Град Београд, Секретаријат за урбанизам и грађевинске послове",
+   title: Нови термин за одржавање јавне седнице у вези са Нацртом измена и допуна плана детаљне регулације насеља „Алтина 2“,
+   expect: {drop: true}}
+- {id: bgc-116921, source: grad_beograd, sector: public, city_page: true, location: Београд,
+   employer: "Град Београд, Секретаријат за пољопривреду",
+   title: Обавештење о расписивању огласа за давање у закуп и на коришћење пољопривредног земљишта у својини Републике Србије,
+   expect: {drop: true}}
+- {id: bgc-116911, source: grad_beograd, sector: public, city_page: true, location: Београд,
+   employer: "Град Београд, Секретаријат за урбанизам и грађевинске послове",
+   title: Јавна презентација УП за изградњу бензинске станице са "DRIVE-IN" рестораном на ГП02,
+   expect: {drop: true}}
+- {id: bgc-116905, source: grad_beograd, sector: public, city_page: true, location: Београд,
+   employer: "Град Београд, Секретаријат за заштиту животне средине",
+   title: Обавештење о донетом решењу о потреби процене утицаја на животну средину пројекта производње медицинских средстава,
+   expect: {drop: true}}
+- {id: bgc-116891, source: grad_beograd, sector: public, city_page: true, location: Београд, employer: Град Београд,
+   title: Јавни увид у Нацрт измена и допуна ПДР привредне зоне „Аутопут“ у Новом Београду, Земуну и Сурчину,
+   expect: {drop: true}}
+
+# Loznica table: grants, leases and land sales.
+- {id: loz-24, source: grad_loznica, sector: public, city_page: true, location: Лозница, employer: Град Лозница,
+   title: Одлука о расписивању јавног огласа за давање у закуп и на коришћење пољопривредног земљишта у својини Републике Србије у граду Лозница,
+   expect: {drop: true}}
+- {id: loz-23, source: grad_loznica, sector: public, city_page: true, location: Лозница, employer: Град Лозница,
+   title: Јавни позив за суфинансирање трошкова анализе пољопривредног земљишта, expect: {drop: true}}
+- {id: loz-22, source: grad_loznica, sector: public, city_page: true, location: Лозница, employer: Град Лозница,
+   title: Одлука о поступку јавног конкурса за доделу бесповратних новчаних средстава ромским породицама за куповину куће,
+   expect: {drop: true}}
+- {id: loz-21, source: grad_loznica, sector: public, city_page: true, location: Лозница, employer: Град Лозница,
+   title: Одлука о расписивању јавног огласа ради отуђења грађевинског земљишта у јавној својини, expect: {drop: true}}
+- {id: loz-20, source: grad_loznica, sector: public, city_page: true, location: Лозница, employer: Град Лозница,
+   title: Оглас о отуђењу покретних ствари из јавне својине града Лознице у поступку прикупљања писмених понуда,
+   expect: {drop: true}}
+- {id: loz-19, source: grad_loznica, sector: public, city_page: true, location: Лозница, employer: Град Лозница,
+   title: Оглас о спровођењу поступка прикупљања писмених понуда за давање у закуп пословног простора,
+   expect: {drop: true}}
+
+# NSZ "Poslovi" HTML list (state and health institutions): the list title is the employer only.
+- {id: nszh-114964, source: nsz_poslovi_html, sector: public, title: ИНСТИТУТ ЗА НЕОНАТОЛОГИЈУ,
+   employer: ИНСТИТУТ ЗА НЕОНАТОЛОГИЈУ, expect: {drop: true}}
+- {id: nszh-114962, source: nsz_poslovi_html, sector: public, title: ИНСТИТУТ ЗА ТРАНСФУЗИЈУ КРВИ СРБИЈЕ,
+   employer: ИНСТИТУТ ЗА ТРАНСФУЗИЈУ КРВИ СРБИЈЕ, expect: {drop: true}}
+- {id: nszh-114960, source: nsz_poslovi_html, sector: public, title: СПЕЦИЈАЛНА БОЛНИЦА „СВЕТИ САВА“,
+   employer: СПЕЦИЈАЛНА БОЛНИЦА „СВЕТИ САВА“, expect: {drop: true}}
+- {id: nszh-114833, source: nsz_poslovi_html, sector: public, title: МИНИСТАРСТВО ФИНАНСИЈА,
+   employer: МИНИСТАРСТВО ФИНАНСИЈА, location: Београд,
+   description: "Јавни конкурс за попуњавање извршилачког радног места: виши буџетски инспектор, звање виши саветник, Група за инспекцијски надзор",
+   expect: {drop: true}}
+
+# ---- M2 live smoke run (2026-12-11): ads read through the new adapters, labelled by Claude ----
+# Only a sample of the city-site ads is kept: they are almost all grants and planning notices.
+- {"id": "pdfl-54981528", "source": "nsz_poslovi_pdf", "title": "Медицинска сестра – техничар на одређено време до 6 месеци 10 извршилаца", "employer": "КБЦ „Др ДРАГИША МИШОВИЋ -ДЕДИЊЕ“", "location": "11000 Београд", "sector": "public", "expect": {"drop": true}}
+- {"id": "pdfl-89c0fb30", "source": "nsz_poslovi_pdf", "title": "Технички секретар на одређено време до 3 месеца ради повећаног обима посла у Одељењу за организацију, планирање евалуацију и медицинску информатику", "employer": "ИНСТИТУТ ЗА ЗДРАВСТВЕНУ ЗАШТИТУ МАЈКЕ И ДЕТЕТА СРБИЈЕ „Др ВУКАН ЧУПИЋ”", "location": "11070 Нови Београд", "sector": "public", "expect": {"drop": true}}
+- {"id": "pdfl-55161878", "source": "nsz_poslovi_pdf", "title": "Референт за архивске послове", "employer": "ИНСТИТУТ ЗА ЗДРАВСТВЕНУ ЗАШТИТУ МАЈКЕ И ДЕТЕТА СРБИЈЕ „Др ВУКАН ЧУПИЋ”", "location": "11070 Нови Београд", "sector": "public", "expect": {"drop": true}}
+- {"id": "pdfl-725f9038", "source": "nsz_poslovi_pdf", "title": "Медицинска сестра/техничар у интензивној нези нивоа 2 у Одељењу за пластичну и реконструктивну хирургију и опекотине у Клиници за дечију хирургију Медицинска сестра/техничар у интензивној нези нивоа 2", "employer": "ИНСТИТУТ ЗА ЗДРАВСТВЕНУ ЗАШТИТУ МАЈКЕ И ДЕТЕТА СРБИЈЕ „Др ВУКАН ЧУПИЋ”", "location": "11070 Нови Београд", "sector": "public", "expect": {"drop": true}}
+- {"id": "pdfl-403825ff", "source": "nsz_poslovi_pdf", "title": "Правни сарадник у Установи за одрасле и старије „Кучево”", "employer": "ЦЕНТАР ЗА СОЦИЈАЛНИ РАД ЗА ОПШТИНУ КУЧЕВО", "location": "12240 Кучево", "sector": "public", "expect": {"drop": true}, "note": "Kučevo is not one of the places"}
+- {"id": "pdfl-0e26142a", "source": "nsz_poslovi_pdf", "title": "Књижничар", "employer": "НАРОДНА БИБЛИОТЕКА КУРШУМЛИЈА", "location": "18430 Куршумлија", "sector": "public", "expect": {"drop": true}, "note": "Kuršumlija is not one of the places"}
+- {"id": "pdfl-b9fe9c80", "source": "nsz_poslovi_pdf", "title": "Стручнотехнички сарадник за остале делатности – књиговођа на одређено време до 6 месеци, Служба за финасијско-економске и књиговодствене послове ОЈ Стручне службе", "employer": "УНИВЕРЗИТЕТ У БЕОГРАДУ МЕДИЦИНСКИ ФАКУЛТЕТ СЛУЖБА ЗА РАДНЕ ОДНОСЕ", "location": "11000 Београд", "sector": "public", "expect": {"drop": true}}
+- {"id": "pdfl-cc1c3244", "source": "nsz_poslovi_pdf", "title": "Виши стручнотехнички сарадник на одређено време до годину дана", "employer": "АКАДЕМИЈА СТРУКОВНИХ СТУДИЈА", "location": "11080 Земун", "sector": "public", "expect": {"drop": true}, "note": "no IT signal in the title"}
+- {"id": "pdfl-09e01e51", "source": "nsz_poslovi_pdf", "title": "Извршилац на одржавању софтвера и хардвера на одређено време, са могућношћу заснивања радног односа на неодређено време у Центру за информационе технологије", "employer": "УНИВЕРЗИТЕТ У БЕОГРАДУ ГРАЂЕВИНСКИ ФАКУЛТЕТ", "location": "11120 Београд", "sector": "public", "expect": {"tier": "core", "category": "ops"}, "note": "IT maintenance at a Belgrade faculty"}
+- {"id": "pdfl-7a3660b1", "source": "nsz_poslovi_pdf", "title": "Доктор медицине на одређено време по основу замене до повратка радника са боловања у Служби педијатрије", "employer": "УНИВЕРЗИТЕТСКА ДЕЧЈА КЛИНИКА", "location": "11000 Београд", "sector": "public", "expect": {"drop": true}}
+- {"id": "pdfl-1abdf2ca", "source": "nsz_poslovi_pdf", "title": "Доцент за научну област Електротехничко и рачунарско инжењерство, ужа научна област Информационе технологије и системи на одређено време од пет година", "employer": "ФАКУЛТЕТ ТЕХНИЧКИХ НАУКА У ЧАЧКУ", "location": "32000 Чачак", "sector": "public", "expect": {"drop": true}, "note": "a university post in Čačak: elsewhere, and not school teaching"}
+- {"id": "lev-full-stack-ai-engineer", "source": "ats_companies", "title": "Full-Stack AI Engineer", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"tier": "list_only", "category": "dev"}}
+- {"id": "lev-principal-ai-ml-engineer", "source": "ats_companies", "title": "Principal AI/ML Engineer", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"tier": "list_only", "category": "dev"}}
+- {"id": "lev-senior-devops-engineer-(azure-", "source": "ats_companies", "title": "Senior Devops Engineer (Azure/AWS)", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"tier": "list_only", "category": "ops"}}
+- {"id": "lev-solutions-architect", "source": "ats_companies", "title": "Solutions Architect", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"tier": "list_only", "category": "dev"}}
+- {"id": "lev-data-manager", "source": "ats_companies", "title": "Data Manager", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"drop": true}}
+- {"id": "lev-delivery-director", "source": "ats_companies", "title": "Delivery Director", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"drop": true}}
+- {"id": "lev-delivery-manager", "source": "ats_companies", "title": "Delivery Manager", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"drop": true}}
+- {"id": "lev-product-designer", "source": "ats_companies", "title": "Product Designer", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"drop": true}}
+- {"id": "lev-salesops-specialist-(revops)", "source": "ats_companies", "title": "SalesOps Specialist (RevOps)", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"drop": true}}
+- {"id": "lev-senior-accountant", "source": "ats_companies", "title": "Senior Accountant", "employer": "Symphony", "location": "Sarajevo, Sarajevo, Sarajevo, B&H", "mode": "hybrid", "expect": {"drop": true}}
+- {"id": "lev-senior-client-partner", "source": "ats_companies", "title": "Senior Client Partner", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"drop": true}}
+- {"id": "lev-workforce-analyst", "source": "ats_companies", "title": "Workforce Analyst", "employer": "Symphony", "location": "Serbia", "mode": "hybrid", "expect": {"drop": true}}
+- {"id": "sabl-cadfdc23", "source": "grad_sabac", "title": "Jавни конкурс за попуњавање положаја начелника Градске управе града Шапца", "employer": "Град Шабац", "location": "Шабац", "sector": "public", "city_page": true, "expect": {"drop": true}, "note": "internal contest, or decided by the PDF text"}
+- {"id": "sabl-9f9e685a", "source": "grad_sabac", "title": "ЈАВНИ КОНКУРС ЗА ПОПУЊАВАЊЕ РАДНОГ МЕСТА НАМЕШТЕНИКА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА", "employer": "Град Шабац", "location": "Шабац", "sector": "public", "city_page": true, "expect": {"drop": true}, "note": "internal contest, or decided by the PDF text"}
+- {"id": "sabl-bf4533d7", "source": "grad_sabac", "title": "ЈАВНИ КОНКУРС ЗА ЗАПОШЉАВАЊЕ ОСОБЕ СА ИНВАЛИДИТЕТОМ НА ИЗВРШИЛАЧКОМ РАДНОМ МЕСТУ У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА", "employer": "Град Шабац", "location": "Шабац", "sector": "public", "city_page": true, "expect": {"drop": true}, "note": "internal contest, or decided by the PDF text"}
+- {"id": "sabl-2a3fa8a2", "source": "grad_sabac", "title": "ИНТЕРНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКИХ РАДНИХ МЕСТА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА 14.11.2025.ГОДИНЕ", "employer": "Град Шабац", "location": "Шабац", "sector": "public", "city_page": true, "expect": {"drop": true}, "note": "internal contest, or decided by the PDF text"}
+- {"id": "sabl-27ebef92", "source": "grad_sabac", "title": "ИНТЕРНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКИХ РАДНИХ МЕСТА У ГРАДСКОЈ УПРАВИ ГРАДА ШАПЦА 12 06 2025", "employer": "Град Шабац", "location": "Шабац", "sector": "public", "city_page": true, "expect": {"drop": true}, "note": "internal contest, or decided by the PDF text"}
+- {"id": "sabl-4e428b36", "source": "grad_sabac", "title": "ИНТЕРНИ КОНКУРС ЗА ПОПУЊАВАЊЕ ИЗВРШИЛАЧКOГ РАДНОГ МЕСТА У ГРАДСКОЈ УПРАВИ 05.09.2024", "employer": "Град Шабац", "location": "Шабац", "sector": "public", "city_page": true, "expect": {"drop": true}, "note": "internal contest, or decided by the PDF text"}
+- {"id": "sabl-ee23386b", "source": "grad_sabac", "title": "ОГЛАС О ЈАВНОМ КОНКУРСУ 18 03 2024", "employer": "Град Шабац", "location": "Шабац", "sector": "public", "city_page": true, "expect": {"drop": true}, "note": "internal contest, or decided by the PDF text"}
+- {"id": "sabl-12324f2d", "source": "grad_sabac", "title": "Текст oglasa za interni konkurs 05 03 2024", "employer": "Град Шабац", "location": "Шабац", "sector": "public", "city_page": true, "expect": {"drop": true}, "note": "internal contest, or decided by the PDF text"}
+- {"id": "nsl-oslove-2", "source": "grad_novi_sad", "title": "JAVNI KONKURS GRADSKE UPRAVE ZA OPŠTE POSLOVE", "employer": "Град Нови Сад", "location": "Novi Sad", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "nsl-g-sada-0", "source": "grad_novi_sad", "title": "JAVNI KONKURS ZA POPUNЈAVANЈE RADNOG MESTA U SLUŽBI ZA ZAJEDNIČKE POSLOVE GRADA NOVOG SADA", "employer": "Град Нови Сад", "location": "Novi Sad", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "nsl-oslove-0", "source": "grad_novi_sad", "title": "JAVNI KONKURSI GRADSKE UPRAVE ZA IMOVINU I IMOVINSKO – PRAVNE POSLOVE", "employer": "Град Нови Сад", "location": "Novi Sad", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "nsl-na-ter-3", "source": "grad_novi_sad", "title": "II JAVNI KONKURS ZA SUFINANSIRANjE PROJEKATA IZGRADNjE, ODRŽAVANjA I OBNOVE VERSKIH OBJEKATA NA TERITORIJI GRADA NOVOG SADA U 2026. GODINI", "employer": "Град Нови Сад", "location": "Novi Sad", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "nsl-6-godini", "source": "grad_novi_sad", "title": "II JAVNI KONKURS ZA SUFINANSIRANjE PROJEKATA U KULTURI U 2026. GODINI", "employer": "Град Нови Сад", "location": "Novi Sad", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "nsl-7-godinu", "source": "grad_novi_sad", "title": "OTVORENI SASTANAK O PREDLOŽENIM INVESTICIJAMA ZA BUDžET GRADA NOVOG SADA ZA 2027. GODINU", "employer": "Град Нови Сад", "location": "Novi Sad", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "nsl--skolama", "source": "grad_novi_sad", "title": "KONFERENCIJA ZA MEDIJE POVODOM NEGATIVNE KAMPANjE O STANjU U NOVOSADSKIM ŠKOLAMA", "employer": "Град Нови Сад", "location": "Novi Sad", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "nsl-decija-2", "source": "grad_novi_sad", "title": "JAVNI KONKURS ZA DODELU SREDSTAVA IZ BUDžETA GRADA NOVOG SADA ZA ORGANIZACIJU MANIFESTACIJE DEČIJA NEDELjA NA TERITORIJI GRADA NOVOG SADA ZA 2026. GODINU, POD NAZIVOM „DA BI DECA SREĆNA BILA: LjUBAV I POŠTOVANjE, A NE SILA!“", "employer": "Град Нови Сад", "location": "Novi Sad", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "bgl-116892", "source": "grad_beograd", "title": "Јавни конкурс за попуњавање радних места службеника у Градској управи града Београда", "employer": "Град Београд, Градска управа града Београда", "location": "Београд", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "bgl-112543", "source": "grad_beograd", "title": "Списак кандидата који су прошли све фазе изборног поступка на јавном конкурсу за попуњавање радних места", "employer": "Град Београд, Градска управа града Београда", "location": "Београд", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "bgl-116666", "source": "grad_beograd", "title": "Конкурс за доделу 150 стипендија ученицима средњих школа и студентима високошколских установа у Београду за 20206.годину", "employer": "Град Београд, Секретаријат за образовање и дечју заштиту", "location": "Београд", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "bgl-116852", "source": "grad_beograd", "title": "Рани јавни увид за потребе израде ПДР за блок између улице Драгослава Срејовића и Спортског комплекса Пионир, градска општина Палилула", "employer": "Град Београд, Секретаријат за урбанизам и грађевинске послове", "location": "Београд", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "bgl-116890", "source": "grad_beograd", "title": "Јавни увид у Нацрт ПДР за блок између улица: Устаничке, Криволачке, Колубарске и Војислава Нановића, Градска општина Вождовац", "employer": "Град Београд, Секретаријат за урбанизам и грађевинске послове", "location": "Београд", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "bgl-116410", "source": "grad_beograd", "title": "Обавештење Секретаријата за пољопривреду", "employer": "Град Београд, Секретаријат за пољопривреду", "location": "Београд", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "lzl-2026-10", "source": "grad_loznica", "title": "Јавни конкурс за израду идејног решења маскоте града Лознице за EXPO 2027", "employer": "Град Лозница", "location": "Лозница", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "lzl-2026-9", "source": "grad_loznica", "title": "Јавни позив за достављање предлога за доделу јавних признања", "employer": "Град Лозница", "location": "Лозница", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "lzl-2026-2", "source": "grad_loznica", "title": "Конкурс за доделу градске награде ученицима и студентима на подручју града Лознице у 2026. години", "employer": "Град Лозница", "location": "Лозница", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "lzl-2026-6", "source": "grad_loznica", "title": "Одлука о расписивању јавног позива за доделу накнаде трошкова за вантелесну оплодњу из буџета града Лознице за 2026. годину", "employer": "Град Лозница", "location": "Лозница", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "lzl-2026-4", "source": "grad_loznica", "title": "Одлука о покретању поступка за суфинансирање пројеката цркава и верских заједница на територији града Лознице за 2026. годину", "employer": "Град Лозница", "location": "Лозница", "sector": "public", "city_page": true, "expect": {"drop": true}}
+- {"id": "itel-11173", "source": "ite", "title": "Јавни конкурс за попуњавање извршилачких радних места - 29. октобар 2025.", "employer": "Канцеларија за информационе технологије и електронску управу", "location": "Београд", "sector": "public", "categories": ["ite/konkurs"], "expect": {"tier": "possible"}}
+- {"id": "itel-10945", "source": "ite", "title": "Јавни конкурс за попуњавање извршилачких радних места - 08. октобар 2025.", "employer": "Канцеларија за информационе технологије и електронску управу", "location": "Београд", "sector": "public", "categories": ["ite/konkurs"], "expect": {"tier": "possible"}}
+- {"id": "itel-7602", "source": "ite", "title": "Јавни конкурс за попуњавање извршилачког радног места - 15. мај 2024.", "employer": "Канцеларија за информационе технологије и електронску управу", "location": "Београд", "sector": "public", "categories": ["ite/konkurs"], "expect": {"tier": "possible"}}
+- {"id": "itel-7090", "source": "ite", "title": "Јавни конкурс за попуњавање извршилачких радних места - 27. децембар 2023.", "employer": "Канцеларија за информационе технологије и електронску управу", "location": "Београд", "sector": "public", "categories": ["ite/konkurs"], "expect": {"tier": "possible"}}
+- {"id": "itel-6867", "source": "ite", "title": "Јавни конкурс за попуњавање положаја -02. август 2023.", "employer": "Канцеларија за информационе технологије и електронску управу", "location": "Београд", "sector": "public", "categories": ["ite/konkurs"], "expect": {"tier": "list_only"}}
+- {"id": "itel-6071", "source": "ite", "title": "Јавни конкурс за попуњавање положаја - 05. јануар 2022.", "employer": "Канцеларија за информационе технологије и електронску управу", "location": "Београд", "sector": "public", "categories": ["ite/konkurs"], "expect": {"tier": "list_only"}}

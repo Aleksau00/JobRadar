@@ -65,7 +65,7 @@ def run_pdftotext(data: bytes) -> str:
         pdf_path = Path(folder) / "input.pdf"
         pdf_path.write_bytes(data)
         try:
-            done = subprocess.run(  # noqa: S603 - fixed argument list, no shell
+            done = subprocess.run(
                 [binary, "-enc", "UTF-8", str(pdf_path), "-"],
                 capture_output=True,
                 timeout=PDFTOTEXT_TIMEOUT_S,
@@ -197,9 +197,7 @@ class PoliteClient:
             self._wait_for_slot(host)
             try:
                 client = self._host_clients.get(host, self._client)
-                response = client.request(
-                    method, url, params=params, data=data, headers=headers
-                )
+                response = client.request(method, url, params=params, data=data, headers=headers)
             except httpx.TransportError as error:
                 last_problem = f"{type(error).__name__}: {error}"
             else:

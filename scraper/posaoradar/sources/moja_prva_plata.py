@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 from posaoradar.models import RawJob, Sector
 from posaoradar.normalize import normalize_text
 from posaoradar.sources.base import ParseError, SourceAdapter
-from posaoradar.sources.common import clean
+from posaoradar.sources.common import clean, get_with_retry
 
 _HEADING = "prikaz odobrenih pozicija"
 _NO_RESULTS = "nisu pronadjeni rezultati"
@@ -51,4 +51,4 @@ class MojaPrvaPlataAdapter(SourceAdapter):
 
     def fetch(self) -> list[RawJob]:
         url = urljoin(self.option_str("base_url"), "/pozicije")
-        return parse_positions_page(self.fetcher.get(url), url)
+        return parse_positions_page(get_with_retry(self.fetcher, url), url)

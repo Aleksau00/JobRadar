@@ -34,7 +34,9 @@ def parse_contest_list(html: str, base_url: str) -> list[RawJob]:
         text = clean(link.get_text())
         published = parse_long_date(text)
         if match is None or published is None:
-            raise ParseError(f"ITE link without an id or a date: {text[:60]!r}")
+            # The live page has a link split in two (``Јавни`` / ``конкурс ... 2022.``): the
+            # fragment without a date is skipped, its other half carries the date.
+            continue
         jobs.append(
             RawJob(
                 source="ite",

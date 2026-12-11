@@ -43,9 +43,18 @@ def test_p0_and_p1_sources_are_enabled_and_joberty_is_not(config: AppConfig) -> 
     enabled = {n for n, s in config.sources.items() if s.enabled}
     assert {"helloworld", "infostud", "nsz_search", "suk"} <= enabled  # M1
     assert {
-        "startit", "nsz_poslovi_pdf", "grad_sabac", "grad_novi_sad", "grad_beograd",
-        "grad_loznica", "ite", "karijera_ite", "ats_companies", "moja_prva_plata",
-        "nsz_programmes", "page_watch",
+        "startit",
+        "nsz_poslovi_pdf",
+        "grad_sabac",
+        "grad_novi_sad",
+        "grad_beograd",
+        "grad_loznica",
+        "ite",
+        "karijera_ite",
+        "ats_companies",
+        "moja_prva_plata",
+        "nsz_programmes",
+        "page_watch",
     } <= enabled  # M2
     assert "joberty" not in enabled  # P2, after v1
 

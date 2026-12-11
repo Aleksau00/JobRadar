@@ -122,11 +122,7 @@ def _is_heading(line: str) -> bool:
 
 def split_ads(text: str, published: date) -> list[PdfAd]:
     """Split the issue text into ads, anchored on the ``<postal code> <city>, <street>`` lines."""
-    lines = [
-        line.strip()
-        for line in text.splitlines()
-        if not _SEPARATOR.match(line.strip())
-    ]
+    lines = [line.strip() for line in text.splitlines() if not _SEPARATOR.match(line.strip())]
     anchors = [i for i, line in enumerate(lines) if _ADDRESS.match(line)]
     starts: list[int] = []
     for anchor in anchors:
