@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
+from collections.abc import Callable
+from datetime import date
+from pathlib import Path
 from typing import Any
 
 from posaoradar.http import Fetcher
@@ -16,10 +19,32 @@ class ParseError(Exception):
 class SourceAdapter(ABC):
     name: str
     has_detail: bool = False  # True if enrich() fetches a detail page
+    # True when the listing alone cannot show whether an ad is about IT (city contests: the title
+    # is generic and the positions are in the attached PDF). The pipeline then reads the detail
+    # of a new listing *before* it applies the "no IT signal" rule (ADR-0005).
+    detail_decides: bool = False
+    # True for sources that normally list nothing (open programme calls, watched pages). Such an
+    # adapter checks the page structure itself, so an empty answer is not a health alarm.
+    may_be_empty: bool = False
 
-    def __init__(self, fetcher: Fetcher, options: dict[str, Any]) -> None:
+    def __init__(
+        self,
+        fetcher: Fetcher,
+        options: dict[str, Any],
+        cache_dir: Path | None = None,
+        today: Callable[[], date] = date.today,
+    ) -> None:
         self.fetcher = fetcher
         self.options = options
+        self.today = today  # the run's date; tests and --now pass their own
+        # Folder on the data branch for adapters that must remember something between runs
+        # (processed PDF issues, page hashes). None in tests that do not need it.
+        self.cache_dir = cache_dir
+
+    def wants_detail(self, raw: RawJob) -> bool:
+        """For ``detail_decides`` adapters: is this listing worth a detail request?"""
+        del raw
+        return True
 
     @abstractmethod
     def fetch(self) -> list[RawJob]:

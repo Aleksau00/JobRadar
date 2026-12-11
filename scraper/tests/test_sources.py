@@ -270,8 +270,13 @@ class TestSuk:
         assert len(fetcher.requests) == 1
 
 
-def test_registry_has_the_four_p0_sources() -> None:
-    assert set(REGISTRY) == {"helloworld", "infostud", "nsz_search", "suk"}
+def test_registry_has_every_p0_and_p1_source() -> None:
+    assert set(REGISTRY) == {
+        "helloworld", "infostud", "nsz_search", "suk",  # M1
+        "startit", "nsz_poslovi_pdf", "grad_sabac", "grad_novi_sad", "grad_beograd",
+        "grad_loznica", "ite", "karijera_ite", "ats_companies", "moja_prva_plata",
+        "nsz_programmes", "page_watch",  # M2
+    }  # fmt: skip
 
 
 def test_fixture_fetcher_raises_for_unknown_pages(fixtures_dir: Path) -> None:

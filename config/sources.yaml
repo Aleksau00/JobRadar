@@ -1,5 +1,6 @@
 # Sources and their minimum intervals (FR-2). "options" is read by the adapter itself.
-# P0 sources are built in M1. The rest are M2 and stay disabled until their adapters exist.
+# P0 sources came with M1, the P1 sources with M2. "only_recent_days" is for sources that keep old
+# notices listed (FR-18).
 helloworld:
   enabled: true
   every: 30m
@@ -34,15 +35,81 @@ suk:
     base_url: https://www.suk.gov.rs
     page_size: 10
     max_pages: 5      # newest 50 contests; open ones are mixed in with closed ones
-grad_sabac:      {enabled: false, every: 60m}   # M2
-grad_novi_sad:   {enabled: false, every: 60m}   # M2
-grad_beograd:    {enabled: false, every: 60m}   # M2
-grad_loznica:    {enabled: false, every: 60m}   # M2
-ats_companies:   {enabled: false, every: 60m}   # M2
-nsz_poslovi_pdf: {enabled: false, every: 2h}    # M2
-ite:             {enabled: false, every: 6h}    # M2
-moja_prva_plata: {enabled: false, every: 6h}    # M2
-nsz_programmes:  {enabled: false, every: 6h}    # M2
-page_watch:      {enabled: false, every: 6h}    # M2: pages in config/watch.yaml
-startit:         {enabled: false, every: 30m}   # M2
+# --- M2: the P1 sources ----------------------------------------------------------------------
+startit:
+  enabled: true
+  every: 30m
+  options:
+    base_url: https://startit.rs
+nsz_poslovi_pdf:
+  enabled: true
+  every: 2h
+  only_recent_days: 30      # the archive keeps old issues listed (FR-18)
+  options:
+    base_url: https://www.nsz.gov.rs
+    archive_path: /sadrzaj/pdf-arhiva-poslova/4108
+    recent_issues: 4        # the newest 4 weekly issues; each PDF is downloaded once
+    # An ad is kept only if its text has one of these terms (normalised, §6.1). The classifier
+    # decides afterwards; this list only keeps the cache small.
+    keywords: [racunar, informatic, informatik, informacion, programer, programiranj, softver,
+               "=ikt", "=it", baz podataka, mrez, web]
+grad_sabac:
+  enabled: true
+  every: 60m
+  only_recent_days: 30
+  options:
+    url: https://www.sabac.rs/aktuelnosti/javni-i-interni-konkursi/
+grad_novi_sad:
+  enabled: true
+  every: 60m
+  only_recent_days: 30
+  options:
+    url: https://www.novisad.rs/lat/contest
+    max_pages: 2            # the newest 24 rows; one request per 10 s (robots.txt Crawl-delay)
+grad_beograd:
+  enabled: true
+  every: 60m
+  only_recent_days: 30
+  options:
+    url: https://www.beograd.rs/cir/gradski-oglasi-i-konkursi
+grad_loznica:
+  enabled: true
+  every: 60m
+  only_recent_days: 30
+  options:
+    url: https://www.loznica.rs/aktuelnosti/konkursi/
+ite:
+  enabled: true
+  every: 6h
+  only_recent_days: 30
+  options:
+    base_url: https://www.ite.gov.rs
+    contests_path: /tekst/4051/javni-konkursi.php
+karijera_ite:
+  enabled: true
+  every: 6h
+  only_recent_days: 30
+  options:
+    feed_url: https://karijera.ite.gov.rs/feed/
+ats_companies:            # the companies are listed in config/companies.yaml
+  enabled: true
+  every: 60m
+moja_prva_plata:
+  enabled: true
+  every: 6h
+  options:
+    base_url: https://mojaprvaplata.euprava.gov.rs
+nsz_programmes:
+  enabled: true
+  every: 6h
+  only_recent_days: 90
+  options:
+    base_url: https://www.nsz.gov.rs
+    # Only open calls (no "ЗАТВОРЕН" in the title) that match one of these terms are raised.
+    keywords: [strucna praksa, strucne prakse, pripravnistv, garancija za mlade,
+               sticanje prakticnih znanja, sticanja prakticnih znanja]
+page_watch:               # the pages are listed in config/watch.yaml
+  enabled: true
+  every: 6h
+  only_recent_days: 30
 joberty:         {enabled: false, every: 30m}   # P2, after v1

@@ -156,6 +156,10 @@ source_hints:
   infostud/tag/ai-ml: {category: dev, weight: 1.5}
   infostud/tag/prakse: {weight: 0, opportunity: internship, level: intern}
   nsz/informatika-i-programiranje: {weight: 1.5}
+  # M2: Startit is a tech board, and ITE is the state's IT office: both are weak IT signals on
+  # their own (Possible tier); a clear title or detail text raises the tier.
+  startit/poslovi: {weight: 1.5}
+  ite/konkurs: {weight: 1.5}
 
 # Tiers (§6.6), first match wins; the order is fixed in code (classify.decide_tier).
 # M1: the Appendix A "when:" expressions became plain settings so no expression is ever evaluated.

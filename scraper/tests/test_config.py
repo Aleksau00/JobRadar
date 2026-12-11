@@ -39,10 +39,15 @@ def test_every_enabled_source_has_an_adapter(config: AppConfig) -> None:
             assert name in REGISTRY, f"{name} is enabled but has no adapter"
 
 
-def test_p0_sources_are_enabled_and_p1_are_not_yet(config: AppConfig) -> None:
-    assert {n for n, s in config.sources.items() if s.enabled} == {
-        "helloworld", "infostud", "nsz_search", "suk",
-    }  # fmt: skip
+def test_p0_and_p1_sources_are_enabled_and_joberty_is_not(config: AppConfig) -> None:
+    enabled = {n for n, s in config.sources.items() if s.enabled}
+    assert {"helloworld", "infostud", "nsz_search", "suk"} <= enabled  # M1
+    assert {
+        "startit", "nsz_poslovi_pdf", "grad_sabac", "grad_novi_sad", "grad_beograd",
+        "grad_loznica", "ite", "karijera_ite", "ats_companies", "moja_prva_plata",
+        "nsz_programmes", "page_watch",
+    } <= enabled  # M2
+    assert "joberty" not in enabled  # P2, after v1
 
 
 def test_the_ten_places_have_the_verified_postal_codes(config: AppConfig) -> None:

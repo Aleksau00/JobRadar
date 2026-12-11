@@ -1,9 +1,10 @@
-# Programme pages to watch (FR-6). The page-watch adapter arrives in M2; the file is validated by CI now.
-- name: ITE internships (stale since 2024-12)
-  url: https://karijera.ite.gov.rs/
-- name: Moja prva plata positions   # any result means a cycle is open
-  url: https://mojaprvaplata.euprava.gov.rs/pozicije
+# Programme pages to watch (FR-6). The page-watch adapter hashes each page's text without digits,
+# so date-only changes are ignored, and raises a Programme item when the text changes.
+# The first look at a page only records it. Add pages as their URLs become known: the PRD seed
+# also names Symphony Future Experts, Comtrade EDIT and UNDP Level Up, whose URLs were not found.
+#
+# Not listed here on purpose, because a dedicated source already covers it (no double alerts):
+# Moja prva plata /pozicije (moja_prva_plata), NSZ public calls (nsz_programmes) and the ITE
+# internship site (karijera_ite, RSS).
 - name: Moja prva plata programme
   url: https://mojaprvaplata.euprava.gov.rs/o-programu
-- name: NSZ public calls (measures)
-  url: https://www.nsz.gov.rs/sadrzaji/nzs-konkursi/10
