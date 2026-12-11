@@ -1,0 +1,31 @@
+{
+ "generated_at": "2026-12-11T19:36:18.342861Z",
+ "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/48859904238",
+ "schema_version": 1,
+ "sources": {
+  "helloworld": {
+   "consecutive_failures": 0,
+   "items_found": 113,
+   "last_error": null,
+   "last_success_at": "2026-12-11T19:36:18.342861Z"
+  },
+  "infostud": {
+   "consecutive_failures": 0,
+   "items_found": 114,
+   "last_error": null,
+   "last_success_at": "2026-12-11T19:36:18.342861Z"
+  },
+  "nsz_search": {
+   "consecutive_failures": 0,
+   "items_found": 435,
+   "last_error": null,
+   "last_success_at": "2026-12-11T19:36:18.342861Z"
+  },
+  "suk": {
+   "consecutive_failures": 0,
+   "items_found": 8,
+   "last_error": null,
+   "last_success_at": "2026-12-11T19:36:18.342861Z"
+  }
+ }
+}

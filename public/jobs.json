@@ -1,0 +1,2712 @@
+{
+ "generated_at": "2026-12-11T19:36:18.342861Z",
+ "jobs": [
+  {
+   "category": "ops",
+   "deadline": "2026-12-12",
+   "employer": "GT Solutions d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-766638",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "junior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/podrska",
+    "level:junior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija GT Solutions d.o.o. raspisuje oglas za poziciju IT tehničar - tehička podrška L1 nivoa.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "766638",
+     "url": "https://www.helloworld.rs/posao/IT-tehnicar-tehicka-podrska-L1-nivoa/GT-Solutions-d.o.o/766638"
+    },
+    {
+     "source": "infostud",
+     "source_id": "766638",
+     "url": "https://poslovi.infostud.com/posao/it-tehnicar-tehicka-podrska-l1-nivoa/gt-solutions-doo/766638"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "linux"
+   ],
+   "tier": "core",
+   "title": "IT tehničar - tehička podrška L1 nivoa",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-12",
+   "employer": "Enlayer d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-766878",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "title:network engineer",
+    "category:helloworld/sistemska-administracija",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija Enlayer d.o.o. raspisuje oglas za poziciju Network Engineer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "766878",
+     "url": "https://www.helloworld.rs/posao/Network-Engineer/Enlayer-d.o.o/766878"
+    },
+    {
+     "source": "infostud",
+     "source_id": "766878",
+     "url": "https://poslovi.infostud.com/posao/network-engineer/enlayer-doo/766878"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "stretch",
+   "title": "Network Engineer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-19",
+   "employer": "Spectrum Data d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-767793",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/sistemska-administracija",
+    "category:helloworld/podrska",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija Spectrum Data d.o.o. raspisuje oglas za poziciju IT tehničar.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "767793",
+     "url": "https://www.helloworld.rs/posao/IT-tehnicar/Spectrum-Data-d.o.o/767793"
+    },
+    {
+     "source": "infostud",
+     "source_id": "767793",
+     "url": "https://poslovi.infostud.com/posao/it-tehnicar/spectrum-data-doo/767793"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "stretch",
+   "title": "IT tehničar",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-25",
+   "employer": "Rubypoint, LLC",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-768714",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:software engineer",
+    "title:c++",
+    "category:helloworld/programiranje",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 9.0,
+   "sector": "private",
+   "snippet": "Kompanija Rubypoint, LLC raspisuje oglas za poziciju Software Engineer (C++ / Systems / Product).",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "768714",
+     "url": "https://www.helloworld.rs/posao/Software-Engineer-cplusplus-Systems-Product/Rubypoint-LLC/768714"
+    },
+    {
+     "source": "infostud",
+     "source_id": "768714",
+     "url": "https://poslovi.infostud.com/posao/software-engineer-c-systems-product/rubypoint-llc/768714"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "c++"
+   ],
+   "tier": "list_only",
+   "title": "Software Engineer (C++ / Systems / Product)",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-26",
+   "employer": "Numerator",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-768888",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:novi-sad",
+    "title:developer",
+    "title:c#",
+    "category:helloworld/programiranje",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "novi-sad"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 9.0,
+   "sector": "private",
+   "snippet": "Kompanija Numerator raspisuje oglas za poziciju Senior C# Developer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "768888",
+     "url": "https://www.helloworld.rs/posao/Senior-csharp-Developer/Numerator/768888"
+    },
+    {
+     "source": "infostud",
+     "source_id": "768888",
+     "url": "https://poslovi.infostud.com/posao/senior-c-developer/numerator/768888"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "c#",
+    ".net",
+    "javascript",
+    "sql",
+    "azure"
+   ],
+   "tier": "list_only",
+   "title": "Senior C# Developer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-11",
+   "employer": "Hyperoptic Ltd",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-768963",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/sistemska-administracija",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija Hyperoptic Ltd raspisuje oglas za poziciju Configuration Manager.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "768963",
+     "url": "https://www.helloworld.rs/posao/Configuration-Manager/Hyperoptic-Ltd/768963"
+    },
+    {
+     "source": "infostud",
+     "source_id": "768963",
+     "url": "https://poslovi.infostud.com/posao/configuration-manager/hyperoptic-ltd/768963"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Configuration Manager",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-11",
+   "employer": "Ogranak Frankfurt School Solutions GmbH",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769000",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:novi-sad",
+    "title:developer",
+    "title:full stack",
+    "category:helloworld/programiranje",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "novi-sad"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 9.0,
+   "sector": "private",
+   "snippet": "Kompanija Ogranak Frankfurt School Solutions GmbH raspisuje oglas za poziciju Full Stack Developer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769000",
+     "url": "https://www.helloworld.rs/posao/Full-Stack-Developer/Ogranak-Frankfurt-School-Solutions-GmbH/769000"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769000",
+     "url": "https://poslovi.infostud.com/posao/full-stack-developer/ogranak-frankfurt-school-solut/769000"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "javascript",
+    "typescript",
+    "python",
+    "sql",
+    "aws",
+    "azure",
+    "flutter"
+   ],
+   "tier": "stretch",
+   "title": "Full Stack Developer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-11",
+   "employer": "AdmiralBet",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769035",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "title:data engineer",
+    "category:helloworld/programiranje",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija AdmiralBet raspisuje oglas za poziciju Data Engineer (ETL/ELT) .",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769035",
+     "url": "https://www.helloworld.rs/posao/Data-Engineer-ETLELT/AdmiralBet/769035"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769035",
+     "url": "https://poslovi.infostud.com/posao/data-engineer-etl-elt/admiralbet/769035"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "sql"
+   ],
+   "tier": "stretch",
+   "title": "Data Engineer (ETL/ELT)",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-27",
+   "employer": "eKapija.com d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769057",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "intern",
+   "match_reasons": [
+    "place:beograd",
+    "title:software engineer",
+    "title:php",
+    "category:helloworld/prakse",
+    "level:intern"
+   ],
+   "opportunity_type": "internship",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 7.5,
+   "sector": "private",
+   "snippet": "Kompanija eKapija.com d.o.o. raspisuje oglas za poziciju Software Engineering Intern – PHP/LAMP.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769057",
+     "url": "https://www.helloworld.rs/posao/Software-Engineering-Intern-PHPLAMP/eKapija.com-d.o.o/769057"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769057",
+     "url": "https://poslovi.infostud.com/posao/software-engineering-intern-php-lamp/ekapijacom-doo/769057"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "php",
+    "sql"
+   ],
+   "tier": "core",
+   "title": "Software Engineering Intern – PHP/LAMP",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-12",
+   "employer": "Tieto d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769095",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:data engineer",
+    "category:helloworld/programiranje",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija Tieto d.o.o. raspisuje oglas za poziciju Senior Data Engineer - Tieto Banktech.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769095",
+     "url": "https://www.helloworld.rs/posao/Senior-Data-Engineer-Tieto-Banktech/Tieto-d.o.o/769095"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769095",
+     "url": "https://poslovi.infostud.com/posao/senior-data-engineer-tieto-banktech/tieto-doo/769095"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Senior Data Engineer - Tieto Banktech",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-15",
+   "employer": "Humans Here",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769229",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/programiranje",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija Humans Here raspisuje oglas za poziciju Data & Analytics Engineer (Databricks).",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769229",
+     "url": "https://www.helloworld.rs/posao/Data-Analytics-Engineer-Databricks/Humans-Here/769229"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769229",
+     "url": "https://poslovi.infostud.com/posao/data-analytics-engineer-databricks/humans-here/769229"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "python",
+    "sql"
+   ],
+   "tier": "list_only",
+   "title": "Data & Analytics Engineer (Databricks)",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-15",
+   "employer": "Pollard Digital Solutions",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769278",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/programiranje",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija Pollard Digital Solutions raspisuje oglas za poziciju DevOps Engineer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769278",
+     "url": "https://www.helloworld.rs/posao/DevOps-Engineer/Pollard-Digital-Solutions/769278"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769278",
+     "url": "https://poslovi.infostud.com/posao/devops-engineer/pollard-digital-solutions/769278"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "kubernetes",
+    "aws"
+   ],
+   "tier": "list_only",
+   "title": "DevOps Engineer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-16",
+   "employer": "Tieto d.o.o. - Tieto Banktech",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769427",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:data architect",
+    "category:helloworld/programiranje",
+    "category:helloworld/sistemska-administracija",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija Tieto d.o.o. - Tieto Banktech raspisuje oglas za poziciju Senior Data Architect.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769427",
+     "url": "https://www.helloworld.rs/posao/Senior-Data-Architect/Tieto-d.o.o.-Tieto-Banktech/769427"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769427",
+     "url": "https://poslovi.infostud.com/posao/senior-data-architect/tieto-doo-tieto-banktech/769427"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "azure"
+   ],
+   "tier": "list_only",
+   "title": "Senior Data Architect",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-16",
+   "employer": "WorkaNova d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769441",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "title:developer",
+    "title:node",
+    "category:helloworld/programiranje",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 9.0,
+   "sector": "private",
+   "snippet": "Kompanija WorkaNova d.o.o. raspisuje oglas za poziciju Node.js Developer - iGaming Platform R&D.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769441",
+     "url": "https://www.helloworld.rs/posao/Node.javascript-Developer-iGaming-Platform-RD/WorkaNova-d.o.o/769441"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769441",
+     "url": "https://poslovi.infostud.com/posao/node.js-developer-igaming-platform-r-d/workanova-doo/769441"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "javascript",
+    "typescript",
+    "sql",
+    "node"
+   ],
+   "tier": "stretch",
+   "title": "Node.js Developer - iGaming Platform R&D",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "qa",
+   "deadline": "2026-12-16",
+   "employer": "WorkaNova d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769451",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "title:qa",
+    "title:automation engineer",
+    "category:helloworld/qa",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 9.0,
+   "sector": "private",
+   "snippet": "Kompanija WorkaNova d.o.o. raspisuje oglas za poziciju QA Automation Engineer - iGaming Platform R&D.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769451",
+     "url": "https://www.helloworld.rs/posao/qualityassurance-Automation-Engineer-iGaming-Platform-RD/WorkaNova-d.o.o/769451"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769451",
+     "url": "https://poslovi.infostud.com/posao/qa-automation-engineer-igaming-platform-r-d/workanova-doo/769451"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "javascript",
+    "typescript"
+   ],
+   "tier": "stretch",
+   "title": "QA Automation Engineer - iGaming Platform R&D",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-16",
+   "employer": "WorkaNova d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769462",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "title:devops",
+    "category:helloworld/sistemska-administracija",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija WorkaNova d.o.o. raspisuje oglas za poziciju DevOps Engineer - iGaming Platform R&D.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769462",
+     "url": "https://www.helloworld.rs/posao/DevOps-Engineer-iGaming-Platform-RD/WorkaNova-d.o.o/769462"
+    },
+    {
+     "source": "helloworld",
+     "source_id": "769445",
+     "url": "https://www.helloworld.rs/posao/qualityassurance-Engineer-iGaming-Platform-RD/WorkaNova-d.o.o/769445"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769445",
+     "url": "https://poslovi.infostud.com/posao/qa-engineer-igaming-platform-r-d/workanova-doo/769445"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769462",
+     "url": "https://poslovi.infostud.com/posao/devops-engineer-igaming-platform-r-d/workanova-doo/769462"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "kubernetes",
+    "aws"
+   ],
+   "tier": "stretch",
+   "title": "DevOps Engineer - iGaming Platform R&D",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-16",
+   "employer": "A1 Srbija",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769542",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/sistemska-administracija",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija A1 Srbija raspisuje oglas za poziciju Cloud & Hybrid Infrastructure Architect.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769542",
+     "url": "https://www.helloworld.rs/posao/Cloud-Hybrid-Infrastructure-Architect/A1-Srbija/769542"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769542",
+     "url": "https://poslovi.infostud.com/posao/cloud-hybrid-infrastructure-architect/a1-srbija/769542"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "aws",
+    "azure"
+   ],
+   "tier": "list_only",
+   "title": "Cloud & Hybrid Infrastructure Architect",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-18",
+   "employer": "Pollard Digital Solutions",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769845",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:software engineer",
+    "category:helloworld/programiranje",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija Pollard Digital Solutions raspisuje oglas za poziciju Lead Software Engineer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769845",
+     "url": "https://www.helloworld.rs/posao/Lead-Software-Engineer/Pollard-Digital-Solutions/769845"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769845",
+     "url": "https://poslovi.infostud.com/posao/lead-software-engineer/pollard-digital-solutions/769845"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "java",
+    "python"
+   ],
+   "tier": "list_only",
+   "title": "Lead Software Engineer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2027-01-02",
+   "employer": "IGT D&B d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-769961",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/sistemska-administracija",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija IGT D&B d.o.o. raspisuje oglas za poziciju Database Admin III.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "769961",
+     "url": "https://www.helloworld.rs/posao/Database-Admin-III/IGT-DB-d.o.o/769961"
+    },
+    {
+     "source": "infostud",
+     "source_id": "769961",
+     "url": "https://poslovi.infostud.com/posao/database-admin-iii/igt-d-b-doo/769961"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "sql"
+   ],
+   "tier": "stretch",
+   "title": "Database Admin III",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "qa",
+   "deadline": "2026-12-19",
+   "employer": "Applitude d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-770008",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "junior",
+   "match_reasons": [
+    "place:novi-sad",
+    "category:helloworld/qa",
+    "level:junior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "novi-sad"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija Applitude d.o.o. raspisuje oglas za poziciju Junior / Mid-Level IT Project Manager.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "770008",
+     "url": "https://www.helloworld.rs/posao/Junior-Mid-Level-IT-Project-Manager/Applitude-d.o.o/770008"
+    },
+    {
+     "source": "infostud",
+     "source_id": "770008",
+     "url": "https://poslovi.infostud.com/posao/junior-mid-level-it-project-manager/applitude-doo/770008"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Junior / Mid-Level IT Project Manager",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-22",
+   "employer": "DreamWeb | Hosting",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-770376",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/podrska",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija DreamWeb | Hosting raspisuje oglas za poziciju L2 Linux Hosting Support Engineer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "770376",
+     "url": "https://www.helloworld.rs/posao/L2-Linux-Hosting-Support-Engineer/DreamWeb-Hosting/770376"
+    },
+    {
+     "source": "infostud",
+     "source_id": "770376",
+     "url": "https://poslovi.infostud.com/posao/l2-linux-hosting-support-engineer/dreamweb-hosting/770376"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "php",
+    "sql",
+    "node",
+    "linux"
+   ],
+   "tier": "stretch",
+   "title": "L2 Linux Hosting Support Engineer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2027-01-07",
+   "employer": "ITAF ICT Services d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-770439",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "junior",
+   "match_reasons": [
+    "place:beograd",
+    "place:novi-sad",
+    "title:service desk",
+    "category:helloworld/podrska",
+    "level:junior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd",
+    "novi-sad"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija ITAF ICT Services d.o.o. raspisuje oglas za poziciju Service Desk Agent (Dutch & English Speaking).",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "770439",
+     "url": "https://www.helloworld.rs/posao/Service-Desk-Agent-Dutch-English-Speaking/ITAF-ICT-Services-d.o.o/770439"
+    },
+    {
+     "source": "infostud",
+     "source_id": "770439",
+     "url": "https://poslovi.infostud.com/posao/service-desk-agent-dutch-english-speaking/itaf-ict-services-doo/770439"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Service Desk Agent (Dutch & English Speaking)",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-23",
+   "employer": "GET - Global Engineering Technologies",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-770473",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/sistemska-administracija",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija GET - Global Engineering Technologies raspisuje oglas za poziciju Linux & Cloud SysOps Engineer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "770473",
+     "url": "https://www.helloworld.rs/posao/Linux-Cloud-SysOps-Engineer/GET-Global-Engineering-Technologies/770473"
+    },
+    {
+     "source": "infostud",
+     "source_id": "770473",
+     "url": "https://poslovi.infostud.com/posao/linux-cloud-sysops-engineer/get-global-engineering-technol/770473"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "linux"
+   ],
+   "tier": "stretch",
+   "title": "Linux & Cloud SysOps Engineer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-24",
+   "employer": "TIAC d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-770626",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:novi-sad",
+    "title:data engineer",
+    "category:helloworld/programiranje"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "novi-sad"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Kompanija TIAC d.o.o. raspisuje oglas za poziciju Databricks Data Engineer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "770626",
+     "url": "https://www.helloworld.rs/posao/Databricks-Data-Engineer/TIAC-d.o.o/770626"
+    },
+    {
+     "source": "infostud",
+     "source_id": "770626",
+     "url": "https://poslovi.infostud.com/posao/databricks-data-engineer/tiac-doo/770626"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Databricks Data Engineer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-25",
+   "employer": "GET - Global Engineering Technologies",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-770866",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "medior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/sistemska-administracija",
+    "level:intermediate"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija GET - Global Engineering Technologies raspisuje oglas za poziciju Salesforce Administrator.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "770866",
+     "url": "https://www.helloworld.rs/posao/Salesforce-Administrator/GET-Global-Engineering-Technologies/770866"
+    },
+    {
+     "source": "infostud",
+     "source_id": "770866",
+     "url": "https://poslovi.infostud.com/posao/salesforce-administrator/get-global-engineering-technol/770866"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "stretch",
+   "title": "Salesforce Administrator",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-26",
+   "employer": "AdmiralBet",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "helloworld-771003",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "junior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/podrska",
+    "level:junior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija AdmiralBet raspisuje oglas za poziciju Junior analitičar podataka i poslovnih procesa.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "771003",
+     "url": "https://www.helloworld.rs/posao/Junior-analiticar-podataka-i-poslovnih-procesa/AdmiralBet/771003"
+    },
+    {
+     "source": "infostud",
+     "source_id": "771003",
+     "url": "https://poslovi.infostud.com/posao/junior-analiticar-podataka-i-poslovnih-procesa/admiralbet/771003"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "python",
+    "sql"
+   ],
+   "tier": "core",
+   "title": "Junior analitičar podataka i poslovnih procesa",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-12",
+   "employer": "NCR Voyix",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-766741",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:technical support",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Technical Support Specialist - Polish Speaker - NCR Voyix",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "766741",
+     "url": "https://poslovi.infostud.com/posao/technical-support-specialist-polish-speaker/ncr-voyix/766741"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Technical Support Specialist - Polish Speaker",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-12",
+   "employer": "CREATEQ",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-766829",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Scrum Master - CREATEQ",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "766829",
+     "url": "https://poslovi.infostud.com/posao/scrum-master/createq/766829"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "possible",
+   "title": "Scrum Master",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-18",
+   "employer": "STRABAG d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-767730",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:security engineer",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "IT Security Engineer – Focus on SIEM & SOC - STRABAG d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "767730",
+     "url": "https://poslovi.infostud.com/posao/it-security-engineer-focus-on-siem-soc/strabag-doo/767730"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "IT Security Engineer – Focus on SIEM & SOC",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-20",
+   "employer": "NCR Voyix",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-768100",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "place:novi-sad",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd",
+    "novi-sad"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Level 2 Support Engineer (French speaker) - NCR Voyix",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "768100",
+     "url": "https://poslovi.infostud.com/posao/level-2-support-engineer-french-speaker/ncr-voyix/768100"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "linux"
+   ],
+   "tier": "core",
+   "title": "Level 2 Support Engineer (French speaker)",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-25",
+   "employer": "NCR Voyix",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-768807",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Customer Support Agent - Portuguese speaker - NCR Voyix",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "768807",
+     "url": "https://poslovi.infostud.com/posao/customer-support-agent-portuguese-speaker/ncr-voyix/768807"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Customer Support Agent - Portuguese speaker",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-11",
+   "employer": "Umbrella corporation ltd d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-768819",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Analitičar poslovnih podataka - Umbrella corporation ltd d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "768819",
+     "url": "https://poslovi.infostud.com/posao/analiticar-poslovnih-podataka/umbrella-corporation-ltd-doo/768819"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "python",
+    "sql"
+   ],
+   "tier": "possible",
+   "title": "Analitičar poslovnih podataka",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-25",
+   "employer": "CREATEQ",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-768844",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/AI/ML"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Conversational AI Engineer - CREATEQ",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "768844",
+     "url": "https://poslovi.infostud.com/posao/conversational-ai-engineer/createq/768844"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Conversational AI Engineer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-11",
+   "employer": "M Plus Serbia d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-768979",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Service Operations Analyst (Maternity Cover) - M Plus Serbia d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "768979",
+     "url": "https://poslovi.infostud.com/posao/service-operations-analyst-maternity-cover/m-plus-serbia-doo/768979"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Service Operations Analyst (Maternity Cover)",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-11",
+   "employer": "GRAWE osiguranje a.d.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769022",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:sistem administrator",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Sistem administrator - GRAWE osiguranje a.d.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769022",
+     "url": "https://poslovi.infostud.com/posao/sistem-administrator/grawe-osiguranje-ado/769022"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Sistem administrator",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-11",
+   "employer": "CETIN d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769092",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:developer",
+    "title:full stack",
+    "title:web developer",
+    "category:infostud/IT",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 7.5,
+   "sector": "private",
+   "snippet": "Senior Full Stack Web Developer - CETIN d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769092",
+     "url": "https://poslovi.infostud.com/posao/senior-full-stack-web-developer/cetin-doo/769092"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "javascript",
+    "php",
+    "sql",
+    "vue",
+    "docker",
+    "linux"
+   ],
+   "tier": "list_only",
+   "title": "Senior Full Stack Web Developer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-15",
+   "employer": "Yettel d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769304",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "intern",
+   "match_reasons": [
+    "place:beograd",
+    "title:application support",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška",
+    "level:intern"
+   ],
+   "opportunity_type": "internship",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "KICKSTART - Application Support Specialist - Intern - Yettel d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769304",
+     "url": "https://poslovi.infostud.com/posao/kickstart-application-support-specialist-intern/yettel-doo/769304"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "KICKSTART - Application Support Specialist - Intern",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-15",
+   "employer": "ProCredit Bank",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769407",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:it podrsk",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Službenik IT podrške - ProCredit Bank",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769407",
+     "url": "https://poslovi.infostud.com/posao/sluzbenik-it-podrske/procredit-bank/769407"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Službenik IT podrške",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-16",
+   "employer": "Hyperoptic Ltd",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769468",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "level:lead"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Service Transition Lead - Hyperoptic Ltd",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769468",
+     "url": "https://poslovi.infostud.com/posao/service-transition-lead/hyperoptic-ltd/769468"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Service Transition Lead",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-16",
+   "employer": "Apotekarska ustanova Lilly drogerie",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769498",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "IT tehničar - Apotekarska ustanova Lilly drogerie",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769498",
+     "url": "https://poslovi.infostud.com/posao/it-tehnicar/apotekarska-ustanova-lilly-dro/769498"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "IT tehničar",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-16",
+   "employer": "Yettel d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769519",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "junior",
+   "match_reasons": [
+    "place:beograd",
+    "title:network monitoring",
+    "category:infostud/IT",
+    "level:junior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Junior Network Monitoring Engineer - Yettel d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769519",
+     "url": "https://poslovi.infostud.com/posao/junior-network-monitoring-engineer/yettel-doo/769519"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Junior Network Monitoring Engineer",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-16",
+   "employer": "Mondo Inc d.o.o. - Kurir",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769537",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:informacionih tehnologija",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Tehničar informacionih tehnologija televizije - Mondo Inc d.o.o. - Kurir",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769537",
+     "url": "https://poslovi.infostud.com/posao/tehnicar-informacionih-tehnologija-televizije/mondo-inc-doo-kurir/769537"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Tehničar informacionih tehnologija televizije",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-16",
+   "employer": "A1 Srbija",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769544",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "level:lead"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Corporate IT Team Leader - A1 Srbija",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769544",
+     "url": "https://poslovi.infostud.com/posao/corporate-it-team-leader/a1-srbija/769544"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Corporate IT Team Leader",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "qa",
+   "deadline": "2026-12-18",
+   "employer": "Yettel Bank AD",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769948",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/QA"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "IT Security Expert - Yettel Bank AD",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769948",
+     "url": "https://poslovi.infostud.com/posao/it-security-expert/yettel-bank-ad/769948"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "linux"
+   ],
+   "tier": "core",
+   "title": "IT Security Expert",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-18",
+   "employer": "Asip Prevent d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-769964",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:novi-sad",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "novi-sad"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Administrator poslovne aplikacije - Asip Prevent d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "769964",
+     "url": "https://poslovi.infostud.com/posao/administrator-poslovne-aplikacije/asip-prevent-doo/769964"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "possible",
+   "title": "Administrator poslovne aplikacije",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-19",
+   "employer": "Contrimo Consulting & Innovations d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770041",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/AI/ML"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Data & AI Specialist - Contrimo Consulting & Innovations d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770041",
+     "url": "https://poslovi.infostud.com/posao/data-ai-specialist/contrimo-consulting-innovation/770041"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "python",
+    "sql",
+    "azure"
+   ],
+   "tier": "core",
+   "title": "Data & AI Specialist",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-19",
+   "employer": "Stakelogic",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770091",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "level:head of"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Head of IT - Stakelogic",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770091",
+     "url": "https://poslovi.infostud.com/posao/head-of-it/stakelogic/770091"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Head of IT",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-15",
+   "employer": "Addiko Bank a.d.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770116",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "title:informacionih tehnologija",
+    "category:infostud/IT",
+    "level:direktor"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Direktor/ka sektora informacionih tehnologija - Addiko Bank a.d.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770116",
+     "url": "https://poslovi.infostud.com/posao/direktor-ka-sektora-informacionih-tehnologija/addiko-bank-ad/770116"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Direktor/ka sektora informacionih tehnologija",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-19",
+   "employer": "Road Star d.o.o. - Voga",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770145",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:it administrator",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "CRM - IT administrator - Road Star d.o.o. - Voga",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770145",
+     "url": "https://poslovi.infostud.com/posao/crm-it-administrator/road-star-doo-voga/770145"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "sql",
+    "linux"
+   ],
+   "tier": "core",
+   "title": "CRM - IT administrator",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "qa",
+   "deadline": "2027-01-07",
+   "employer": "DRIM Systems",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770225",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/QA"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "GMP & Digitalization Consultant - DRIM Systems",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770225",
+     "url": "https://poslovi.infostud.com/posao/gmp-digitalization-consultant/drim-systems/770225"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "GMP & Digitalization Consultant",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-22",
+   "employer": "City Facility d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770295",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:tehnicke podrsk",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Inženjer tehničke podrške - City Facility d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770295",
+     "url": "https://poslovi.infostud.com/posao/inzenjer-tehnicke-podrske/city-facility-doo/770295"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Inženjer tehničke podrške",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-22",
+   "employer": "JEEP Commerce",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770416",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "IT tehničar - JEEP Commerce",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770416",
+     "url": "https://poslovi.infostud.com/posao/it-tehnicar/jeep-commerce/770416"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "IT tehničar",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-23",
+   "employer": "Cloud Solutions d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770461",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": {
+    "currency": "RSD",
+    "max": 140000.0,
+    "min": 100000.0,
+    "net": true,
+    "period": "month"
+   },
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "IT tehničar za računarske i sigurnosne sisteme - Cloud Solutions d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770461",
+     "url": "https://poslovi.infostud.com/posao/it-tehnicar-za-racunarske-i-sigurnosne-sisteme/cloud-solutions-doo/770461"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "IT tehničar za računarske i sigurnosne sisteme",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-23",
+   "employer": "Cloud Solutions d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770464",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": {
+    "currency": "RSD",
+    "max": 200000.0,
+    "min": 150000.0,
+    "net": true,
+    "period": "month"
+   },
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Sistemski inženjer za IT i integraciju tehničkih sistema - Cloud Solutions d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770464",
+     "url": "https://poslovi.infostud.com/posao/sistemski-inzenjer-za-it-i-integraciju-tehnickih-sistema/cloud-solutions-doo/770464"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "possible",
+   "title": "Sistemski inženjer za IT i integraciju tehničkih sistema",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "qa",
+   "deadline": "2026-12-23",
+   "employer": "Positive d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770512",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "junior",
+   "match_reasons": [
+    "place:novi-sad",
+    "title:qa",
+    "category:infostud/IT",
+    "level:junior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "novi-sad"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Junior Business Analyst - Product QA (AI rešenja) - Positive d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770512",
+     "url": "https://poslovi.infostud.com/posao/junior-business-analyst-product-qa-ai-resenja/positive-doo/770512"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Junior Business Analyst - Product QA (AI rešenja)",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "qa",
+   "deadline": "2026-12-23",
+   "employer": "VIP sistem d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770527",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:qa",
+    "title:testiranj",
+    "category:infostud/IT",
+    "category:infostud/tag/QA",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 9.0,
+   "sector": "private",
+   "snippet": "Specijalista za podršku, testiranje i izveštavanje u platnom prometu (QA / Application Support) - VIP sistem d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770527",
+     "url": "https://poslovi.infostud.com/posao/specijalista-za-podrsku-testiranje-i-izvestavanje-u-platnom-prometu-qa-application-support/vip-sistem-doo/770527"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Specijalista za podršku, testiranje i izveštavanje u platnom prometu (QA / Application Support)",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-23",
+   "employer": "Sport Vision d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770550",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Specijalista za IT maloprodajna rešenja - Sport Vision d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770550",
+     "url": "https://poslovi.infostud.com/posao/specijalista-za-it-maloprodajna-resenja/sport-vision-doo/770550"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "possible",
+   "title": "Specijalista za IT maloprodajna rešenja",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-23",
+   "employer": "Sport Vision d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770552",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:it podrsk",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 6.0,
+   "sector": "private",
+   "snippet": "Saradnik za IT podršku u maloprodaji - Sport Vision d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770552",
+     "url": "https://poslovi.infostud.com/posao/saradnik-za-it-podrsku-u-maloprodaji/sport-vision-doo/770552"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Saradnik za IT podršku u maloprodaji",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-23",
+   "employer": "ATS Research d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770567",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "level:manager"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "Technical Product Manager (Mobile) - Remote - ATS Research d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770567",
+     "url": "https://poslovi.infostud.com/posao/technical-product-manager-mobile-remote/ats-research-doo/770567"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "typescript",
+    "react",
+    "node",
+    "aws"
+   ],
+   "tier": "list_only",
+   "title": "Technical Product Manager (Mobile) - Remote",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-24",
+   "employer": "Građevinski fakultet Univerzitet u Beogradu",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770718",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "public",
+   "snippet": "Izvršilac na održavanju hardvara i softvera - Građevinski fakultet Univerzitet u Beogradu",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770718",
+     "url": "https://poslovi.infostud.com/posao/izvrsilac-na-odrzavanju-hardvara-i-softvera/gradjevinski-fakultet-univerzi/770718"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Izvršilac na održavanju hardvara i softvera",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": null,
+   "deadline": "2026-12-25",
+   "employer": "Empinity d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770763",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 1.5,
+   "sector": "private",
+   "snippet": "SEO & GEO Specialist - Empinity d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770763",
+     "url": "https://poslovi.infostud.com/posao/seo-geo-specialist/empinity-doo/770763"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "possible",
+   "title": "SEO & GEO Specialist",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "adjacent",
+   "deadline": "2026-12-25",
+   "employer": "AFI Management d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-770931",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:systems analyst",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Information Systems Analyst - Core Financial Operations - AFI Management d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "770931",
+     "url": "https://poslovi.infostud.com/posao/information-systems-analyst-core-financial-operations/afi-management-doo/770931"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "adjacent",
+   "title": "Information Systems Analyst - Core Financial Operations",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "qa",
+   "deadline": "2026-12-26",
+   "employer": "Orion Telekom d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-771016",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/QA",
+    "level:manager"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Software Delivery Manager - Telecom Business Systems - Orion Telekom d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "771016",
+     "url": "https://poslovi.infostud.com/posao/software-delivery-manager-telecom-business-systems/orion-telekom-doo/771016"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "list_only",
+   "title": "Software Delivery Manager - Telecom Business Systems",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  },
+  {
+   "category": "ops",
+   "deadline": "2026-12-26",
+   "employer": "Zepter International d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-11T19:36:18.342861Z",
+   "id": "infostud-771045",
+   "last_seen_at": "2026-12-11T19:36:18.342861Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "category:infostud/IT",
+    "category:infostud/tag/Podrška"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Digital Product Owner - Zepter International d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "771045",
+     "url": "https://poslovi.infostud.com/posao/digital-product-owner/zepter-international-doo/771045"
+    }
+   ],
+   "status": "open",
+   "tags": [],
+   "tier": "core",
+   "title": "Digital Product Owner",
+   "updated_at": "2026-12-11T19:36:18.342861Z",
+   "work_mode": "unknown"
+  }
+ ],
+ "schema_version": 1
+}
