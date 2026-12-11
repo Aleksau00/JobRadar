@@ -33,7 +33,7 @@ suk:
   options:
     base_url: https://www.suk.gov.rs
     page_size: 10
-    max_pages: 10
+    max_pages: 5      # newest 50 contests; open ones are mixed in with closed ones
 grad_sabac:      {enabled: false, every: 60m}   # M2
 grad_novi_sad:   {enabled: false, every: 60m}   # M2
 grad_beograd:    {enabled: false, every: 60m}   # M2

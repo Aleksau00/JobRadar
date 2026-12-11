@@ -1,0 +1,48 @@
+# Lint, types, tests and coverage on every push and pull request (NFR-10).
+# Third-party actions are pinned to commit SHAs (NFR-7); the comment names the release.
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: scraper
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scraper/requirements-dev.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Lint (ruff)
+        run: ruff check .
+      - name: Format check (ruff)
+        run: ruff format --check .
+      - name: Types (mypy, strict)
+        run: mypy
+      - name: Tests, with the golden-set precision and recall printed at the end
+        run: pytest
+      - name: Coverage of normalisation, matching and dedupe must be at least 85% (NFR-10)
+        run: coverage report --include="posaoradar/normalize.py,posaoradar/classify.py,posaoradar/dedupe.py" --fail-under=85
+      - name: End-to-end run on the saved fixtures (no network)
+        run: |
+          python -m posaoradar run --data-dir "$RUNNER_TEMP/data" --config-dir ../config \
+            --fixtures tests/fixtures --now 2026-12-11T12:00:00+01:00 --force
+          test -s "$RUNNER_TEMP/data/public/jobs.json"
+          test -s "$RUNNER_TEMP/data/public/meta.json"

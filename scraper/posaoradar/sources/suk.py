@@ -2,7 +2,8 @@
 
 The contest table is filled by ``POST /get-applications`` (found in M0). The answer is JSON that
 wraps HTML table rows: ``[{"recordsCount": N}, {"html": "<tr>..."}]``. No cookie or token is
-needed, so no headless browser (ADR-0001).
+needed, so no headless browser (ADR-0001). The newest ``max_pages`` pages are scanned and only
+rows with the "open" icon are kept (ADR-0002: the server-side ``active`` filter stopped working).
 """
 
 from __future__ import annotations
@@ -98,19 +99,11 @@ class SukAdapter(SourceAdapter):
         url = urljoin(base, "/get-applications")
         by_id: dict[str, RawJob] = {}
         for number in range(1, max_pages + 1):
+            # No "filters[active]": the M0 spike used it, but on 2026-12-11 the same request
+            # answered 0 contests, while the unfiltered list shows the open ones among the newest
+            # rows. So scan the newest pages and keep the rows marked as open (parse_rows).
             body = self.fetcher.post_form(
-                url,
-                {
-                    "filters[organ]": "",
-                    "filters[location]": "",
-                    "filters[active]": "true",
-                    "filters[date_from]": "",
-                    "filters[date_to]": "",
-                    "filters[intern]": "",
-                    "filters[public]": "",
-                    "pageSize": str(size),
-                    "pageNumber": str(number),
-                },
+                url, {"pageSize": str(size), "pageNumber": str(number)}
             )
             total, rows_html = parse_response(body)
             for job in parse_rows(rows_html, base):

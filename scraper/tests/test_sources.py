@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 from collections.abc import Mapping
 from datetime import date
 from pathlib import Path
@@ -287,3 +288,26 @@ def test_adapter_option_helpers() -> None:
         adapter.option_str("base_url")
     with pytest.raises(TypeError):
         adapter.option_int("page_size", 10)
+
+
+def test_suk_adapter_scans_the_newest_pages_and_keeps_open_rows(fixtures_dir: Path) -> None:
+    _, rows_html = suk.parse_response(read(fixtures_dir, "suk/get-applications_active_p1.json"))
+    closed_row = rows_html.split("</tr>")[0].replace("active-app", "inactive-app") + "</tr>"
+    closed_row = closed_row.replace("6b19222108f80", "closed0001")
+    bodies = {"1": rows_html + closed_row, "2": closed_row.replace("closed0001", "closed0002")}
+    posted: list[Mapping[str, str]] = []
+
+    class Scripted:
+        def get(self, url: str, params: Mapping[str, str] | None = None) -> str:
+            raise AssertionError
+
+        def post_form(self, url: str, data: Mapping[str, str]) -> str:
+            posted.append(data)
+            body = bodies.get(data["pageNumber"], "")
+            return json.dumps([{"recordsCount": 4332}, {"html": body}])
+
+    adapter = suk.SukAdapter(Scripted(), {"base_url": "https://x.invalid", "page_size": 10, "max_pages": 3})
+    jobs = adapter.fetch()
+    assert len(jobs) == 8  # the two closed rows are skipped
+    assert [p["pageNumber"] for p in posted] == ["1", "2", "3"]  # stops at max_pages or an empty page
+    assert all("filters[active]" not in p for p in posted)
