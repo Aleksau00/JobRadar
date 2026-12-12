@@ -11,7 +11,6 @@ import '../domain/job.dart';
 import '../domain/sections.dart';
 import '../domain/settings.dart';
 import '../domain/tracking.dart';
-import '../domain/version.dart';
 import '../providers.dart';
 import '../services/sync.dart';
 import 'format.dart';
@@ -143,8 +142,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     final ReleaseInfo? update = ref.watch(updateProvider);
     final String? error = ref.watch(storedValueProvider(Keys.fetchError)).value;
     return <Widget>[
-      if (update != null &&
-          isNewerVersion(update.version, ref.watch(appVersionProvider)))
+      if (update != null)
         NoticeCard(
           icon: Icons.system_update,
           text: 'Version ${update.version} is available.',

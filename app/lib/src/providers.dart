@@ -12,6 +12,7 @@ import 'domain/job.dart';
 import 'domain/sections.dart';
 import 'domain/settings.dart';
 import 'domain/tracking.dart';
+import 'domain/version.dart';
 import 'services/notifier.dart' as notifications;
 import 'services/platform.dart';
 import 'services/sync.dart';
@@ -78,12 +79,17 @@ final storedValueProvider = StreamProvider.family<String?, String>(
   (Ref ref, String key) => ref.watch(storeProvider).watch(key),
 );
 
-/// A newer release, if the daily check found one. A stale record for the running version is
-/// ignored by the next check.
-final updateProvider = Provider<ReleaseInfo?>(
-  (Ref ref) =>
-      decodeRelease(ref.watch(storedValueProvider(Keys.availableUpdate)).value),
-);
+/// A release newer than the running app, if the daily check found one. The record can be older
+/// than the last install, hence the comparison here.
+final updateProvider = Provider<ReleaseInfo?>((Ref ref) {
+  final ReleaseInfo? release = decodeRelease(
+    ref.watch(storedValueProvider(Keys.availableUpdate)).value,
+  );
+  return release != null &&
+          isNewerVersion(release.version, ref.watch(appVersionProvider))
+      ? release
+      : null;
+});
 
 /// The settings, or the defaults while they are still loading.
 final currentSettingsProvider = Provider<AppSettings>(

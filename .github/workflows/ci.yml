@@ -46,3 +46,35 @@ jobs:
             --fixtures tests/fixtures --now 2026-12-11T12:00:00+01:00 --force
           test -s "$RUNNER_TEMP/data/public/jobs.json"
           test -s "$RUNNER_TEMP/data/public/meta.json"
+
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2.23.0
+        with:
+          flutter-version: "3.50.3"
+          channel: stable
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - name: Generated database code is up to date
+        run: |
+          dart run build_runner build
+          git diff --exit-code -- lib
+      - name: Format check
+        run: dart format --output=none --set-exit-if-changed lib test
+      - name: Analyze (strict lints)
+        run: flutter analyze
+      - name: Tests
+        run: flutter test --coverage
+      - name: Coverage report (generated code excluded)
+        run: |
+          awk -F: '/^SF:/{skip=($2 ~ /\.g\.dart$/)} /^LF:/{if(!skip)found+=$2} /^LH:/{if(!skip)hit+=$2} \
+            END{printf "App line coverage: %d/%d = %.1f%%\n", hit, found, 100*hit/found}' \
+            coverage/lcov.info | tee -a "$GITHUB_STEP_SUMMARY"

@@ -14,3 +14,10 @@ htmlcov/
 *.md
 !README.md
 !**/README.md
+
+# Android signing material: never commit it
+*.jks
+*.keystore
+*.p12
+key.properties
+keystore.b64
