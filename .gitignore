@@ -21,3 +21,7 @@ htmlcov/
 *.p12
 key.properties
 keystore.b64
+
+# Firebase files: the app config stays out until the owner decides; the admin key is a secret
+app/android/app/google-services.json
+*firebase-adminsdk*.json
