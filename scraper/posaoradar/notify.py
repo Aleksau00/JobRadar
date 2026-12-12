@@ -1,6 +1,7 @@
-"""Interim alerts through ntfy.sh (prd.md §10.4). FCM arrives in M4.
+"""Where alerts go (prd.md §10.4): the notifier interface, ntfy.sh and the combination of
+ntfy with FCM (``fcm.py``).
 
-The topic name is a secret (it acts as the password): it comes from the ``NTFY_TOPIC``
+The ntfy topic name is a secret (it acts as the password): it comes from the ``NTFY_TOPIC``
 environment variable and is never logged.
 """
 
@@ -110,6 +111,30 @@ class NtfyNotifier:
         return True
 
 
+class CombinedNotifier:
+    """FCM is the push channel; ntfy is the backup (FR-22).
+
+    While ``ntfy_job_alerts`` is on, jobs also go to ntfy, so nothing is lost before push is
+    proven on the phone. Turned off, ntfy carries only *System* alerts (assumption A4).
+    """
+
+    def __init__(self, fcm: Notifier, ntfy: Notifier, *, ntfy_job_alerts: bool) -> None:
+        self._fcm = fcm
+        self._ntfy = ntfy
+        self._ntfy_job_alerts = ntfy_job_alerts
+
+    def send_job(self, job: Job, now: datetime) -> bool:
+        # Delivered when either channel accepted it; a re-send is dropped by the app (FR-23).
+        pushed = self._fcm.send_job(job, now)
+        copied = self._ntfy.send_job(job, now) if self._ntfy_job_alerts else False
+        return pushed or copied
+
+    def send_system(self, title: str, message: str) -> bool:
+        pushed = self._fcm.send_system(title, message)
+        copied = self._ntfy.send_system(title, message)
+        return pushed or copied
+
+
 class RecordingNotifier:
     """Dry runs and tests: remembers what would have been sent, sends nothing."""
 
@@ -128,7 +153,7 @@ class RecordingNotifier:
 
 
 class DisabledNotifier:
-    """No NTFY_TOPIC: nothing is sent and nothing counts as delivered."""
+    """No channel is configured: nothing is sent and nothing counts as delivered."""
 
     def send_job(self, job: Job, now: datetime) -> bool:
         del job, now

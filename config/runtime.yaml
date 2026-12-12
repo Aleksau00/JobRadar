@@ -22,3 +22,6 @@ run:
   retry_pending_hours: 24        # undelivered alerts are retried for this long (FR-23)
 notify:
   ntfy_url: https://ntfy.sh      # the topic name comes from the NTFY_TOPIC environment variable
+  # Job alerts also go to ntfy while this is true. Set it to false once push works on the phone;
+  # ntfy then carries only System alerts. Without an FCM key, jobs go to ntfy whatever it says.
+  ntfy_job_alerts: true

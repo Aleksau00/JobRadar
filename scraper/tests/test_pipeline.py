@@ -13,7 +13,7 @@ import pytest
 from posaoradar.__main__ import main
 from posaoradar.config import AppConfig, load_config
 from posaoradar.http import FetchError
-from posaoradar.models import Feed, Meta, RawJob, State
+from posaoradar.models import Feed, Job, Meta, RawJob, State
 from posaoradar.notify import DisabledNotifier, RecordingNotifier
 from posaoradar.offline import FixtureFetcher
 from posaoradar.pipeline import run_pipeline
@@ -388,3 +388,27 @@ def test_cli_end_to_end_with_every_m2_source(
         json.loads(before)["jobs"].keys()
         == json.loads((data_dir / "state.json").read_text("utf-8"))["jobs"].keys()
     )
+
+
+def test_failing_delivery_raises_one_system_alert_and_reports_recovery(config: AppConfig) -> None:
+    class JobsDown(RecordingNotifier):
+        def send_job(self, job: Job, now: datetime) -> bool:
+            del job, now
+            return False
+
+    config = only_helloworld(config)
+    listing = [make_raw(source_id="1")]
+    adapter = FakeAdapter(lambda: list(listing))
+    state, down = State(), JobsDown()
+    run_pipeline(config, {"helloworld": adapter}, state, down, NOW)  # first run
+    listing.append(make_raw(source_id="2", title="Junior Python Developer", employer="Other"))
+    for hour in range(1, 6):
+        run_pipeline(
+            config, {"helloworld": adapter}, state, down, NOW + timedelta(hours=hour), force=True
+        )
+    assert [title for title, _ in down.system] == ["push delivery is failing"]
+
+    up = RecordingNotifier()
+    run_pipeline(config, {"helloworld": adapter}, state, up, NOW + timedelta(hours=6), force=True)
+    assert [title for title, _ in up.system] == ["push delivery recovered"]
+    assert state.push_failures == 0

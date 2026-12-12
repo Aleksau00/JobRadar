@@ -3,7 +3,7 @@ description: "JobRadar: alerts for entry-level IT jobs, internships and contests
 publish_to: 'none'
 
 # The release workflow overrides this with the v* tag (see .github/workflows/release-app.yml).
-version: 0.3.0+300
+version: 0.4.0+400
 
 environment:
   sdk: ^3.14.3
@@ -23,6 +23,8 @@ dependencies:
   package_info_plus: ^10.2.2
   share_plus: ^13.3.1
   path_provider: ^2.1.6
+  firebase_core: ^5.2.0
+  firebase_messaging: ^17.1.0
 
 dev_dependencies:
   flutter_test:
@@ -30,6 +32,8 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   drift_dev: ^2.36.0
   build_runner: ^2.17.1
+  integration_test:
+    sdk: flutter
 
 flutter:
   uses-material-design: true

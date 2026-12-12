@@ -1,4 +1,4 @@
-# The scheduled pipeline (prd.md Appendix B): scrape, classify, push alerts, commit state to the
+# The scheduled pipeline (prd.md Appendix B): scrape, classify, push alerts (FCM and ntfy), commit state to the
 # `data` branch and deploy the feed to GitHub Pages. Actions are pinned to commit SHAs (NFR-7).
 name: scrape
 
@@ -10,6 +10,10 @@ on:
     inputs:
       force:
         description: "Ignore the per-source intervals and run every source now"
+        type: boolean
+        default: false
+      test_push:
+        description: "Only send a test message through FCM, to check push on the phone"
         type: boolean
         default: false
 
@@ -59,10 +63,20 @@ jobs:
       - name: Install pdftotext (reads the weekly NSZ "Poslovi" PDF)
         run: sudo apt-get install -y --no-install-recommends poppler-utils
 
-      - name: Run the pipeline
+      - name: Send a test push
+        if: inputs.test_push
         env:
           PYTHONPATH: scraper
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # the owner creates this secret (AGENTS.md)
+          FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
+        run: python -m posaoradar test-push
+
+      - name: Run the pipeline
+        if: ${{ !inputs.test_push }}
+        env:
+          PYTHONPATH: scraper
+          # The owner creates both secrets (AGENTS.md).
+          FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           GITHUB_TOKEN: ${{ github.token }}       # health issues: the job's own token, no secret to create
           FORCE: ${{ inputs.force }}
         run: |
@@ -71,6 +85,7 @@ jobs:
           python -m posaoradar "${args[@]}"
 
       - name: Commit data (every run, so the bot's activity keeps the schedule alive)
+        if: ${{ !inputs.test_push }}
         id: commit
         working-directory: data
         run: |

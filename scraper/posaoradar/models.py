@@ -186,6 +186,8 @@ class State(BaseModel):
     jobs: dict[str, JobRecord] = Field(default_factory=dict)
     seen_keys: dict[str, datetime] = Field(default_factory=dict)  # canonical key -> first seen
     pushed_ids: list[str] = Field(default_factory=list)
+    push_failures: int = 0  # runs in a row in which an alert could not be delivered
+    push_failure_alerted: bool = False
 
 
 class SourceHealth(BaseModel):

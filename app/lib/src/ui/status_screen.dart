@@ -77,6 +77,16 @@ class StatusScreen extends ConsumerWidget {
             ),
           ),
           ListTile(
+            title: const Text('Push alerts'),
+            subtitle: Text(
+              ref.watch(storedValueProvider(Keys.pushSubscribedAt)).value ==
+                      null
+                  ? 'Not connected'
+                  : 'Connected. Last message: '
+                        '${stored(Keys.lastPushAt, 'none yet')}',
+            ),
+          ),
+          ListTile(
             title: const Text('Jobs in the feed'),
             subtitle: Text('${feed?.jobs.length ?? 0}'),
           ),

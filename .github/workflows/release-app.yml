@@ -61,6 +61,18 @@ jobs:
           channel: stable
           cache: true
 
+      - name: Make sure the Firebase file is there (push needs it)
+        env:
+          GOOGLE_SERVICES_JSON: ${{ secrets.GOOGLE_SERVICES_JSON }}
+        run: |
+          if [ ! -f android/app/google-services.json ]; then
+            if [ -z "$GOOGLE_SERVICES_JSON" ]; then
+              echo "::error::google-services.json is neither committed nor a secret; see app/README.md"
+              exit 1
+            fi
+            printf '%s' "$GOOGLE_SERVICES_JSON" > android/app/google-services.json
+          fi
+
       - run: flutter pub get --enforce-lockfile
       - run: flutter analyze
       - run: flutter test

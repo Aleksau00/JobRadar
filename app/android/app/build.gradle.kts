@@ -6,6 +6,12 @@ plugins {
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+// The Firebase project's file (app/README.md). Without it the app builds and runs, but gets no
+// push messages; the release workflow refuses to build without it.
+if (file("google-services.json").exists()) {
+    apply(plugin = "com.google.gms.google-services")
+}
+
 // Release signing comes from environment variables (the release workflow) or from the
 // git-ignored android/key.properties (a build on your PC). Neither is ever committed.
 val keyProperties = Properties().apply {

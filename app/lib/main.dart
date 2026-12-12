@@ -7,6 +7,7 @@ import 'package:package_info_plus/package_info_plus.dart';
 
 import 'src/data/database.dart';
 import 'src/providers.dart';
+import 'src/services/firebase_push.dart';
 import 'src/services/notifier.dart';
 import 'src/services/worker.dart';
 import 'src/ui/app.dart';
@@ -21,10 +22,11 @@ Future<void> main() async {
   if (launchRoute != null) {
     router.go(launchRoute);
   }
+  final AppDatabase database = AppDatabase.onDevice();
   runApp(
     ProviderScope(
       overrides: [
-        databaseProvider.overrideWithValue(AppDatabase.onDevice()),
+        databaseProvider.overrideWithValue(database),
         notifierProvider.overrideWithValue(notifier),
         appVersionProvider.overrideWithValue(info.version),
         permissionRequestProvider.overrideWithValue(notifier.requestPermission),
@@ -33,5 +35,7 @@ Future<void> main() async {
     ),
   );
   unawaited(scheduleBackgroundCheck());
+  // Not awaited: offline, or without a Firebase file, the app still starts.
+  unawaited(startPush(database, notifier, info.version));
   unawaited(notifier.requestPermission());
 }

@@ -218,7 +218,27 @@ def run_pipeline(
 
     report.closed = close_and_prune(state, run_cfg, config.sources, now=now, today=today)
     _push_pending(state, config, notifier, now, report)
+    _watch_delivery(state, notifier, report)
     return report
+
+
+def _watch_delivery(state: State, notifier: Notifier, report: RunReport) -> None:
+    """Say so when alerts keep failing to send: otherwise they expire unnoticed (NFR-5).
+
+    The System message reaches the owner through ntfy even when FCM is the broken part.
+    """
+    if report.push_failed:
+        state.push_failures += 1
+        if state.push_failures >= FAILURES_BEFORE_ALERT and not state.push_failure_alerted:
+            message = f"Job alerts could not be sent {state.push_failures} runs in a row."
+            state.push_failure_alerted = _system(
+                report, notifier, "push delivery is failing", message
+            )
+    elif report.pushed:
+        if state.push_failure_alerted:
+            _system(report, notifier, "push delivery recovered", "Job alerts are sent again.")
+        state.push_failures = 0
+        state.push_failure_alerted = False
 
 
 def _track_issue(
@@ -241,9 +261,9 @@ def _close_issue(health: SourceState, name: str, issues: IssueTracker | None) ->
         health.issue_number = None
 
 
-def _system(report: RunReport, notifier: Notifier, title: str, message: str) -> None:
+def _system(report: RunReport, notifier: Notifier, title: str, message: str) -> bool:
     report.system_messages.append(f"{title}: {message}")
-    notifier.send_system(title, message)
+    return notifier.send_system(title, message)
 
 
 def _push_pending(

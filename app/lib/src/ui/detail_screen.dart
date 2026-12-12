@@ -3,6 +3,7 @@
 library;
 
 import 'dart:async';
+import 'dart:convert';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -62,7 +63,14 @@ class _DetailScreenState extends ConsumerState<DetailScreen> {
         (ref.watch(trackedProvider).value ?? <TrackedJob>[])
             .where((TrackedJob t) => t.job.id == widget.jobId)
             .firstOrNull;
-    final Job? job = feed?.byId(widget.jobId) ?? tracked?.job;
+    // A tapped push can be ahead of the feed: the message itself carried the job (§10.4).
+    final String? pushed = ref
+        .watch(storedValueProvider(Keys.pushedJob(widget.jobId)))
+        .value;
+    final Job? job =
+        feed?.byId(widget.jobId) ??
+        tracked?.job ??
+        (pushed == null ? null : Job.tryParse(jsonDecode(pushed)));
     if (job == null) {
       return Scaffold(
         appBar: AppBar(title: const Text('Job')),
