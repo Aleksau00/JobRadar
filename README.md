@@ -2,16 +2,16 @@
 
 A personal, zero-cost job alert for new **entry-level IT jobs, internships, first-job programmes and public-sector contests** in Loznica, Šabac, Novi Sad, Belgrade and six nearby towns (Serbia).
 
-It collects listings from job boards and public-sector sites, keeps the ones that fit a junior Computer Science graduate and publishes them as a small JSON feed. An Android app that shows the feed and sends notifications is planned.
+It collects listings from job boards and public-sector sites, keeps the ones that fit a junior Computer Science graduate and publishes them as a small JSON feed. An Android app, **JobRadar**, shows the feed, tracks applications and sends notifications ([`app/`](app/)).
 
-> **Status: the backend is done; everything else is still to come.**
+> **Status**
 >
 > | Milestone | State |
 > |---|---|
 > | Source research (what each site offers and allows) | done |
-> | Backend core: four sources, classification, deduplication, interim alerts through [ntfy](https://ntfy.sh) | done, in review |
-> | More sources: city sites, the weekly NSZ "Poslovi" PDF, company career pages, programmes | planned |
-> | Flutter Android app | planned |
+> | Backend core: classification, deduplication, interim alerts through [ntfy](https://ntfy.sh) | done |
+> | More sources: city sites, the weekly NSZ "Poslovi" PDF, company career pages, programmes | done |
+> | Flutter Android app | built, not yet released |
 > | Push notifications through Firebase Cloud Messaging | planned |
 
 ## How it works
@@ -33,6 +33,9 @@ It collects listings from job boards and public-sector sites, keeps the ones tha
 | Infostud | general job board |
 | NSZ job search | National Employment Service listings |
 | SUK | state-administration contests |
+| Startit, company career pages (Lever) | IT job board, employers' own listings |
+| City sites of Belgrade, Novi Sad, Šabac and Loznica; ITE; the NSZ "Poslovi" PDF | public-sector and school contests |
+| *Moja prva plata*, NSZ programme calls, watched pages | first-job programmes |
 
 ## Polite scraping
 
@@ -64,7 +67,9 @@ More in [`scraper/README.md`](scraper/README.md).
 ## Repository layout
 
 ```
-.github/workflows/   ci.yml (lint, types, tests) and scrape.yml (the scheduled pipeline)
+.github/workflows/   ci.yml (lint, types, tests), scrape.yml (the scheduled pipeline) and
+                     release-app.yml (signed APK on v* tags)
+app/                 the Flutter Android app
 config/              classification rules, sources, schedules (YAML)
 scraper/             the Python backend, with its tests and saved test pages
 ```

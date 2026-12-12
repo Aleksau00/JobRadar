@@ -1,0 +1,35 @@
+name: jobradar
+description: "JobRadar: alerts for entry-level IT jobs, internships and contests (PosaoRadar app)."
+publish_to: 'none'
+
+# The release workflow overrides this with the v* tag (see .github/workflows/release-app.yml).
+version: 0.3.0+300
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_riverpod: ^3.5.0
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  go_router: ^18.2.0
+  http: ^1.7.0
+  url_launcher: ^6.3.3
+  flutter_local_notifications: ^23.0.4
+  workmanager: ^0.10.10
+  package_info_plus: ^10.2.2
+  share_plus: ^13.3.1
+  path_provider: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.36.0
+  build_runner: ^2.17.1
+
+flutter:
+  uses-material-design: true
