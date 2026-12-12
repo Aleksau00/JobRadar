@@ -1,103 +1,103 @@
 {
- "generated_at": "2026-12-12T11:58:09.026434Z",
- "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/48971421810",
+ "generated_at": "2026-12-12T18:01:43.514652Z",
+ "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/49007303477",
  "schema_version": 1,
  "sources": {
   "ats_companies": {
    "consecutive_failures": 0,
    "items_found": 16,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "grad_beograd": {
    "consecutive_failures": 0,
    "items_found": 32,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "grad_loznica": {
    "consecutive_failures": 0,
    "items_found": 19,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "grad_novi_sad": {
    "consecutive_failures": 0,
    "items_found": 22,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "grad_sabac": {
    "consecutive_failures": 0,
    "items_found": 24,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "helloworld": {
    "consecutive_failures": 0,
    "items_found": 110,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "infostud": {
    "consecutive_failures": 0,
    "items_found": 106,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "ite": {
    "consecutive_failures": 0,
    "items_found": 31,
    "last_error": null,
-   "last_success_at": "2026-12-12T10:15:56.677586Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "karijera_ite": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "items_found": 10,
-   "last_error": null,
+   "last_error": "HTTP 403 for https://karijera.ite.gov.rs/feed/",
    "last_success_at": "2026-12-12T10:15:56.677586Z"
   },
   "moja_prva_plata": {
    "consecutive_failures": 0,
    "items_found": 0,
    "last_error": null,
-   "last_success_at": "2026-12-12T10:15:56.677586Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "nsz_poslovi_pdf": {
    "consecutive_failures": 0,
    "items_found": 63,
    "last_error": null,
-   "last_success_at": "2026-12-12T10:15:56.677586Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "nsz_programmes": {
    "consecutive_failures": 0,
    "items_found": 0,
    "last_error": null,
-   "last_success_at": "2026-12-12T10:15:56.677586Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "nsz_search": {
    "consecutive_failures": 0,
    "items_found": 419,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "page_watch": {
    "consecutive_failures": 0,
    "items_found": 0,
    "last_error": null,
-   "last_success_at": "2026-12-12T10:15:56.677586Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "startit": {
    "consecutive_failures": 0,
    "items_found": 8,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   },
   "suk": {
    "consecutive_failures": 0,
    "items_found": 8,
    "last_error": null,
-   "last_success_at": "2026-12-12T11:58:09.026434Z"
+   "last_success_at": "2026-12-12T18:01:43.514652Z"
   }
  }
 }
