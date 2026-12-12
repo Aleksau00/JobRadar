@@ -45,6 +45,13 @@ flutter build apk --debug
 
 The tests use a fake server and an in-memory database; they never touch the network or a device.
 
+**If the build says the NDK was not installed** (Android's new command-line tools can misread the
+package name Gradle passes), install it once by hand:
+
+```powershell
+A:\dev\android-sdk\cmdline-tools\latest\bin\android.exe --sdk=A:\dev\android-sdk sdk install ndk/28.2.13676358
+```
+
 ## Install on your phone
 
 ### Option A: a debug build over USB (quickest way to try it)
