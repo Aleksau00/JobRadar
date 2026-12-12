@@ -15,19 +15,13 @@ const Duration staleAfter = Duration(hours: 3);
 const Duration safetyNetWindow = Duration(hours: 24);
 const Duration updateCheckInterval = Duration(days: 1);
 
+/// Pushes of one run arrive within seconds of each other: one download serves them all.
+const Duration pushRefreshInterval = Duration(minutes: 1);
+
 /// Fixed notification ids; reminders and updates get a stable id per job.
 const int summaryNotificationId = 1;
 const int digestNotificationId = 2;
 const int staleNotificationId = 3;
-
-/// FNV-1a. `String.hashCode` is not guaranteed to be the same from one run to the next.
-int stableId(String text) {
-  int hash = 0x811c9dc5;
-  for (final int unit in text.codeUnits) {
-    hash = ((hash ^ unit) * 0x01000193) & 0x7fffffff;
-  }
-  return 1000 + hash % 0x7ffff000;
-}
 
 bool isStale(Feed feed, DateTime now) =>
     now.difference(feed.generatedAt) > staleAfter;
@@ -73,6 +67,14 @@ class SyncService {
     return error;
   }
 
+  /// The refresh that follows a push (FR-30).
+  Future<void> refreshAfterPush() async {
+    final DateTime? fetched = await store.readTime(Keys.feedFetchedAt);
+    if (fetched == null || now().difference(fetched) >= pushRefreshInterval) {
+      await run(background: false);
+    }
+  }
+
   Future<String?> _download() async {
     try {
       final FeedDownload download = await remote.fetchFeed();
@@ -83,6 +85,9 @@ class SyncService {
       }
       await store.writeTime(Keys.feedFetchedAt, now());
       await store.remove(Keys.fetchError);
+      // The feed now has these, so the copies taken from their pushes are done with.
+      final Feed? feed = await store.feed();
+      await store.removePushedJobs(feed?.jobs.map((Job j) => j.id) ?? []);
       return null;
     } on Exception catch (error) {
       final String message = error is FormatException
@@ -124,7 +129,12 @@ class SyncService {
           announce.add((job, mode));
         case HoldAlert(:final AlertMode mode):
           await store.hold(
-            HeldJob(jobId: job.id, title: _line(job), mode: mode, heldAt: time),
+            HeldJob(
+              jobId: job.id,
+              title: jobLine(job),
+              mode: mode,
+              heldAt: time,
+            ),
           );
           await store.markShown(job.id, mode.name, time);
         case SkipAlert():
@@ -145,8 +155,8 @@ class SyncService {
             ? '${first.tier.label}: ${first.title}'
             : '${announce.length} new jobs',
         body: announce.length == 1
-            ? _line(first)
-            : announce.map((e) => _line(e.$1)).take(6).join('\n'),
+            ? jobLine(first)
+            : announce.map((e) => jobLine(e.$1)).take(6).join('\n'),
         channel: sound
             ? NotificationChannelId.jobs
             : NotificationChannelId.quietJobs,
@@ -213,7 +223,7 @@ class SyncService {
             1 => 'Closes tomorrow',
             _ => 'Closes in $days days',
           },
-          body: _line(tracked.job),
+          body: jobLine(tracked.job),
           channel: NotificationChannelId.deadlines,
           payload: jobRoute(tracked.job.id),
         ),
@@ -241,7 +251,7 @@ class SyncService {
           AppNotification(
             id: stableId('updated:${latest.id}'),
             title: 'Updated: ${latest.title}',
-            body: _line(latest),
+            body: jobLine(latest),
             channel: NotificationChannelId.quietJobs,
             payload: jobRoute(latest.id),
           ),
@@ -292,9 +302,9 @@ class SyncService {
       // Offline or rate-limited: try again next time.
     }
   }
-
-  static String _line(Job job) =>
-      job.employer.isEmpty ? job.title : '${job.title} · ${job.employer}';
 }
 
 String jobRoute(String jobId) => '/job/${Uri.encodeComponent(jobId)}';
+
+String jobLine(Job job) =>
+    job.employer.isEmpty ? job.title : '${job.title} · ${job.employer}';

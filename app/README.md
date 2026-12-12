@@ -2,7 +2,9 @@
 
 The app of PosaoRadar, shown on the phone as **JobRadar**. It reads the public feed
 (`https://aleksau00.github.io/JobRadar/jobs.json` and `meta.json`), keeps a copy for offline use
-and tracks your applications. It holds no secrets and sends nothing anywhere.
+tracks your applications and notifies you of new matches. It holds no secrets and uploads none
+of your data; the only outside service it registers with is Firebase Cloud Messaging, to
+receive pushes.
 
 - **Home:** *New since last visit*, *Closing soon*, *All open*; filters and search.
 - **Job detail:** summary, why it matched, all sources, *Open ad* in Custom Tabs, Save, Applied,
@@ -11,17 +13,19 @@ and tracks your applications. It holds no secrets and sends nothing anywhere.
 - **Status:** last scraper run, health per source, this month's sound alerts.
 - **Settings:** alerts per tier, place, job type and opportunity type, quiet hours, digest time,
   reminders, your stack, Cyrillic-to-Latin display, theme.
-- **Background:** about once an hour Android lets the app fetch the feed and show a summary of new
-  jobs, the morning digest, deadline reminders and a warning when the feed is stale. Android may
-  delay these to save battery. Push through Firebase comes in M4; until then ntfy still delivers
-  the job alerts, so a new job can show up twice.
+- **Push:** each new match arrives as a Firebase data message. The phone decides what to do with
+  it: sound, silent, held for the morning digest, or nothing. More than three from one scraper run
+  collapse under a summary.
+- **Background:** about once an hour Android lets the app fetch the feed and announce anything a
+  push missed, plus the morning digest, deadline reminders and a warning when the feed is stale.
+  Android may delay these to save battery.
 
 ## Code layout
 
 ```
 lib/src/domain/     plain Dart rules: feed model, alert decision, quiet hours, sections
 lib/src/data/       drift (SQLite) database, a typed store on top of it, HTTP
-lib/src/services/   sync (one refresh and everything that follows), notifications, WorkManager
+lib/src/services/   sync (one refresh and everything that follows), push, notifications, WorkManager
 lib/src/ui/         five screens
 lib/src/providers.dart   Riverpod wiring; tests override it
 ```
@@ -44,6 +48,49 @@ flutter build apk --debug
 ```
 
 The tests use a fake server and an in-memory database; they never touch the network or a device.
+
+The main flow also runs on a device or emulator. **This replaces the installed app with a debug
+build, so do not run it on the phone that holds your pipeline.**
+
+```powershell
+flutter test integration_test
+```
+
+## Push (Firebase), once
+
+All of it is free (Spark plan); add no payment method.
+
+1. At <https://console.firebase.google.com> create a project, with Google Analytics off.
+2. *Add app → Android*, package name `io.github.aleksau00.jobradar`. Download
+   `google-services.json` into `app/android/app/`. It identifies the project and cannot send
+   messages. Without it the app still builds and runs, but gets no pushes.
+3. *Project settings → Service accounts → Generate new private key*. **This file is a secret:**
+   keep it out of the repository. Store it for the scraper, then delete it:
+
+```powershell
+Get-Content -Raw "$HOME\Downloads\<key file>.json" | gh secret set FCM_SERVICE_ACCOUNT_JSON -R Aleksau00/JobRadar
+```
+
+If `google-services.json` is not committed, give it to the release workflow as a secret too:
+
+```powershell
+Get-Content -Raw app\android\app\google-services.json | gh secret set GOOGLE_SERVICES_JSON -R Aleksau00/JobRadar
+```
+
+### Check that push works
+
+1. Install a build that includes `google-services.json` and open it. *Status → Push alerts* should
+   say *Connected*.
+2. Close the app, then send a test message (or tick *test_push* under *Actions → scrape → Run
+   workflow*):
+
+```powershell
+gh workflow run scrape.yml -R Aleksau00/JobRadar -f test_push=true
+```
+
+3. A *System: test push* notification should arrive within a minute or two.
+4. Once real job pushes arrive too, set `notify.ntfy_job_alerts: false` in
+   `config/runtime.yaml`. ntfy then carries only *System* alerts.
 
 **If the build says the NDK was not installed** (Android's new command-line tools can misread the
 package name Gradle passes), install it once by hand:
@@ -119,8 +166,8 @@ gh secret set ANDROID_KEY_PASSWORD -R Aleksau00/JobRadar
 
 #### 3. Release
 
-After `m3-app` is merged into `main`, tag it. The tag must look like `v1.2.3`, and each release
-needs a higher number than the last.
+Tag `main` after a merge. The tag must look like `v1.2.3`, and each release needs a higher number
+than the last.
 
 ```powershell
 git checkout main
@@ -131,21 +178,21 @@ git pull origin main
 ```
 
 ```powershell
-git tag v0.3.0
+git tag v0.4.0
 ```
 
 ```powershell
-git push origin v0.3.0
+git push origin v0.4.0
 ```
 
 The `release-app` workflow builds the APK and attaches it to a GitHub Release.
 
 #### 4. Install it
 
-Download `jobradar-0.3.0.apk` from the release page, then:
+Download `jobradar-0.4.0.apk` from the release page, then:
 
 ```powershell
-A:\dev\android-sdk\platform-tools\adb.exe install -r "$HOME\Downloads\jobradar-0.3.0.apk"
+A:\dev\android-sdk\platform-tools\adb.exe install -r "$HOME\Downloads\jobradar-0.4.0.apk"
 ```
 
 Or open the release page on the phone, download the APK and allow your browser to *Install unknown

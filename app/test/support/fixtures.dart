@@ -171,6 +171,12 @@ class FakeNotifier implements Notifier {
   @override
   Future<void> show(AppNotification notification) async =>
       shown.add(notification);
+
+  @override
+  Future<Map<int, String>> groupLines(String groupKey) async => <int, String>{
+    for (final AppNotification n in shown)
+      if (n.groupKey == groupKey && !n.groupSummary) n.id: n.body,
+  };
 }
 
 class FakePlatform implements PlatformActions {

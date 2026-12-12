@@ -13,7 +13,8 @@ posaoradar/
   pipeline.py    one scheduled run, with no disk and no clock
   store.py       reading and writing the three JSON files
   http.py        polite HTTP: robots.txt, delays, back-off
-  notify.py      ntfy alerts
+  notify.py      the notifier interface, ntfy, and FCM + ntfy combined
+  fcm.py         push through Firebase Cloud Messaging (HTTP v1)
   offline.py     a fake "web" that serves tests/fixtures
   sources/       one adapter per source: fetch() -> list[RawJob]
   __main__.py    the command line
@@ -33,6 +34,8 @@ py -3.12 -m venv .venv
 $env:PYTHONPATH = "scraper"
 python -m posaoradar run --data-dir data --fixtures scraper/tests/fixtures --dry-run
 ```
+
+`python -m posaoradar test-push` sends one test message through FCM; it needs `FCM_SERVICE_ACCOUNT_JSON` in the environment (in Actions: *Run workflow* with *test_push*).
 
 `--fixtures DIR` answers every request from saved pages (no network). `--dry-run` writes and sends nothing. `--force` ignores the per-source intervals, `--only suk,helloworld` limits the sources, `--now 2026-12-11T12:00:00+01:00` fakes the clock.
 

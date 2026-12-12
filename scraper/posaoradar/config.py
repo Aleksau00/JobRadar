@@ -196,6 +196,7 @@ class RunSettings(_Strict):
 
 class NotifySettings(_Strict):
     ntfy_url: str
+    ntfy_job_alerts: bool  # False once FCM is proven: ntfy then carries System alerts only
 
 
 class RuntimeConfig(_Strict):

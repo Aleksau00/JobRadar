@@ -11,8 +11,8 @@ It collects listings from job boards and public-sector sites, keeps the ones tha
 > | Source research (what each site offers and allows) | done |
 > | Backend core: classification, deduplication, interim alerts through [ntfy](https://ntfy.sh) | done |
 > | More sources: city sites, the weekly NSZ "Poslovi" PDF, company career pages, programmes | done |
-> | Flutter Android app | built, not yet released |
-> | Push notifications through Firebase Cloud Messaging | planned |
+> | Flutter Android app | released |
+> | Push notifications through Firebase Cloud Messaging | built, not yet confirmed on a phone |
 
 ## How it works
 
@@ -20,7 +20,7 @@ It collects listings from job boards and public-sector sites, keeps the ones tha
   1. normalises the text (Serbian Cyrillic and Latin, with or without diacritics);
   2. classifies each job by place, category, seniority and opportunity type, and puts it in a tier (`core`, `adjacent`, `stretch`, `possible` or `list_only`);
   3. deduplicates ads that appear on several sites;
-  4. sends alerts for new matches;
+  4. pushes new matches to the app through Firebase Cloud Messaging ([ntfy](https://ntfy.sh) is the backup channel);
   5. commits the state to an orphan `data` branch and publishes the feed to GitHub Pages.
 - Everything runs on free tiers: nothing runs on a personal computer, and no payment method is attached to any service.
 - The matching rules are plain YAML in [`config/`](config/), so tuning them needs no code changes.
@@ -78,5 +78,6 @@ scraper/             the Python backend, with its tests and saved test pages
 
 1. In *Settings → Pages*, set the source to **GitHub Actions**.
 2. Add a repository secret `NTFY_TOPIC`: a long random topic name, which acts as the password. Subscribe to it in the ntfy app on your phone.
-3. Keep secret scanning and push protection on.
-4. Start the first run from *Actions → scrape → Run workflow* with *force* ticked. It only records what the sources list, so alerts start from the second run.
+3. Set up Firebase for push and add `FCM_SERVICE_ACCOUNT_JSON`: see [`app/README.md`](app/README.md#push-firebase-once).
+4. Keep secret scanning and push protection on.
+5. Start the first run from *Actions → scrape → Run workflow* with *force* ticked. It only records what the sources list, so alerts start from the second run.

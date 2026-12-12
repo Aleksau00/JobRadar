@@ -1,4 +1,7 @@
+import 'dart:convert';
+
 import 'package:flutter_test/flutter_test.dart';
+import 'package:jobradar/src/data/store.dart';
 import 'package:jobradar/src/domain/job.dart';
 import 'package:jobradar/src/domain/tracking.dart';
 import 'package:material_ui/material_ui.dart';
@@ -100,5 +103,15 @@ void main() {
   testWidgets('an unknown id says so', (WidgetTester tester) async {
     await makeApp().start(tester, location: '/job/nothing');
     expect(find.text('This job is not in the saved feed.'), findsOneWidget);
+  });
+
+  testWidgets('a pushed job opens before the feed lists it', (tester) async {
+    final TestApp app = TestApp(server: FakeServer(jobs: <JsonMap>[]));
+    await app.store.write(
+      Keys.pushedJob('helloworld-1'),
+      jsonEncode(jobJson()),
+    );
+    await app.start(tester, location: '/job/helloworld-1');
+    expect(find.text('Junior Java Developer'), findsOneWidget);
   });
 }

@@ -22,10 +22,17 @@ class TestApp {
   late final Store store = Store(db);
 
   /// Pumps the app at [location] with a tall window, so lists are not cut off.
-  Future<void> start(WidgetTester tester, {String location = '/'}) async {
-    tester.view.physicalSize = const Size(1080, 9000);
-    tester.view.devicePixelRatio = 2.5;
-    addTearDown(tester.view.reset);
+  /// On a real device, pass [tallWindow] false to keep the device's own screen.
+  Future<void> start(
+    WidgetTester tester, {
+    String location = '/',
+    bool tallWindow = true,
+  }) async {
+    if (tallWindow) {
+      tester.view.physicalSize = const Size(1080, 9000);
+      tester.view.devicePixelRatio = 2.5;
+      addTearDown(tester.view.reset);
+    }
     await tester.pumpWidget(
       ProviderScope(
         overrides: [

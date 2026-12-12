@@ -25,7 +25,13 @@ abstract final class Keys {
   static const String updateCheckedAt = 'update_checked_at';
   static const String availableUpdate = 'available_update';
 
+  static const String pushSubscribedAt = 'push_subscribed_at';
+  static const String lastPushAt = 'last_push_at';
+
   static String reminded(String jobId) => 'reminded:$jobId';
+
+  /// The job as a push carried it, until the feed lists it.
+  static String pushedJob(String jobId) => 'pushed_job:$jobId';
 }
 
 /// A job held during quiet hours.
@@ -79,6 +85,12 @@ class Store {
 
   Future<void> remove(String key) async {
     await (db.delete(db.keyValueRows)..where((t) => t.key.equals(key))).go();
+  }
+
+  Future<void> removePushedJobs(Iterable<String> jobIds) async {
+    await (db.delete(
+      db.keyValueRows,
+    )..where((t) => t.key.isIn(jobIds.map(Keys.pushedJob)))).go();
   }
 
   Future<DateTime?> readTime(String key) async =>
@@ -245,6 +257,18 @@ class Store {
         ShownRowsCompanion.insert(jobId: jobId, mode: mode, shownAt: now),
         mode: InsertMode.insertOrIgnore,
       );
+
+  /// Like [markShown], but says whether this call was the first. Two isolates can handle the
+  /// same job at once; only the one that claims it may notify.
+  Future<bool> claim(String jobId, String mode, DateTime now) async {
+    final ShownRow? row = await db
+        .into(db.shownRows)
+        .insertReturningOrNull(
+          ShownRowsCompanion.insert(jobId: jobId, mode: mode, shownAt: now),
+          mode: InsertMode.insertOrIgnore,
+        );
+    return row != null;
+  }
 
   Future<void> hold(HeldJob job) => db
       .into(db.heldRows)
