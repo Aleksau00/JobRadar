@@ -1,49 +1,49 @@
 {
- "generated_at": "2026-12-14T08:33:33.254861Z",
- "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/49245142679",
+ "generated_at": "2026-12-14T10:13:17.707187Z",
+ "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/49262439516",
  "schema_version": 1,
  "sources": {
   "ats_companies": {
    "consecutive_failures": 0,
    "items_found": 17,
    "last_error": null,
-   "last_success_at": "2026-12-14T08:33:33.254861Z"
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "grad_beograd": {
    "consecutive_failures": 0,
    "items_found": 32,
    "last_error": null,
-   "last_success_at": "2026-12-14T08:33:33.254861Z"
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "grad_loznica": {
-   "consecutive_failures": 1,
+   "consecutive_failures": 0,
    "items_found": 19,
-   "last_error": "cannot read robots.txt of https://www.loznica.rs: giving up on https://www.loznica.rs/robots.txt after 4 attempts (ConnectTimeout: timed out)",
-   "last_success_at": "2026-12-13T18:56:21.029036Z"
+   "last_error": null,
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "grad_novi_sad": {
    "consecutive_failures": 0,
    "items_found": 22,
    "last_error": null,
-   "last_success_at": "2026-12-14T08:33:33.254861Z"
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "grad_sabac": {
    "consecutive_failures": 0,
    "items_found": 24,
    "last_error": null,
-   "last_success_at": "2026-12-14T08:33:33.254861Z"
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "helloworld": {
    "consecutive_failures": 0,
-   "items_found": 109,
+   "items_found": 113,
    "last_error": null,
-   "last_success_at": "2026-12-14T08:33:33.254861Z"
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "infostud": {
    "consecutive_failures": 0,
    "items_found": 98,
    "last_error": null,
-   "last_success_at": "2026-12-14T08:33:33.254861Z"
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "ite": {
    "consecutive_failures": 0,
@@ -77,9 +77,9 @@
   },
   "nsz_search": {
    "consecutive_failures": 0,
-   "items_found": 380,
+   "items_found": 394,
    "last_error": null,
-   "last_success_at": "2026-12-14T08:33:33.254861Z"
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "page_watch": {
    "consecutive_failures": 1,
@@ -91,12 +91,12 @@
    "consecutive_failures": 0,
    "items_found": 7,
    "last_error": null,
-   "last_success_at": "2026-12-14T08:33:33.254861Z"
+   "last_success_at": "2026-12-14T10:13:17.707187Z"
   },
   "suk": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "items_found": 8,
-   "last_error": null,
+   "last_error": "HTTP 403 for https://www.suk.gov.rs/get-applications",
    "last_success_at": "2026-12-14T08:33:33.254861Z"
   }
  }
