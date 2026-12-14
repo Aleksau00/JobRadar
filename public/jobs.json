@@ -1,6 +1,106 @@
 {
- "generated_at": "2026-12-13T18:56:21.029036Z",
+ "generated_at": "2026-12-14T08:33:33.254861Z",
  "jobs": [
+  {
+   "category": "ops",
+   "deadline": "2027-01-13",
+   "employer": "PRODYNA",
+   "employment_type": null,
+   "first_seen_at": "2026-12-14T08:33:33.254861Z",
+   "id": "helloworld-771104",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
+   "level": "senior",
+   "match_reasons": [
+    "place:beograd",
+    "category:helloworld/sistemska-administracija",
+    "level:senior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": false,
+   "required_years": null,
+   "salary": null,
+   "score": 3.0,
+   "sector": "private",
+   "snippet": "Kompanija PRODYNA raspisuje oglas za poziciju Senior Windows Systems Administrator – Legacy Infrastructure & Cloud Migration.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "771104",
+     "url": "https://www.helloworld.rs/posao/Senior-Windows-Systems-Administrator-Legacy-Infrastructure-Cloud-Migration/PRODYNA/771104"
+    },
+    {
+     "source": "infostud",
+     "source_id": "771104",
+     "url": "https://poslovi.infostud.com/posao/senior-windows-systems-administrator-legacy-infrastructure-cloud-migration/prodyna/771104"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "sql",
+    "azure"
+   ],
+   "tier": "list_only",
+   "title": "Senior Windows Systems Administrator – Legacy Infrastructure & Cloud Migration",
+   "updated_at": "2026-12-14T08:33:33.254861Z",
+   "work_mode": "hybrid"
+  },
+  {
+   "category": "dev",
+   "deadline": "2026-12-29",
+   "employer": "Flying Cargo YU d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-14T08:33:33.254861Z",
+   "id": "helloworld-771122",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
+   "level": "junior",
+   "match_reasons": [
+    "place:beograd",
+    "title:developer",
+    "title:full stack",
+    "title:.net",
+    "category:helloworld/programiranje",
+    "level:junior"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": true,
+   "required_years": null,
+   "salary": null,
+   "score": 9.0,
+   "sector": "private",
+   "snippet": "Kompanija Flying Cargo YU d.o.o. raspisuje oglas za poziciju Senior Full Stack .NET Developer.",
+   "sources": [
+    {
+     "source": "helloworld",
+     "source_id": "771122",
+     "url": "https://www.helloworld.rs/posao/Senior-Full-Stack-.NET-Developer/Flying-Cargo-YU-d.o.o/771122"
+    },
+    {
+     "source": "infostud",
+     "source_id": "771122",
+     "url": "https://poslovi.infostud.com/posao/senior-full-stack-.net-developer/flying-cargo-yu-doo/771122"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "c#",
+    ".net",
+    "javascript",
+    "typescript",
+    "sql",
+    "angular",
+    "android"
+   ],
+   "tier": "core",
+   "title": "Senior Full Stack .NET Developer",
+   "updated_at": "2026-12-14T08:33:33.254861Z",
+   "work_mode": "hybrid"
+  },
   {
    "category": "dev",
    "deadline": null,
@@ -8,7 +108,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-0bffc53d-d4c4-4c66-bfce-87251498c206",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -46,7 +146,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-14e05d18-2678-400b-b3fb-a67f2b08f649",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:unknown",
@@ -83,7 +183,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-45d612c9-4ac5-48a4-befc-44de3c8c8341",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -124,7 +224,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-b5ed55b0-b829-4263-aacb-c05aca736963",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -162,7 +262,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-e4d48886-50a7-411c-8b0d-8319a7209256",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:unknown",
@@ -199,7 +299,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-f08b2378-9942-4cc1-a30d-326604bac361",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -237,7 +337,7 @@
    "employment_type": "fixed_term",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "nsz_poslovi_pdf-1226-125be24765b2",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -275,7 +375,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-data-annotation-specialist-l1-autonomy",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -312,7 +412,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-senior-linux-embedded-software-engineer",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -393,7 +493,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-sr-embedded-software-engineer-power-electronics",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -440,7 +540,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-staff-dev-ops-engineer-commercial-platform",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -479,7 +579,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-staff-product-design-and-industrialization-engineer-pcba",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -517,7 +617,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-staff-software-engineer-imaging-apps",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -647,7 +747,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-767793",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -691,7 +791,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-768714",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -738,7 +838,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-768888",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:novi-sad",
@@ -931,7 +1031,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769057",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "intern",
    "match_reasons": [
     "place:beograd",
@@ -1023,7 +1123,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769229",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1069,7 +1169,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769278",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1115,7 +1215,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769427",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1162,7 +1262,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769441",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1212,7 +1312,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769451",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1260,7 +1360,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769462",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1317,7 +1417,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769542",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1363,7 +1463,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769845",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1410,7 +1510,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769961",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1455,7 +1555,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770008",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "junior",
    "match_reasons": [
     "place:novi-sad",
@@ -1498,7 +1598,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770376",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1546,7 +1646,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770439",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -1592,7 +1692,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770473",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1637,7 +1737,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770626",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:novi-sad",
@@ -1680,7 +1780,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770866",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1723,7 +1823,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-771003",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -1845,7 +1945,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-767730",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1883,7 +1983,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768100",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1925,7 +2025,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768807",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2003,7 +2103,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768844",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2165,7 +2265,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769304",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "intern",
    "match_reasons": [
     "place:beograd",
@@ -2205,7 +2305,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769407",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2244,7 +2344,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769468",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2282,7 +2382,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769498",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2320,7 +2420,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769519",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -2359,7 +2459,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769537",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2398,7 +2498,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769544",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2436,7 +2536,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769948",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2476,7 +2576,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-769964",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:novi-sad",
@@ -2513,7 +2613,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770041",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2555,7 +2655,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770091",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2593,7 +2693,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770116",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2632,7 +2732,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770145",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2673,7 +2773,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770225",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2711,7 +2811,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770295",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2750,7 +2850,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770416",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2788,7 +2888,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770461",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2832,7 +2932,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770464",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2875,7 +2975,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770512",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "junior",
    "match_reasons": [
     "place:novi-sad",
@@ -2914,7 +3014,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770527",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2955,7 +3055,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770550",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2992,7 +3092,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770552",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3031,7 +3131,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770567",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -3074,7 +3174,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770718",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3112,7 +3212,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770763",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3149,7 +3249,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770931",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3187,7 +3287,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-771016",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -3226,7 +3326,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-771045",
-   "last_seen_at": "2026-12-13T18:56:21.029036Z",
+   "last_seen_at": "2026-12-14T08:33:33.254861Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
