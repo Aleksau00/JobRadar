@@ -1,6 +1,47 @@
 {
- "generated_at": "2026-12-19T09:56:16.408786Z",
+ "generated_at": "2026-12-19T15:25:24.899968Z",
  "jobs": [
+  {
+   "category": "dev",
+   "deadline": "2027-01-02",
+   "employer": "Mechatronics Unmanned Systems & Technology Solutions d.o.o.",
+   "employment_type": null,
+   "first_seen_at": "2026-12-19T15:25:24.899968Z",
+   "id": "infostud-771943",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
+   "level": "unknown",
+   "match_reasons": [
+    "place:beograd",
+    "title:embedded",
+    "category:infostud/IT"
+   ],
+   "opportunity_type": "job",
+   "places": [
+    "beograd"
+   ],
+   "pushed": true,
+   "required_years": null,
+   "salary": null,
+   "score": 4.5,
+   "sector": "private",
+   "snippet": "Embedded Systems Engineer - Mechatronics Unmanned Systems & Technology Solutions d.o.o.",
+   "sources": [
+    {
+     "source": "infostud",
+     "source_id": "771943",
+     "url": "https://poslovi.infostud.com/posao/embedded-systems-engineer/mechatronics-unmanned-systems-/771943"
+    }
+   ],
+   "status": "open",
+   "tags": [
+    "python",
+    "c++"
+   ],
+   "tier": "core",
+   "title": "Embedded Systems Engineer",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
+   "work_mode": "unknown"
+  },
   {
    "category": "ops",
    "deadline": "2027-01-02",
@@ -8,7 +49,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-18T16:28:22.822482Z",
    "id": "helloworld-771983",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -86,7 +127,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-18T10:25:54.398023Z",
    "id": "infostud-771911",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -111,11 +152,11 @@
      "url": "https://poslovi.infostud.com/posao/senior-data-engineer/our-hr-fabrika-doo/771911"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "list_only",
    "title": "Senior Data Engineer",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "hybrid"
   },
   {
@@ -125,7 +166,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-18T08:43:26.829386Z",
    "id": "helloworld-771877",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "intern",
    "match_reasons": [
     "place:beograd",
@@ -168,7 +209,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-16T15:14:05.594565Z",
    "id": "helloworld-771641",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -211,7 +252,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-16T15:14:05.594565Z",
    "id": "infostud-771645",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -234,11 +275,11 @@
      "url": "https://poslovi.infostud.com/posao/it-specialist/phiacademy-doo/771645"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "possible",
    "title": "IT Specialist",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -248,7 +289,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-16T15:14:05.594565Z",
    "id": "infostud-771665",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -287,7 +328,7 @@
    "employment_type": "fixed_term",
    "first_seen_at": "2026-12-16T09:57:30.342168Z",
    "id": "nsz_search-105387",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:novi-sad",
@@ -326,7 +367,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-16T01:29:20.775642Z",
    "id": "infostud-771366",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -356,11 +397,11 @@
      "url": "https://poslovi.infostud.com/posao/tehnicar-za-odrzavanje-hardvera-i-softvera/gradjevinski-fakultet-univerzi/771366"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "Tehničar za održavanje hardvera i softvera",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -370,7 +411,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-15T16:13:43.390442Z",
    "id": "helloworld-771483",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -416,7 +457,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-15T16:13:43.390442Z",
    "id": "infostud-771390",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -442,11 +483,11 @@
      "url": "https://poslovi.infostud.com/posao/test-engineer-junior-mid-level/visaris-doo/771390"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "Test Engineer (Junior-Mid Level)",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -456,7 +497,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-15T16:13:43.390442Z",
    "id": "infostud-771395",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -479,11 +520,11 @@
      "url": "https://poslovi.infostud.com/posao/game-artist-game-studio/pollard-digital-solutions/771395"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "possible",
    "title": "Game Artist - Game Studio",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "hybrid"
   },
   {
@@ -493,7 +534,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-15T16:13:43.390442Z",
    "id": "infostud-771434",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -537,7 +578,7 @@
    "employment_type": "substitute",
    "first_seen_at": "2026-12-15T16:13:43.390442Z",
    "id": "nsz_poslovi_pdf-1227-df08d6bf2cd7",
-   "last_seen_at": "2026-12-19T08:30:51.874773Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:sabac",
@@ -575,7 +616,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-15T05:35:00.094229Z",
    "id": "infostud-771247",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -599,11 +640,11 @@
      "url": "https://poslovi.infostud.com/posao/customer-support-agent-german-speaker/ncr-voyix/771247"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "Customer Support Agent - German speaker",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "hybrid"
   },
   {
@@ -613,7 +654,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-14T10:13:17.707187Z",
    "id": "infostud-771194",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -643,11 +684,11 @@
      "url": "https://poslovi.infostud.com/posao/it-system-administrator/skill-vision/771194"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "IT System Administrator",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -657,7 +698,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-14T08:33:33.254861Z",
    "id": "helloworld-771104",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -703,7 +744,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-14T08:33:33.254861Z",
    "id": "helloworld-771122",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -757,7 +798,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-0bffc53d-d4c4-4c66-bfce-87251498c206",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -795,7 +836,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-14e05d18-2678-400b-b3fb-a67f2b08f649",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:unknown",
@@ -832,7 +873,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-45d612c9-4ac5-48a4-befc-44de3c8c8341",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -873,7 +914,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-b5ed55b0-b829-4263-aacb-c05aca736963",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -911,7 +952,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-e4d48886-50a7-411c-8b0d-8319a7209256",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:unknown",
@@ -948,7 +989,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-f08b2378-9942-4cc1-a30d-326604bac361",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -986,7 +1027,7 @@
    "employment_type": "fixed_term",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "nsz_poslovi_pdf-1226-125be24765b2",
-   "last_seen_at": "2026-12-19T08:30:51.874773Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -1061,7 +1102,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-senior-linux-embedded-software-engineer",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1142,7 +1183,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-sr-embedded-software-engineer-power-electronics",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1189,7 +1230,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-staff-dev-ops-engineer-commercial-platform",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1228,7 +1269,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-staff-product-design-and-industrialization-engineer-pcba",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1266,7 +1307,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-staff-software-engineer-imaging-apps",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1396,7 +1437,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-767793",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1440,7 +1481,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-768714",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1532,155 +1573,13 @@
    "work_mode": "hybrid"
   },
   {
-   "category": "ops",
-   "deadline": "2026-12-11",
-   "employer": "Hyperoptic Ltd",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "helloworld-768963",
-   "last_seen_at": "2026-12-11T20:47:11.994231Z",
-   "level": "senior",
-   "match_reasons": [
-    "place:beograd",
-    "category:helloworld/sistemska-administracija",
-    "level:senior"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 3.0,
-   "sector": "private",
-   "snippet": "Kompanija Hyperoptic Ltd raspisuje oglas za poziciju Configuration Manager.",
-   "sources": [
-    {
-     "source": "helloworld",
-     "source_id": "768963",
-     "url": "https://www.helloworld.rs/posao/Configuration-Manager/Hyperoptic-Ltd/768963"
-    },
-    {
-     "source": "infostud",
-     "source_id": "768963",
-     "url": "https://poslovi.infostud.com/posao/configuration-manager/hyperoptic-ltd/768963"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "list_only",
-   "title": "Configuration Manager",
-   "updated_at": "2026-12-12T10:15:56.677586Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": "dev",
-   "deadline": "2026-12-11",
-   "employer": "Ogranak Frankfurt School Solutions GmbH",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "helloworld-769000",
-   "last_seen_at": "2026-12-11T20:47:11.994231Z",
-   "level": "medior",
-   "match_reasons": [
-    "place:novi-sad",
-    "title:developer",
-    "title:full stack",
-    "category:helloworld/programiranje",
-    "level:intermediate"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "novi-sad"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 9.0,
-   "sector": "private",
-   "snippet": "Kompanija Ogranak Frankfurt School Solutions GmbH raspisuje oglas za poziciju Full Stack Developer.",
-   "sources": [
-    {
-     "source": "helloworld",
-     "source_id": "769000",
-     "url": "https://www.helloworld.rs/posao/Full-Stack-Developer/Ogranak-Frankfurt-School-Solutions-GmbH/769000"
-    },
-    {
-     "source": "infostud",
-     "source_id": "769000",
-     "url": "https://poslovi.infostud.com/posao/full-stack-developer/ogranak-frankfurt-school-solut/769000"
-    }
-   ],
-   "status": "closed",
-   "tags": [
-    "javascript",
-    "typescript",
-    "python",
-    "sql",
-    "aws",
-    "azure",
-    "flutter"
-   ],
-   "tier": "stretch",
-   "title": "Full Stack Developer",
-   "updated_at": "2026-12-12T10:15:56.677586Z",
-   "work_mode": "hybrid"
-  },
-  {
-   "category": "dev",
-   "deadline": "2026-12-11",
-   "employer": "AdmiralBet",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "helloworld-769035",
-   "last_seen_at": "2026-12-11T20:47:11.994231Z",
-   "level": "medior",
-   "match_reasons": [
-    "place:beograd",
-    "title:data engineer",
-    "category:helloworld/programiranje",
-    "level:intermediate"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 6.0,
-   "sector": "private",
-   "snippet": "Kompanija AdmiralBet raspisuje oglas za poziciju Data Engineer (ETL/ELT) .",
-   "sources": [
-    {
-     "source": "helloworld",
-     "source_id": "769035",
-     "url": "https://www.helloworld.rs/posao/Data-Engineer-ETLELT/AdmiralBet/769035"
-    },
-    {
-     "source": "infostud",
-     "source_id": "769035",
-     "url": "https://poslovi.infostud.com/posao/data-engineer-etl-elt/admiralbet/769035"
-    }
-   ],
-   "status": "closed",
-   "tags": [
-    "sql"
-   ],
-   "tier": "stretch",
-   "title": "Data Engineer (ETL/ELT)",
-   "updated_at": "2026-12-12T10:15:56.677586Z",
-   "work_mode": "unknown"
-  },
-  {
    "category": "dev",
    "deadline": "2026-12-27",
    "employer": "eKapija.com d.o.o.",
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769057",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "intern",
    "match_reasons": [
     "place:beograd",
@@ -2159,7 +2058,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769961",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -2204,7 +2103,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770008",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "junior",
    "match_reasons": [
     "place:novi-sad",
@@ -2247,7 +2146,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770376",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -2295,7 +2194,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770439",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -2341,7 +2240,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770473",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -2386,7 +2285,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770626",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:novi-sad",
@@ -2429,7 +2328,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770866",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -2472,7 +2371,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-771003",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -2632,7 +2531,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768100",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2658,13 +2557,13 @@
      "url": "https://poslovi.infostud.com/posao/level-2-support-engineer-french-speaker/ncr-voyix/768100"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [
     "linux"
    ],
    "tier": "core",
    "title": "Level 2 Support Engineer (French speaker)",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "hybrid"
   },
   {
@@ -2674,7 +2573,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768807",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2698,52 +2597,12 @@
      "url": "https://poslovi.infostud.com/posao/customer-support-agent-portuguese-speaker/ncr-voyix/768807"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "Customer Support Agent - Portuguese speaker",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "hybrid"
-  },
-  {
-   "category": "ops",
-   "deadline": "2026-12-11",
-   "employer": "Umbrella corporation ltd d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-768819",
-   "last_seen_at": "2026-12-11T20:47:11.994231Z",
-   "level": "unknown",
-   "match_reasons": [
-    "place:beograd",
-    "category:infostud/tag/Podrška"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 1.5,
-   "sector": "private",
-   "snippet": "Analitičar poslovnih podataka - Umbrella corporation ltd d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "768819",
-     "url": "https://poslovi.infostud.com/posao/analiticar-poslovnih-podataka/umbrella-corporation-ltd-doo/768819"
-    }
-   ],
-   "status": "closed",
-   "tags": [
-    "python",
-    "sql"
-   ],
-   "tier": "possible",
-   "title": "Analitičar poslovnih podataka",
-   "updated_at": "2026-12-12T10:15:56.677586Z",
-   "work_mode": "unknown"
   },
   {
    "category": "dev",
@@ -2752,7 +2611,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-768844",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2781,130 +2640,6 @@
    "tier": "core",
    "title": "Conversational AI Engineer",
    "updated_at": "2026-12-11T19:36:18.342861Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": "ops",
-   "deadline": "2026-12-11",
-   "employer": "M Plus Serbia d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-768979",
-   "last_seen_at": "2026-12-11T20:47:11.994231Z",
-   "level": "unknown",
-   "match_reasons": [
-    "place:beograd",
-    "category:infostud/IT",
-    "category:infostud/tag/Podrška"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 3.0,
-   "sector": "private",
-   "snippet": "Service Operations Analyst (Maternity Cover) - M Plus Serbia d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "768979",
-     "url": "https://poslovi.infostud.com/posao/service-operations-analyst-maternity-cover/m-plus-serbia-doo/768979"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "core",
-   "title": "Service Operations Analyst (Maternity Cover)",
-   "updated_at": "2026-12-12T10:15:56.677586Z",
-   "work_mode": "hybrid"
-  },
-  {
-   "category": "ops",
-   "deadline": "2026-12-11",
-   "employer": "GRAWE osiguranje a.d.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-769022",
-   "last_seen_at": "2026-12-11T20:47:11.994231Z",
-   "level": "unknown",
-   "match_reasons": [
-    "place:beograd",
-    "title:sistem administrator",
-    "category:infostud/IT"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 4.5,
-   "sector": "private",
-   "snippet": "Sistem administrator - GRAWE osiguranje a.d.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "769022",
-     "url": "https://poslovi.infostud.com/posao/sistem-administrator/grawe-osiguranje-ado/769022"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "core",
-   "title": "Sistem administrator",
-   "updated_at": "2026-12-12T10:15:56.677586Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": "dev",
-   "deadline": "2026-12-11",
-   "employer": "CETIN d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-769092",
-   "last_seen_at": "2026-12-11T20:47:11.994231Z",
-   "level": "senior",
-   "match_reasons": [
-    "place:beograd",
-    "title:developer",
-    "title:full stack",
-    "title:web developer",
-    "category:infostud/IT",
-    "level:senior"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 7.5,
-   "sector": "private",
-   "snippet": "Senior Full Stack Web Developer - CETIN d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "769092",
-     "url": "https://poslovi.infostud.com/posao/senior-full-stack-web-developer/cetin-doo/769092"
-    }
-   ],
-   "status": "closed",
-   "tags": [
-    "javascript",
-    "php",
-    "sql",
-    "vue",
-    "docker",
-    "linux"
-   ],
-   "tier": "list_only",
-   "title": "Senior Full Stack Web Developer",
-   "updated_at": "2026-12-12T10:15:56.677586Z",
    "work_mode": "unknown"
   },
   {
@@ -3262,7 +2997,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770041",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3286,7 +3021,7 @@
      "url": "https://poslovi.infostud.com/posao/data-ai-specialist/contrimo-consulting-innovation/770041"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [
     "python",
     "sql",
@@ -3294,7 +3029,7 @@
    ],
    "tier": "core",
    "title": "Data & AI Specialist",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "hybrid"
   },
   {
@@ -3304,7 +3039,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770091",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -3328,11 +3063,11 @@
      "url": "https://poslovi.infostud.com/posao/head-of-it/stakelogic/770091"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "list_only",
    "title": "Head of IT",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3422,7 +3157,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770225",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3446,11 +3181,11 @@
      "url": "https://poslovi.infostud.com/posao/gmp-digitalization-consultant/drim-systems/770225"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "GMP & Digitalization Consultant",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3460,7 +3195,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770295",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3485,11 +3220,11 @@
      "url": "https://poslovi.infostud.com/posao/inzenjer-tehnicke-podrske/city-facility-doo/770295"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "Inženjer tehničke podrške",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3499,7 +3234,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770416",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3523,11 +3258,11 @@
      "url": "https://poslovi.infostud.com/posao/it-tehnicar/jeep-commerce/770416"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "IT tehničar",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3537,7 +3272,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770461",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3567,11 +3302,11 @@
      "url": "https://poslovi.infostud.com/posao/it-tehnicar-za-racunarske-i-sigurnosne-sisteme/cloud-solutions-doo/770461"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "IT tehničar za računarske i sigurnosne sisteme",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3581,7 +3316,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770464",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3610,11 +3345,11 @@
      "url": "https://poslovi.infostud.com/posao/sistemski-inzenjer-za-it-i-integraciju-tehnickih-sistema/cloud-solutions-doo/770464"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "possible",
    "title": "Sistemski inženjer za IT i integraciju tehničkih sistema",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3624,7 +3359,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770512",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "junior",
    "match_reasons": [
     "place:novi-sad",
@@ -3649,11 +3384,11 @@
      "url": "https://poslovi.infostud.com/posao/junior-business-analyst-product-qa-ai-resenja/positive-doo/770512"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "Junior Business Analyst - Product QA (AI rešenja)",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "hybrid"
   },
   {
@@ -3663,7 +3398,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770527",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3690,11 +3425,11 @@
      "url": "https://poslovi.infostud.com/posao/specijalista-za-podrsku-testiranje-i-izvestavanje-u-platnom-prometu-qa-application-support/vip-sistem-doo/770527"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "core",
    "title": "Specijalista za podršku, testiranje i izveštavanje u platnom prometu (QA / Application Support)",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3704,7 +3439,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770550",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3741,7 +3476,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770552",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3780,7 +3515,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770567",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -3804,7 +3539,7 @@
      "url": "https://poslovi.infostud.com/posao/technical-product-manager-mobile-remote/ats-research-doo/770567"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [
     "typescript",
     "react",
@@ -3813,7 +3548,7 @@
    ],
    "tier": "list_only",
    "title": "Technical Product Manager (Mobile) - Remote",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3861,7 +3596,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770763",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3884,11 +3619,11 @@
      "url": "https://poslovi.infostud.com/posao/seo-geo-specialist/empinity-doo/770763"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "possible",
    "title": "SEO & GEO Specialist",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "hybrid"
   },
   {
@@ -3898,7 +3633,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770931",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -3922,11 +3657,11 @@
      "url": "https://poslovi.infostud.com/posao/information-systems-analyst-core-financial-operations/afi-management-doo/770931"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "adjacent",
    "title": "Information Systems Analyst - Core Financial Operations",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3936,7 +3671,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-771016",
-   "last_seen_at": "2026-12-18T10:25:54.398023Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -3961,11 +3696,11 @@
      "url": "https://poslovi.infostud.com/posao/software-delivery-manager-telecom-business-systems/orion-telekom-doo/771016"
     }
    ],
-   "status": "closed",
+   "status": "open",
    "tags": [],
    "tier": "list_only",
    "title": "Software Delivery Manager - Telecom Business Systems",
-   "updated_at": "2026-12-19T00:14:10.011710Z",
+   "updated_at": "2026-12-19T15:25:24.899968Z",
    "work_mode": "unknown"
   },
   {
@@ -3975,7 +3710,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-771045",
-   "last_seen_at": "2026-12-19T09:56:16.408786Z",
+   "last_seen_at": "2026-12-19T15:25:24.899968Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
