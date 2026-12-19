@@ -1,49 +1,49 @@
 {
- "generated_at": "2026-12-19T15:25:24.899968Z",
- "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/50504641492",
+ "generated_at": "2026-12-19T19:14:55.767207Z",
+ "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/50528454711",
  "schema_version": 1,
  "sources": {
   "ats_companies": {
    "consecutive_failures": 0,
    "items_found": 15,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "grad_beograd": {
    "consecutive_failures": 0,
    "items_found": 32,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "grad_loznica": {
    "consecutive_failures": 0,
    "items_found": 19,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "grad_novi_sad": {
    "consecutive_failures": 0,
    "items_found": 22,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "grad_sabac": {
    "consecutive_failures": 0,
    "items_found": 25,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "helloworld": {
    "consecutive_failures": 0,
    "items_found": 111,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "infostud": {
    "consecutive_failures": 0,
    "items_found": 85,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "ite": {
    "consecutive_failures": 0,
@@ -67,7 +67,7 @@
    "consecutive_failures": 0,
    "items_found": 52,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "nsz_programmes": {
    "consecutive_failures": 0,
@@ -79,7 +79,7 @@
    "consecutive_failures": 0,
    "items_found": 385,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "page_watch": {
    "consecutive_failures": 12,
@@ -91,13 +91,13 @@
    "consecutive_failures": 0,
    "items_found": 5,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   },
   "suk": {
    "consecutive_failures": 0,
    "items_found": 5,
    "last_error": null,
-   "last_success_at": "2026-12-19T15:25:24.899968Z"
+   "last_success_at": "2026-12-19T19:14:55.767207Z"
   }
  }
 }
