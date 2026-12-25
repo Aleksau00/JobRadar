@@ -11,7 +11,7 @@
     "employment_type": "full_time",
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "ats_companies-lever-symphony-0bffc53d-d4c4-4c66-bfce-87251498c206",
-    "last_seen_at": "2026-12-25T11:02:25.835328Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:unknown",
@@ -62,7 +62,7 @@
     "employment_type": "full_time",
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "ats_companies-lever-symphony-14e05d18-2678-400b-b3fb-a67f2b08f649",
-    "last_seen_at": "2026-12-25T11:02:25.835328Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:unknown",
@@ -112,7 +112,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "ats_companies-lever-symphony-45d612c9-4ac5-48a4-befc-44de3c8c8341",
-    "last_seen_at": "2026-12-25T11:02:25.835328Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:unknown",
@@ -166,7 +166,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "ats_companies-lever-symphony-b5ed55b0-b829-4263-aacb-c05aca736963",
-    "last_seen_at": "2026-12-25T11:02:25.835328Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:unknown",
@@ -217,7 +217,7 @@
     "employment_type": "full_time",
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "ats_companies-lever-symphony-e4d48886-50a7-411c-8b0d-8319a7209256",
-    "last_seen_at": "2026-12-25T11:02:25.835328Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:unknown",
@@ -267,7 +267,7 @@
     "employment_type": "full_time",
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "ats_companies-lever-symphony-f08b2378-9942-4cc1-a30d-326604bac361",
-    "last_seen_at": "2026-12-25T11:02:25.835328Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:unknown",
@@ -493,7 +493,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "helloworld-768714",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -803,7 +803,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "helloworld-769057",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "intern",
     "match_reasons": [
      "place:beograd",
@@ -1423,7 +1423,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "helloworld-769961",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "medior",
     "match_reasons": [
      "place:beograd",
@@ -1601,7 +1601,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "helloworld-770439",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "junior",
     "match_reasons": [
      "place:beograd",
@@ -1651,17 +1651,17 @@
    "push_pending": false
   },
   "helloworld-770473": {
-   "closed_at": "2026-12-24T02:55:26.405983Z",
+   "closed_at": null,
    "first_run_seed": true,
    "fuzzy_key": "linux cloud sysops engineer|get global engineering technologies",
    "job": {
     "category": "ops",
-    "deadline": "2026-12-23",
+    "deadline": "2027-01-09",
     "employer": "GET - Global Engineering Technologies",
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "helloworld-770473",
-    "last_seen_at": "2026-12-23T22:50:09.957778Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "medior",
     "match_reasons": [
      "place:beograd",
@@ -1688,23 +1688,34 @@
       "source": "infostud",
       "source_id": "770473",
       "url": "https://poslovi.infostud.com/posao/linux-cloud-sysops-engineer/get-global-engineering-technol/770473"
+     },
+     {
+      "source": "helloworld",
+      "source_id": "772734",
+      "url": "https://www.helloworld.rs/posao/Linux-Cloud-SysOps-Engineer/GET-Global-Engineering-Technologies/772734"
+     },
+     {
+      "source": "infostud",
+      "source_id": "772734",
+      "url": "https://poslovi.infostud.com/posao/linux-cloud-sysops-engineer/get-global-engineering-technol/772734"
      }
     ],
-    "status": "closed",
+    "status": "open",
     "tags": [
      "linux"
     ],
     "tier": "stretch",
     "title": "Linux & Cloud SysOps Engineer",
-    "updated_at": "2026-12-24T02:55:26.405983Z",
+    "updated_at": "2026-12-25T17:54:24.246043Z",
     "work_mode": "hybrid"
    },
    "keys": [
-    "hwis:770473"
+    "hwis:770473",
+    "hwis:772734"
    ],
    "missed_runs": {
-    "helloworld": 1,
-    "infostud": 1
+    "helloworld": 0,
+    "infostud": 0
    },
    "published": "2026-12-08",
    "push_pending": false
@@ -1777,7 +1788,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "helloworld-770866",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "medior",
     "match_reasons": [
      "place:beograd",
@@ -1834,7 +1845,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "helloworld-771003",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "junior",
     "match_reasons": [
      "place:beograd",
@@ -1894,7 +1905,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-14T08:33:33.254861Z",
     "id": "helloworld-771104",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -1954,7 +1965,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-14T08:33:33.254861Z",
     "id": "helloworld-771122",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "junior",
     "match_reasons": [
      "place:beograd",
@@ -2022,7 +2033,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-15T16:13:43.390442Z",
     "id": "helloworld-771483",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "medior",
     "match_reasons": [
      "place:beograd",
@@ -2082,7 +2093,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-16T15:14:05.594565Z",
     "id": "helloworld-771641",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "medior",
     "match_reasons": [
      "place:beograd",
@@ -2139,7 +2150,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-18T08:43:26.829386Z",
     "id": "helloworld-771877",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "intern",
     "match_reasons": [
      "place:beograd",
@@ -2195,7 +2206,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-18T16:28:22.822482Z",
     "id": "helloworld-771983",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -2249,7 +2260,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-22T18:10:06.185438Z",
     "id": "helloworld-772305",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "junior",
     "match_reasons": [
      "place:beograd",
@@ -2296,6 +2307,66 @@
     "infostud": 0
    },
    "published": "2026-12-22",
+   "push_pending": false
+  },
+  "helloworld-772668": {
+   "closed_at": null,
+   "first_run_seed": false,
+   "fuzzy_key": "devops inzenjer|otp banka srbija",
+   "job": {
+    "category": "ops",
+    "deadline": "2027-01-09",
+    "employer": "OTP banka Srbija",
+    "employment_type": null,
+    "first_seen_at": "2026-12-25T17:54:24.246043Z",
+    "id": "helloworld-772668",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
+    "level": "medior",
+    "match_reasons": [
+     "place:beograd",
+     "place:novi-sad",
+     "title:devops",
+     "category:helloworld/sistemska-administracija",
+     "level:intermediate"
+    ],
+    "opportunity_type": "job",
+    "places": [
+     "beograd",
+     "novi-sad"
+    ],
+    "pushed": true,
+    "required_years": null,
+    "salary": null,
+    "score": 6.0,
+    "sector": "private",
+    "snippet": "Kompanija OTP banka Srbija raspisuje oglas za poziciju DevOps inženjer.",
+    "sources": [
+     {
+      "source": "helloworld",
+      "source_id": "772668",
+      "url": "https://www.helloworld.rs/posao/DevOps-inzenjer/OTP-banka-Srbija/772668"
+     },
+     {
+      "source": "infostud",
+      "source_id": "772668",
+      "url": "https://poslovi.infostud.com/posao/devops-inzenjer/otp-banka-srbija/772668"
+     }
+    ],
+    "status": "open",
+    "tags": [],
+    "tier": "stretch",
+    "title": "DevOps inženjer",
+    "updated_at": "2026-12-25T17:54:24.246043Z",
+    "work_mode": "hybrid"
+   },
+   "keys": [
+    "hwis:772668"
+   ],
+   "missed_runs": {
+    "helloworld": 0,
+    "infostud": 0
+   },
+   "published": "2026-12-25",
    "push_pending": false
   },
   "infostud-766741": {
@@ -2517,7 +2588,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "infostud-768807",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -2621,7 +2692,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "infostud-768844",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -3512,7 +3583,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "infostud-770225",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4094,7 +4165,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "infostud-770763",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4144,7 +4215,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "infostud-770931",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4195,7 +4266,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "infostud-771016",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -4247,7 +4318,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T19:36:18.342861Z",
     "id": "infostud-771045",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4298,7 +4369,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-14T10:13:17.707187Z",
     "id": "infostud-771194",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4355,7 +4426,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-15T05:35:00.094229Z",
     "id": "infostud-771247",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4406,7 +4477,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-16T01:29:20.775642Z",
     "id": "infostud-771366",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4463,7 +4534,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-15T16:13:43.390442Z",
     "id": "infostud-771390",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "junior",
     "match_reasons": [
      "place:beograd",
@@ -4566,7 +4637,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-15T16:13:43.390442Z",
     "id": "infostud-771434",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4709,7 +4780,7 @@
     "hwis:771665"
    ],
    "missed_runs": {
-    "infostud": 0
+    "infostud": 1
    },
    "published": "2026-12-16",
    "push_pending": false
@@ -4775,7 +4846,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-18T10:25:54.398023Z",
     "id": "infostud-771911",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -4827,7 +4898,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-19T15:25:24.899968Z",
     "id": "infostud-771943",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4881,7 +4952,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-21T11:38:49.186795Z",
     "id": "infostud-772062",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:novi-sad",
@@ -4931,7 +5002,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-22T23:29:04.187241Z",
     "id": "infostud-772132",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -4988,7 +5059,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-25T02:45:26.655376Z",
     "id": "infostud-772153",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:novi-sad",
@@ -5043,7 +5114,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-22T18:10:06.185438Z",
     "id": "infostud-772336",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -5098,7 +5169,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-23T10:51:01.824114Z",
     "id": "infostud-772349",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -5152,7 +5223,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-24T10:54:18.142674Z",
     "id": "infostud-772565",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -5202,7 +5273,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-25T11:02:25.835328Z",
     "id": "infostud-772618",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -5259,7 +5330,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-25T11:02:25.835328Z",
     "id": "infostud-772653",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -5319,7 +5390,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-25T11:02:25.835328Z",
     "id": "infostud-772656",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -5376,7 +5447,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-25T11:02:25.835328Z",
     "id": "infostud-772681",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:beograd",
@@ -5429,7 +5500,7 @@
     "employment_type": "fixed_term",
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "nsz_poslovi_pdf-1226-125be24765b2",
-    "last_seen_at": "2026-12-25T11:02:25.835328Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "junior",
     "match_reasons": [
      "place:beograd",
@@ -5480,7 +5551,7 @@
     "employment_type": "substitute",
     "first_seen_at": "2026-12-15T16:13:43.390442Z",
     "id": "nsz_poslovi_pdf-1227-df08d6bf2cd7",
-    "last_seen_at": "2026-12-25T11:02:25.835328Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "unknown",
     "match_reasons": [
      "place:sabac",
@@ -5633,7 +5704,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-22T18:10:06.185438Z",
     "id": "startit-senior-cloud-security-engineer-devsecops",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -5687,7 +5758,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-22T18:10:06.185438Z",
     "id": "startit-senior-devops-engineer-2",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -5739,7 +5810,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "startit-senior-linux-embedded-software-engineer",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -5794,7 +5865,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-21T20:57:59.307458Z",
     "id": "startit-senior-product-manager-infotainment-software",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -6061,7 +6132,7 @@
     "employment_type": null,
     "first_seen_at": "2026-12-11T20:47:11.994231Z",
     "id": "startit-staff-software-engineer-imaging-apps",
-    "last_seen_at": "2026-12-25T11:25:38.362039Z",
+    "last_seen_at": "2026-12-25T17:54:24.246043Z",
     "level": "senior",
     "match_reasons": [
      "place:beograd",
@@ -6132,7 +6203,8 @@
   "infostud-772153",
   "infostud-772681",
   "infostud-772618",
-  "infostud-772656"
+  "infostud-772656",
+  "helloworld-772668"
  ],
  "schema_version": 1,
  "seen_keys": {
@@ -6235,7 +6307,9 @@
   "hwis:772618": "2026-12-25T11:02:25.835328Z",
   "hwis:772653": "2026-12-25T11:02:25.835328Z",
   "hwis:772656": "2026-12-25T11:02:25.835328Z",
+  "hwis:772668": "2026-12-25T17:54:24.246043Z",
   "hwis:772681": "2026-12-25T11:02:25.835328Z",
+  "hwis:772734": "2026-12-25T17:54:24.246043Z",
   "nsz_poslovi_pdf:1226-125be24765b2": "2026-12-11T20:47:11.994231Z",
   "nsz_poslovi_pdf:1227-df08d6bf2cd7": "2026-12-15T16:13:43.390442Z",
   "nsz_search:105387": "2026-12-16T09:57:30.342168Z",
@@ -6258,9 +6332,9 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 15,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     16,
     16,
@@ -6277,6 +6351,7 @@
     17,
     16,
     16,
+    15,
     15,
     15,
     15,
@@ -6327,10 +6402,11 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 32,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
+    32,
     32,
     32,
     32,
@@ -6396,9 +6472,9 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 20,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     19,
     19,
@@ -6445,6 +6521,7 @@
     19,
     19,
     19,
+    20,
     20,
     20,
     20,
@@ -6457,10 +6534,11 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 22,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
+    22,
     22,
     22,
     22,
@@ -6526,9 +6604,9 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 25,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     24,
     24,
@@ -6586,6 +6664,7 @@
     25,
     25,
     25,
+    25,
     25
    ]
   },
@@ -6594,10 +6673,10 @@
    "failure_alerted": false,
    "initialised": true,
    "issue_number": null,
-   "items_found": 114,
-   "last_attempt_at": "2026-12-25T11:25:38.362039Z",
+   "items_found": 120,
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:25:38.362039Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     113,
     113,
@@ -6662,7 +6741,8 @@
     115,
     114,
     114,
-    114
+    114,
+    120
    ]
   },
   "infostud": {
@@ -6670,10 +6750,10 @@
    "failure_alerted": false,
    "initialised": true,
    "issue_number": null,
-   "items_found": 70,
-   "last_attempt_at": "2026-12-25T11:25:38.362039Z",
+   "items_found": 69,
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:25:38.362039Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     114,
     114,
@@ -6738,7 +6818,8 @@
     69,
     66,
     70,
-    70
+    70,
+    69
    ]
   },
   "ite": {
@@ -6747,10 +6828,11 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 31,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
+    31,
     31,
     31,
     31,
@@ -6796,10 +6878,11 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 10,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
+    10,
     10,
     10,
     10,
@@ -6831,12 +6914,12 @@
    ]
   },
   "moja_prva_plata": {
-   "consecutive_failures": 29,
+   "consecutive_failures": 30,
    "failure_alerted": true,
    "initialised": true,
    "issue_number": 6,
    "items_found": 0,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": "HTTP 404 for https://mojaprvaplata.euprava.gov.rs/pozicije",
    "last_success_at": "2026-12-15T05:35:00.094229Z",
    "recent_counts": [
@@ -6855,9 +6938,9 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 59,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     63,
     63,
@@ -6898,6 +6981,7 @@
     52,
     52,
     52,
+    59,
     59,
     59,
     59,
@@ -6918,10 +7002,11 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 0,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
+    0,
     0,
     0,
     0,
@@ -6966,10 +7051,10 @@
    "failure_alerted": false,
    "initialised": true,
    "issue_number": null,
-   "items_found": 338,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "items_found": 352,
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     435,
     435,
@@ -7028,16 +7113,17 @@
     368,
     368,
     331,
-    338
+    338,
+    352
    ]
   },
   "page_watch": {
-   "consecutive_failures": 29,
+   "consecutive_failures": 30,
    "failure_alerted": true,
    "initialised": true,
    "issue_number": 7,
    "items_found": 0,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": "HTTP 404 for https://mojaprvaplata.euprava.gov.rs/o-programu",
    "last_success_at": "2026-12-15T05:35:00.094229Z",
    "recent_counts": [
@@ -7056,9 +7142,9 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 5,
-   "last_attempt_at": "2026-12-25T11:25:38.362039Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:25:38.362039Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     8,
     8,
@@ -7109,6 +7195,7 @@
     5,
     5,
     7,
+    5,
     5,
     5,
     5,
@@ -7131,9 +7218,9 @@
    "initialised": true,
    "issue_number": null,
    "items_found": 6,
-   "last_attempt_at": "2026-12-25T11:02:25.835328Z",
+   "last_attempt_at": "2026-12-25T17:54:24.246043Z",
    "last_error": null,
-   "last_success_at": "2026-12-25T11:02:25.835328Z",
+   "last_success_at": "2026-12-25T17:54:24.246043Z",
    "recent_counts": [
     8,
     8,
@@ -7185,6 +7272,7 @@
     9,
     9,
     9,
+    6,
     6,
     6
    ]
