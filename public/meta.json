@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T11:13:42.087669Z",
- "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/52738101132",
+ "generated_at": "2026-12-30T11:40:22.272245Z",
+ "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/52742317983",
  "schema_version": 1,
  "sources": {
   "ats_companies": {
@@ -37,13 +37,13 @@
    "consecutive_failures": 0,
    "items_found": 119,
    "last_error": null,
-   "last_success_at": "2026-12-30T11:13:42.087669Z"
+   "last_success_at": "2026-12-30T11:40:22.272245Z"
   },
   "infostud": {
    "consecutive_failures": 0,
    "items_found": 60,
    "last_error": null,
-   "last_success_at": "2026-12-30T11:13:42.087669Z"
+   "last_success_at": "2026-12-30T11:40:22.272245Z"
   },
   "ite": {
    "consecutive_failures": 0,
@@ -91,7 +91,7 @@
    "consecutive_failures": 0,
    "items_found": 5,
    "last_error": null,
-   "last_success_at": "2026-12-30T11:13:42.087669Z"
+   "last_success_at": "2026-12-30T11:40:22.272245Z"
   },
   "suk": {
    "consecutive_failures": 0,
