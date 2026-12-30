@@ -1,49 +1,49 @@
 {
- "generated_at": "2026-12-29T20:21:12.333495Z",
- "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/52605749063",
+ "generated_at": "2026-12-30T01:29:49.902819Z",
+ "run_url": "https://github.com/Aleksau00/JobRadar/actions/runs/52654843216",
  "schema_version": 1,
  "sources": {
   "ats_companies": {
    "consecutive_failures": 0,
    "items_found": 15,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "grad_beograd": {
    "consecutive_failures": 0,
    "items_found": 32,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "grad_loznica": {
    "consecutive_failures": 0,
    "items_found": 20,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "grad_novi_sad": {
    "consecutive_failures": 0,
    "items_found": 22,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "grad_sabac": {
    "consecutive_failures": 0,
    "items_found": 25,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "helloworld": {
    "consecutive_failures": 0,
-   "items_found": 118,
+   "items_found": 117,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "infostud": {
    "consecutive_failures": 0,
-   "items_found": 62,
+   "items_found": 60,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "ite": {
    "consecutive_failures": 0,
@@ -67,7 +67,7 @@
    "consecutive_failures": 0,
    "items_found": 59,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "nsz_programmes": {
    "consecutive_failures": 0,
@@ -77,9 +77,9 @@
   },
   "nsz_search": {
    "consecutive_failures": 0,
-   "items_found": 335,
+   "items_found": 323,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "page_watch": {
    "consecutive_failures": 41,
@@ -91,13 +91,13 @@
    "consecutive_failures": 0,
    "items_found": 5,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   },
   "suk": {
    "consecutive_failures": 0,
    "items_found": 6,
    "last_error": null,
-   "last_success_at": "2026-12-29T20:21:12.333495Z"
+   "last_success_at": "2026-12-30T01:29:49.902819Z"
   }
  }
 }
