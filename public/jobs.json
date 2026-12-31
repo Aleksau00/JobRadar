@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:36:47.592928Z",
+ "generated_at": "2026-12-31T03:02:11.023384Z",
  "jobs": [
   {
    "category": "ops",
@@ -8,7 +8,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-30T19:17:01.993383Z",
    "id": "infostud-773092",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -45,7 +45,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-29T12:11:25.835665Z",
    "id": "infostud-772930",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -87,7 +87,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-29T12:11:25.835665Z",
    "id": "infostud-772971",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:sabac",
@@ -125,7 +125,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-28T23:17:05.708370Z",
    "id": "helloworld-772849",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -175,7 +175,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-28T12:54:57.674106Z",
    "id": "helloworld-772823",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -223,7 +223,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-28T12:54:57.674106Z",
    "id": "helloworld-772839",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -272,7 +272,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-28T12:54:57.674106Z",
    "id": "infostud-772831",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -313,7 +313,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-28T12:54:57.674106Z",
    "id": "infostud-772834",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -359,7 +359,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-28T12:54:57.674106Z",
    "id": "infostud-772836",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -403,7 +403,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-28T10:19:29.847072Z",
    "id": "helloworld-772738",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -448,7 +448,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-28T10:19:29.847072Z",
    "id": "infostud-772770",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -492,7 +492,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-25T17:54:24.246043Z",
    "id": "helloworld-772668",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -538,7 +538,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-25T11:02:25.835328Z",
    "id": "infostud-772618",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -582,7 +582,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-25T11:02:25.835328Z",
    "id": "infostud-772653",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -629,7 +629,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-25T11:02:25.835328Z",
    "id": "infostud-772656",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -673,7 +673,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-25T11:02:25.835328Z",
    "id": "infostud-772681",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -713,7 +713,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-25T02:45:26.655376Z",
    "id": "infostud-772153",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:novi-sad",
@@ -755,7 +755,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-24T10:54:18.142674Z",
    "id": "infostud-772565",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -792,7 +792,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-23T10:51:01.824114Z",
    "id": "infostud-772349",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -833,7 +833,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-22T23:29:04.187241Z",
    "id": "infostud-772132",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -877,7 +877,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-22T18:10:06.185438Z",
    "id": "helloworld-772305",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -923,7 +923,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-22T18:10:06.185438Z",
    "id": "infostud-772336",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -965,7 +965,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-22T18:10:06.185438Z",
    "id": "startit-senior-cloud-security-engineer-devsecops",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1006,7 +1006,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-22T18:10:06.185438Z",
    "id": "startit-senior-devops-engineer-2",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1045,7 +1045,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-21T20:57:59.307458Z",
    "id": "startit-senior-product-manager-infotainment-software",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1083,7 +1083,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-21T11:38:49.186795Z",
    "id": "infostud-772062",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:novi-sad",
@@ -1120,7 +1120,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-19T15:25:24.899968Z",
    "id": "infostud-771943",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1161,7 +1161,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-18T16:28:22.822482Z",
    "id": "helloworld-771983",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1202,7 +1202,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-18T10:25:54.398023Z",
    "id": "infostud-771911",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1241,7 +1241,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-18T08:43:26.829386Z",
    "id": "helloworld-771877",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "intern",
    "match_reasons": [
     "place:beograd",
@@ -1284,7 +1284,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-16T15:14:05.594565Z",
    "id": "helloworld-771641",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -1442,7 +1442,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-16T01:29:20.775642Z",
    "id": "infostud-771366",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1616,7 +1616,7 @@
    "employment_type": "substitute",
    "first_seen_at": "2026-12-15T16:13:43.390442Z",
    "id": "nsz_poslovi_pdf-1227-df08d6bf2cd7",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:sabac",
@@ -1654,7 +1654,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-15T05:35:00.094229Z",
    "id": "infostud-771247",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -1736,7 +1736,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-14T08:33:33.254861Z",
    "id": "helloworld-771104",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -1836,7 +1836,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-0bffc53d-d4c4-4c66-bfce-87251498c206",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -1874,7 +1874,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-14e05d18-2678-400b-b3fb-a67f2b08f649",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:unknown",
@@ -1911,7 +1911,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-45d612c9-4ac5-48a4-befc-44de3c8c8341",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -1952,7 +1952,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-b5ed55b0-b829-4263-aacb-c05aca736963",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -1990,7 +1990,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-e4d48886-50a7-411c-8b0d-8319a7209256",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:unknown",
@@ -2027,7 +2027,7 @@
    "employment_type": "full_time",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "ats_companies-lever-symphony-f08b2378-9942-4cc1-a30d-326604bac361",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:unknown",
@@ -2065,7 +2065,7 @@
    "employment_type": "fixed_term",
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "nsz_poslovi_pdf-1226-125be24765b2",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -2103,7 +2103,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-senior-linux-embedded-software-engineer",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2145,7 +2145,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T20:47:11.994231Z",
    "id": "startit-staff-software-engineer-imaging-apps",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "senior",
    "match_reasons": [
     "place:beograd",
@@ -2281,7 +2281,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-769961",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -2326,7 +2326,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770439",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "junior",
    "match_reasons": [
     "place:beograd",
@@ -2372,7 +2372,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "helloworld-770473",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "medior",
    "match_reasons": [
     "place:beograd",
@@ -2635,7 +2635,7 @@
    "employment_type": null,
    "first_seen_at": "2026-12-11T19:36:18.342861Z",
    "id": "infostud-770225",
-   "last_seen_at": "2026-12-31T00:36:47.592928Z",
+   "last_seen_at": "2026-12-31T03:02:11.023384Z",
    "level": "unknown",
    "match_reasons": [
     "place:beograd",
@@ -2664,292 +2664,6 @@
    "tier": "core",
    "title": "GMP & Digitalization Consultant",
    "updated_at": "2026-12-22T10:44:13.535414Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": "ops",
-   "deadline": "2026-12-23",
-   "employer": "Cloud Solutions d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-770461",
-   "last_seen_at": "2026-12-23T22:50:09.957778Z",
-   "level": "unknown",
-   "match_reasons": [
-    "place:beograd",
-    "category:infostud/IT",
-    "category:infostud/tag/Podrška"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": {
-    "currency": "RSD",
-    "max": 140000.0,
-    "min": 100000.0,
-    "net": true,
-    "period": "month"
-   },
-   "score": 3.0,
-   "sector": "private",
-   "snippet": "IT tehničar za računarske i sigurnosne sisteme - Cloud Solutions d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "770461",
-     "url": "https://poslovi.infostud.com/posao/it-tehnicar-za-racunarske-i-sigurnosne-sisteme/cloud-solutions-doo/770461"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "core",
-   "title": "IT tehničar za računarske i sigurnosne sisteme",
-   "updated_at": "2026-12-24T02:55:26.405983Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": null,
-   "deadline": "2026-12-23",
-   "employer": "Cloud Solutions d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-770464",
-   "last_seen_at": "2026-12-23T22:50:09.957778Z",
-   "level": "unknown",
-   "match_reasons": [
-    "place:beograd",
-    "category:infostud/IT"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": {
-    "currency": "RSD",
-    "max": 200000.0,
-    "min": 150000.0,
-    "net": true,
-    "period": "month"
-   },
-   "score": 1.5,
-   "sector": "private",
-   "snippet": "Sistemski inženjer za IT i integraciju tehničkih sistema - Cloud Solutions d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "770464",
-     "url": "https://poslovi.infostud.com/posao/sistemski-inzenjer-za-it-i-integraciju-tehnickih-sistema/cloud-solutions-doo/770464"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "possible",
-   "title": "Sistemski inženjer za IT i integraciju tehničkih sistema",
-   "updated_at": "2026-12-24T02:55:26.405983Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": "qa",
-   "deadline": "2026-12-23",
-   "employer": "Positive d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-770512",
-   "last_seen_at": "2026-12-23T22:50:09.957778Z",
-   "level": "junior",
-   "match_reasons": [
-    "place:novi-sad",
-    "title:qa",
-    "category:infostud/IT",
-    "level:junior"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "novi-sad"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 4.5,
-   "sector": "private",
-   "snippet": "Junior Business Analyst - Product QA (AI rešenja) - Positive d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "770512",
-     "url": "https://poslovi.infostud.com/posao/junior-business-analyst-product-qa-ai-resenja/positive-doo/770512"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "core",
-   "title": "Junior Business Analyst - Product QA (AI rešenja)",
-   "updated_at": "2026-12-24T02:55:26.405983Z",
-   "work_mode": "hybrid"
-  },
-  {
-   "category": "qa",
-   "deadline": "2026-12-23",
-   "employer": "VIP sistem d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-770527",
-   "last_seen_at": "2026-12-23T22:50:09.957778Z",
-   "level": "unknown",
-   "match_reasons": [
-    "place:beograd",
-    "title:qa",
-    "title:testiranj",
-    "category:infostud/IT",
-    "category:infostud/tag/QA",
-    "category:infostud/tag/Podrška"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 9.0,
-   "sector": "private",
-   "snippet": "Specijalista za podršku, testiranje i izveštavanje u platnom prometu (QA / Application Support) - VIP sistem d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "770527",
-     "url": "https://poslovi.infostud.com/posao/specijalista-za-podrsku-testiranje-i-izvestavanje-u-platnom-prometu-qa-application-support/vip-sistem-doo/770527"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "core",
-   "title": "Specijalista za podršku, testiranje i izveštavanje u platnom prometu (QA / Application Support)",
-   "updated_at": "2026-12-24T02:55:26.405983Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": null,
-   "deadline": "2026-12-23",
-   "employer": "Sport Vision d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-770550",
-   "last_seen_at": "2026-12-23T22:50:09.957778Z",
-   "level": "unknown",
-   "match_reasons": [
-    "place:beograd",
-    "category:infostud/IT"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 1.5,
-   "sector": "private",
-   "snippet": "Specijalista za IT maloprodajna rešenja - Sport Vision d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "770550",
-     "url": "https://poslovi.infostud.com/posao/specijalista-za-it-maloprodajna-resenja/sport-vision-doo/770550"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "possible",
-   "title": "Specijalista za IT maloprodajna rešenja",
-   "updated_at": "2026-12-24T02:55:26.405983Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": "ops",
-   "deadline": "2026-12-23",
-   "employer": "Sport Vision d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-770552",
-   "last_seen_at": "2026-12-23T22:50:09.957778Z",
-   "level": "unknown",
-   "match_reasons": [
-    "place:beograd",
-    "title:it podrsk",
-    "category:infostud/IT",
-    "category:infostud/tag/Podrška"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 6.0,
-   "sector": "private",
-   "snippet": "Saradnik za IT podršku u maloprodaji - Sport Vision d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "770552",
-     "url": "https://poslovi.infostud.com/posao/saradnik-za-it-podrsku-u-maloprodaji/sport-vision-doo/770552"
-    }
-   ],
-   "status": "closed",
-   "tags": [],
-   "tier": "core",
-   "title": "Saradnik za IT podršku u maloprodaji",
-   "updated_at": "2026-12-24T02:55:26.405983Z",
-   "work_mode": "unknown"
-  },
-  {
-   "category": null,
-   "deadline": "2026-12-23",
-   "employer": "ATS Research d.o.o.",
-   "employment_type": null,
-   "first_seen_at": "2026-12-11T19:36:18.342861Z",
-   "id": "infostud-770567",
-   "last_seen_at": "2026-12-23T22:50:09.957778Z",
-   "level": "senior",
-   "match_reasons": [
-    "place:beograd",
-    "category:infostud/IT",
-    "level:manager"
-   ],
-   "opportunity_type": "job",
-   "places": [
-    "beograd"
-   ],
-   "pushed": false,
-   "required_years": null,
-   "salary": null,
-   "score": 1.5,
-   "sector": "private",
-   "snippet": "Technical Product Manager (Mobile) - Remote - ATS Research d.o.o.",
-   "sources": [
-    {
-     "source": "infostud",
-     "source_id": "770567",
-     "url": "https://poslovi.infostud.com/posao/technical-product-manager-mobile-remote/ats-research-doo/770567"
-    }
-   ],
-   "status": "closed",
-   "tags": [
-    "typescript",
-    "react",
-    "node",
-    "aws"
-   ],
-   "tier": "list_only",
-   "title": "Technical Product Manager (Mobile) - Remote",
-   "updated_at": "2026-12-24T02:55:26.405983Z",
    "work_mode": "unknown"
   },
   {
